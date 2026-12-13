@@ -108,7 +108,7 @@
       <revisionDesc status="final">
          <change who="athell" when="2026-09-17">Transkribus OCR und Lektorat.</change>
          <change who="fsanzlazaro" when="2026-10-18">Transformierung der Daten des Transkribus TEI-Export mit "editions.xsl".</change>
-         <change who="awilfing" when="">Formatierung und Referenzen eingefügt.</change>
+         <change who="awilfing" when="2026-12-08">Formatierung und Referenzen eingefügt.</change>
          <change who="awilfing" when="">Letztkorrektur für Zwischenrelease.</change>
       </revisionDesc>
    </teiHeader>
@@ -1130,62 +1130,64 @@
             <pb facs="#facs_1" n="1" xml:id="img_0001"/>
             <cb n="1"/>
             <lb facs="#facs_1_region_1787808641822_620_tl_1" n="N001"/><head type="h1">Musikalische Stimmungen.</head>
-            <lb facs="#facs_1_region_1787808641822_620_tl_2" n="N002"/><head type="h3"><rs type="place">Wien</rs>, 16. October.</head>
+            <lb facs="#facs_1_region_1787808641822_620_tl_2" n="N002"/><head type="h3"><rs type="place" ref="#hsl_place_id_55">Wien</rs>, 16. October.</head>
             <p>
-         <lb facs="#facs_1_region_1787808641822_620_tl_3" n="N003"/>Ed. H. In <rs type="place">Wien</rs> soll demnächst eine internationale
+         <lb facs="#facs_1_region_1787808641822_620_tl_3" n="N003"/><rs type="person" ref="#hsl_person_id_1">Ed. H.</rs> In <rs type="place" ref="#hsl_place_id_55">Wien</rs> soll demnächst eine internationale
          <lb facs="#facs_1_region_1787808641822_620_tl_4" n="N004"/>Conferenz tagen, welche, ein Gegenstück zur Botschafter-Ver
-         <lb facs="#facs_1_region_1787808641822_620_tl_5" n="N005" break="no"/>sammlung in <rs type="place">Konstantinopel</rs>, sich um ganz andere als po
+         <lb facs="#facs_1_region_1787808641822_620_tl_5" n="N005" break="no"/>sammlung in <rs type="place" ref="#hsl_place_id_222">Konstantinopel</rs>, sich um ganz andere als po
          <lb facs="#facs_1_region_1787808641822_620_tl_6" n="N006" break="no"/>litische Stimmungen kümmert: die Conferenz „zur Herbei
          <lb facs="#facs_1_region_1787808641822_620_tl_7" n="N007" break="no"/>führung eines einheitlichen musikalischen Normaltones.“ Unser
          <lb facs="#facs_1_region_1787808641822_620_tl_8" n="N008"/>Leserkreis <hi rendition="#em">unter</hi> dem Strich verräth bereits eine angenehme
          <lb facs="#facs_1_region_1787808641822_620_tl_9" n="N009"/>Neugier für diese Angelegenheit, welche die intimsten Verhält
          <lb facs="#facs_1_region_1787808641822_620_tl_10" n="N010" break="no"/>nisse zwischen Singstimmen und Orchester-Instrumenten auf
-         <lb facs="#facs_1_region_1787808641822_620_tl_11" n="N011" break="no"/>zustöbern verspricht. Allerlei Zuschriften ersuchen die „<rs type="bibl">Neue
+         <lb facs="#facs_1_region_1787808641822_620_tl_11" n="N011" break="no"/>zustöbern verspricht. Allerlei Zuschriften ersuchen die „<rs type="bibl" ref="#hsl_work_id_82">Neue
          <lb facs="#facs_1_region_1787808641822_620_tl_12" n="N012"/>Freie Presse</rs>“, um nähere Aufklärung, was eigentlich jene
          <lb facs="#facs_1_region_1787808641822_620_tl_14" n="N013"/>Conferenz zu leisten habe, ob sie nothwendig sei und ein
          <lb facs="#facs_1_region_1787808641822_620_tl_15" n="N014"/>praktisches Resultat verspreche. Indem ich es versuchen will,
          <lb facs="#facs_1_region_1787808641822_620_tl_17" n="N015"/>diese Fragen zu beantworten, bemerke ich ausdrücklich, daß
          <lb facs="#facs_1_region_1787808641822_620_tl_18" n="N016"/>mein Bericht, wo er über rein Thatsächliches hinausgeht, ledig
-         <lb facs="#facs_1_region_1787808641822_620_tl_19" n="N017" break="no"/>lich neine individuelle Meinung, und zwar ganz unvorgreiflich
+         <lb facs="#facs_1_region_1787808641822_620_tl_19" n="N017" break="no"/>lich meine individuelle Meinung, und zwar ganz unvorgreiflich
          <lb facs="#facs_1_line_1789639388079_244" n="N018"/>ausspricht.
+            </p><p>
          <lb facs="#facs_1_region_1787808641822_620_tl_20" n="N019"/>Die Sachlage ist folgende: Um den empfindlichen Uebel
          <lb facs="#facs_1_region_1787808641822_620_tl_21" n="N020" break="no"/>ständen abzuhelfen, welche für das praktische Musikleben aus
          <lb facs="#facs_1_region_1787808641822_620_tl_22" n="N021"/>der abweichenden Tonhöhe der verschiedenen Orchester ent
          <lb facs="#facs_1_region_1787808641822_620_tl_23" n="N022" break="no"/>stehen, hat die „Gesellschaft der Musikfreunde“ sich an den
-         <lb facs="#facs_1_region_1787808641822_620_tl_24" n="N023"/>Unterrichtsminister mit dem Ansuchen gewendet, er möchte
+         <lb facs="#facs_1_region_1787808641822_620_tl_24" n="N023"/><rs type="person" ref="#hsl_person_id_10367">Unterrichtsminister</rs> mit dem Ansuchen gewendet, er möchte
          <lb facs="#facs_1_region_1787808641822_620_tl_25" n="N024"/>eine Versammlung musikalischer Delegirter aus allen Staaten
          <lb facs="#facs_1_region_1787808641822_620_tl_26" n="N025"/>veranlassen zur Feststellung und Durchführung einer einheit
-         <lb facs="#facs_1_region_1787808641822_620_tl_27" n="N026" break="no"/>lichen Normalstimmung. Der Minister Baron <rs type="person">Conrad</rs>, be
+         <lb facs="#facs_1_region_1787808641822_620_tl_27" n="N026" break="no"/>lichen Normalstimmung. Der Minister Baron <rs type="person" ref="#hsl_person_id_10367">Conrad</rs>, be
          <lb facs="#facs_1_region_1787808641822_620_tl_28" n="N027" break="no"/>kanntlich ein vorzüglicher Kenner und Liebhaber der Musik, ist
          <lb facs="#facs_1_region_1787808641822_620_tl_29" n="N028"/>diesem Wunsche bereitwilligst entgegengekommen und hat sofort
-         <lb facs="#facs_1_region_1787808641822_620_tl_30" n="N029"/>ein Comité von Wiener Tonkünstlern und Musikfreunden mit
+         <lb facs="#facs_1_region_1787808641822_620_tl_30" n="N029"/>ein Comité von <rs type="place" ref="#hsl_place_id_55">Wien</rs>er Tonkünstlern und Musikfreunden mit
          <lb facs="#facs_1_region_1787808641822_620_tl_31" n="N030"/>den vorbereitenden Arbeiten zu der erwähnten Conferenz betraut.
-         <lb facs="#facs_1_region_1787808641822_620_tl_32" n="N031"/>Ein umfassendes, musterhaft ausgeführtes „Exposé“ aus der
-         <lb facs="#facs_1_region_1787808641822_620_tl_33" n="N032"/>Feder des Herrn General-Secretärs L. A. <rs type="person">Zellner</rs> bildet die
+         <lb facs="#facs_1_region_1787808641822_620_tl_32" n="N031"/>Ein umfassendes, musterhaft ausgeführtes „<rs type="bibl" ref="#hsl_work_id_7934">Exposé</rs>“ aus der
+         <lb facs="#facs_1_region_1787808641822_620_tl_33" n="N032"/>Feder des Herrn General-Secretärs L. A. <rs type="person" ref="#hsl_person_id_5538">Zellner</rs> bildet die
          <lb facs="#facs_1_region_1787808641822_620_tl_34" n="N033"/>Grundlage dieser Berathungen. Was wir darin über den
          <lb facs="#facs_1_region_1787808641822_620_tl_35" n="N034"/>Nachtheil disparater Orchesterstimmungen und über die Noth
          <lb facs="#facs_1_region_1787808641822_620_tl_36" n="N035" break="no"/>wendigkeit eines einheitlichen Normaltones lesen, ist durchaus
          <lb facs="#facs_1_region_1787808641822_620_tl_37" n="N036"/>richtig und überzeugend. Neu ist es keineswegs. Mit glück</p>
             <cb n="2"/>
-            <p>
-         <lb facs="#facs_1_region_1787808644806_623_tl_1" n="N001" break="no"/>lichem Griffe holt der Verfasser des Exposé“ einen Aufsatz
-         <lb facs="#facs_1_region_1787808644806_623_tl_2" n="N002"/>des hochverdienten <rs type="place">österreichisch</rs>en Musikgelehrten <hi rendition="#em"><rs type="person">Kiese
+            <p prev="true">
+         <lb facs="#facs_1_region_1787808644806_623_tl_1" n="N001" break="no"/>lichem Griffe holt der Verfasser des „<rs type="bibl" ref="#hsl_work_id_7934">Exposé</rs>“ einen <rs type="bibl" ref="#hsl_work_id_7935">Aufsatz</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_1_region_1787808644806_623_tl_2" n="N002"/>des hochverdienten <rs type="place" ref="#hsl_place_id_43">österreichisch</rs>en Musikgelehrten <hi rendition="#em"><rs type="person" ref="#hsl_person_id_8181">Kiese
          <lb facs="#facs_1_region_1787808644806_623_tl_3" n="N003" break="no"/>wetter</rs></hi> hervor, der vor 58 Jahren gar eindringlich über
-         <lb facs="#facs_1_region_1787808644806_623_tl_4" n="N004"/>die „<rs type="place">babylonisch</rs>e Verwirrung“ in den Orchesterstimmungen
-         <lb facs="#facs_1_region_1787808644806_623_tl_5" n="N005"/>klagte. Wenn aber das Exposé behauptet, es sei jene „<rs type="place">babylo
-         <lb facs="#facs_1_region_1787808644806_623_tl_6" n="N006" break="no"/>nisch</rs>e Verwirrung“ heute, 1885, noch dieselbe wie zu <rs type="person">Kiese
+         <lb facs="#facs_1_region_1787808644806_623_tl_4" n="N004"/>die „<rs type="place" ref="#hsl_place_id_465">babylonisch</rs>e Verwirrung“ in den Orchesterstimmungen
+         <lb facs="#facs_1_region_1787808644806_623_tl_5" n="N005"/>klagte. Wenn aber das <rs type="bibl" ref="#hsl_work_id_7934">Exposé</rs> behauptet, es sei jene „<rs type="place" ref="#hsl_place_id_465">babylo
+         <lb facs="#facs_1_region_1787808644806_623_tl_6" n="N006" break="no"/>nisch</rs>e Verwirrung“ heute, <date>1885</date>, noch dieselbe wie zu <rs type="person" ref="#hsl_person_id_8181">Kiese
          <lb facs="#facs_1_region_1787808644806_623_tl_7" n="N007" break="no"/>wetter</rs>’s Zeit, vor 58 Jahren, so darf man das wol eine
-         <lb facs="#facs_1_region_1787808644806_623_tl_8" n="N008"/>Uebertreibung nennen. In der 1859 von der <rs type="place">französisch</rs>en
+         <lb facs="#facs_1_region_1787808644806_623_tl_8" n="N008"/>Uebertreibung nennen. In der <date>1859</date> von der <rs type="place" ref="#hsl_place_id_21">französisch</rs>en
          <lb facs="#facs_1_region_1787808644806_623_tl_9" n="N009"/>Regierung eingeführten unveränderlichen Normalstimmung
          <lb facs="#facs_1_region_1787808644806_623_tl_10" n="N010"/>besitzen wir heute einen weitverbreiteten werthvollen Maßstab
          <lb facs="#facs_1_region_1787808644806_623_tl_11" n="N011"/>und festen Anhaltspunkt, dessen man früher vollständig
          <lb facs="#facs_1_region_1787808644806_623_tl_12" n="N012"/>entbehrte.
-         <lb facs="#facs_1_region_1787808644806_623_tl_13" n="N013"/>Die Geschichte jener von <rs type="place">Frankreich</rs> ausgegangenen
+            </p><p>
+         <lb facs="#facs_1_region_1787808644806_623_tl_13" n="N013"/>Die Geschichte jener von <rs type="place" ref="#hsl_place_id_21">Frankreich</rs> ausgegangenen
          <lb facs="#facs_1_region_1787808644806_623_tl_14" n="N014"/>Reform ist bekannt. In allen musikübenden Ländern hatten
          <lb facs="#facs_1_region_1787808644806_623_tl_15" n="N015"/>sich zwei bedenkliche Erfahrungen festgestellt. Fürs erste die
          <lb facs="#facs_1_region_1787808644806_623_tl_16" n="N016"/>große Stimmungs-<hi rendition="#em">Verschiedenheit</hi> in den musikali
          <lb facs="#facs_1_region_1787808644806_623_tl_17" n="N017" break="no"/>schen Hauptstädten, sodann das allmälige consequente <hi rendition="#em">Höher
-         <lb facs="#facs_1_region_1787808644806_623_tl_18" n="N018" break="no"/>werden</hi> der Orchesterstimmung. An der Pariser Großen
+         <lb facs="#facs_1_region_1787808644806_623_tl_18" n="N018" break="no"/>werden</hi> der Orchesterstimmung. An der <rs type="place" ref="#hsl_place_id_44">Paris</rs>er Großen
          <lb facs="#facs_1_region_1787808644806_623_tl_19" n="N019"/>Oper war, wie genaue Beobachtungen constatiren konnten,
          <lb facs="#facs_1_region_1787808644806_623_tl_20" n="N020"/>die Stimmung seit etwa hundert Jahren um mehr als einen
          <lb facs="#facs_1_region_1787808644806_623_tl_21" n="N021"/>ganzen Ton gestiegen. Die Schuld trifft weder Sänger noch
@@ -1200,105 +1202,105 @@
          <lb facs="#facs_1_region_1787808644806_623_tl_30" n="N030"/>thun, machte sich ebenso dringend das Bedürfniß geltend,
          <lb facs="#facs_1_region_1787808644806_623_tl_31" n="N031"/>nicht blos eine <hi rendition="#em">tiefere</hi>, sondern eine allen Ländern <hi rendition="#em">ge
          <lb facs="#facs_1_region_1787808644806_623_tl_32" n="N032" break="no"/>meinsame</hi>, unveränderliche Stimmung zu erzielen. Ganz
-         <lb facs="#facs_1_region_1787808644806_623_tl_33" n="N033"/>abgesehen vom Auslande, wo (zum Beispiel in <rs type="place">Deutschland</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_1_region_1787808644806_623_tl_33" n="N033"/>abgesehen vom Auslande, wo (zum Beispiel in <rs type="place" ref="#hsl_place_id_14">Deutschland</rs>)
          <lb facs="#facs_1_region_1787808644806_623_tl_34" n="N034"/>fast jede Residenz aus einem andern Tone spielte, herrschte
-         <lb facs="#facs_1_region_1787808644806_623_tl_35" n="N035"/>in <rs type="place">Frankreich</rs> selbst die größte Ungleichheit; die Stadt <rs type="place">Lille</rs><space quantity="1" unit="char"/>
-         <lb facs="#facs_1_region_1787808644806_623_tl_36" n="N036"/>zum Beispiel hatte eine ungewöhnlich hohe Stimmung, <hi rendition="#em"><rs type="place">Tou
-         <lb facs="#facs_1_region_1787808644806_623_tl_37" n="N037" break="no"/>louse</rs></hi> eine der tiefsten; die Pariser lag inmitten. Diese
+         <lb facs="#facs_1_region_1787808644806_623_tl_35" n="N035"/>in <rs type="place" ref="#hsl_place_id_21">Frankreich</rs> selbst die größte Ungleichheit; die Stadt <hi rendition="#em"><rs type="place" ref="#hsl_place_id_386">Lille</rs></hi><space quantity="1" unit="char"/>
+         <lb facs="#facs_1_region_1787808644806_623_tl_36" n="N036"/>zum Beispiel hatte eine ungewöhnlich hohe Stimmung, <hi rendition="#em"><rs type="place" ref="#hsl_place_id_804">Tou
+         <lb facs="#facs_1_region_1787808644806_623_tl_37" n="N037" break="no"/>louse</rs></hi> eine der tiefsten; die <rs type="place" ref="#hsl_place_id_44">Paris</rs>er lag inmitten. Diese
          <lb facs="#facs_1_region_1787808644806_623_tl_38" n="N038"/>Uebelstände wurden in dem Maße fühlbarer, als die Aus
          <lb facs="#facs_1_region_1787808644806_623_tl_39" n="N039" break="no"/>übung der Musik überall zunahm und die musikalischen Na</p>
             <cb n="3"/>
-            <p>
+            <p prev="true">
          <lb facs="#facs_1_region_1787808648399_626_tl_1" n="N001" break="no"/>tionen durch die neuen Verkehrsmittel in immer lebhaftere
          <lb facs="#facs_1_region_1787808648399_626_tl_2" n="N002"/>Wechselbeziehungen traten.
-         <lb facs="#facs_1_region_1787808648399_626_tl_3" n="N003"/>Im Jahre 1858 setzte die <rs type="place">französisch</rs>e Regierung eine
+            </p><p>
+         <lb facs="#facs_1_region_1787808648399_626_tl_3" n="N003"/>Im Jahre <date>1858</date> setzte die <rs type="place" ref="#hsl_place_id_21">französisch</rs>e Regierung eine
          <lb facs="#facs_1_region_1787808648399_626_tl_4" n="N004"/>Commission von Sachverständigen nieder, welche die Ein
          <lb facs="#facs_1_region_1787808648399_626_tl_5" n="N005" break="no"/>führung einer gleichen Orchesterstimmung zu berathen hatte,
          <lb facs="#facs_1_region_1787808648399_626_tl_6" n="N006"/>zunächst also die Aufstellung eines Normaltons von bekannter
          <lb facs="#facs_1_region_1787808648399_626_tl_7" n="N007"/>unveränderlicher Tonhöhe, welcher sich allerorten hin leicht
          <lb facs="#facs_1_region_1787808648399_626_tl_8" n="N008"/>und genau übertragen ließe. Diese Commission bestand aus
-         <lb facs="#facs_1_region_1787808648399_626_tl_9" n="N009"/>dem Staatsrathe <rs type="person">Pelletier</rs> als Präses, den Componisten:
-         <lb facs="#facs_1_region_1787808648399_626_tl_10" n="N010"/><rs type="person">Halévy</rs> (als Berichterstatter), <rs type="person">Auber</rs>, <rs type="person">Rossini</rs>, <rs type="person">Berlioz</rs>,
-         <lb facs="#facs_1_region_1787808648399_626_tl_11" n="N011"/><rs type="person">Meyerbeer</rs>, <rs type="person">Thomas</rs>; Professoren der Physik, Theater
+         <lb facs="#facs_1_region_1787808648399_626_tl_9" n="N009"/>dem Staatsrathe <rs type="person" ref="#hsl_person_id_10368">Pelletier</rs> als Präses, den Componisten:
+         <lb facs="#facs_1_region_1787808648399_626_tl_10" n="N010"/><rs type="person" ref="#hsl_person_id_106">Halévy</rs> (als Berichterstatter), <rs type="person" ref="#hsl_person_id_16">Auber</rs>, <rs type="person" ref="#hsl_person_id_241">Rossini</rs>, <rs type="person" ref="#hsl_person_id_28">Berlioz</rs>,
+         <lb facs="#facs_1_region_1787808648399_626_tl_11" n="N011"/><rs type="person" ref="#hsl_person_id_182">Meyerbeer</rs>, <rs type="person" ref="#hsl_person_id_305">Thomas</rs>; Professoren der Physik, Theater
          <lb facs="#facs_1_region_1787808648399_626_tl_12" n="N012" break="no"/>Directoren und Anderen.
+            </p><p>
          <lb facs="#facs_1_region_1787808648399_626_tl_13" n="N013"/>Diese Männer gingen nichts weniger als einseitig zu
          <lb facs="#facs_1_region_1787808648399_626_tl_14" n="N014"/>Werke. Obwol ihr Auftrag nur dahin lauten konnte, für
-         <lb facs="#facs_1_region_1787808648399_626_tl_15" n="N015"/><rs type="place">Frankreich</rs> eine gleichmäßige Stimmung zu fixiren, mußten
+         <lb facs="#facs_1_region_1787808648399_626_tl_15" n="N015"/><rs type="place" ref="#hsl_place_id_21">Frankreich</rs> eine gleichmäßige Stimmung zu fixiren, mußten
          <lb facs="#facs_1_region_1787808648399_626_tl_16" n="N016"/>sie doch wünschen, den wohlthätigen Einfluß ihrer Arbeit über
          <lb facs="#facs_1_region_1787808648399_626_tl_17" n="N017"/>die Grenzen des eigenen Landes auszudehnen. Es sollte keine
-         <lb facs="#facs_1_region_1787808648399_626_tl_18" n="N018"/>blos <rs type="place">französisch</rs>e, sondern womöglich eine allgemeine musi
+         <lb facs="#facs_1_region_1787808648399_626_tl_18" n="N018"/>blos <rs type="place" ref="#hsl_place_id_21">französisch</rs>e, sondern womöglich eine allgemeine musi
          <lb facs="#facs_1_region_1787808648399_626_tl_19" n="N019" break="no"/>kalische Reform werden. Zu dem Ende veranlaßte die Com
          <lb facs="#facs_1_region_1787808648399_626_tl_20" n="N020" break="no"/>mission die großartigste Enquête. Das Resultat dieser gründ
          <lb facs="#facs_1_region_1787808648399_626_tl_21" n="N021" break="no"/>lichen, alle Verhältnisse berücksichtigenden Untersuchung war:
          <lb facs="#facs_1_region_1787808648399_626_tl_22" n="N022"/>das eingestrichene a (als Normalton) zu 870 einfachen
-         <lb facs="#facs_1_region_1787808648399_626_tl_23" n="N023"/>Schwingungen anzunehmen. Für <rs type="place">Frankreich</rs> wurde die neue
-         <lb facs="#facs_1_region_1787808648399_626_tl_24" n="N024"/>Stimmung durch ein Gesetz (vom <date>16. Februar 1859</date>) ein
+         <lb facs="#facs_1_region_1787808648399_626_tl_23" n="N023"/>Schwingungen anzunehmen. Für <rs type="place" ref="#hsl_place_id_21">Frankreich</rs> wurde die neue
+         <lb facs="#facs_1_region_1787808648399_626_tl_24" n="N024"/>Stimmung durch ein Gesetz (vom 16. Februar <date>1859</date>) ein
          <lb facs="#facs_1_region_1787808648399_626_tl_25" n="N025" break="no"/>geführt und alle musikalischen Institute des Landes von
          <lb facs="#facs_1_region_1787808648399_626_tl_26" n="N026"/>amtswegen mit einem „Diapason normal“ — das heißt
          <lb facs="#facs_1_region_1787808648399_626_tl_27" n="N027"/>mit einer behördlich geaichten Stimmgabel — betheilt.
-         <lb facs="#facs_1_region_1787808648399_626_tl_28" n="N028"/>Der Nutzen der Pariser Normalstimmung bewährte sich so
+         <lb facs="#facs_1_region_1787808648399_626_tl_28" n="N028"/>Der Nutzen der <rs type="place" ref="#hsl_place_id_44">Paris</rs>er Normalstimmung bewährte sich so
          <lb facs="#facs_1_region_1787808648399_626_tl_29" n="N029"/>augenscheinlich, daß sie bald in fremden Staaten und Städten
          <lb facs="#facs_1_region_1787808648399_626_tl_30" n="N030"/>Aufnahme fand und von Jahr zu Jahr ihr Gebiet weiter
-         <lb facs="#facs_1_region_1787808648399_626_tl_31" n="N031"/>ausdehnte. In <rs type="place">Wien</rs> wurde sie unter dem Ministerium
-         <lb facs="#facs_1_region_1787808648399_626_tl_32" n="N032"/>Schmerling im Jahre 1862 in beiden Hoftheatern und der
-         <lb facs="#facs_1_region_1787808648399_626_tl_33" n="N033"/>Hofkapelle eingeführt, dann auch im Conservatorium. <rs type="place">Bel
-         <lb facs="#facs_1_region_1787808648399_626_tl_34" n="N034" break="no"/>gien</rs> und <rs type="place">Rußland</rs> haben das <rs type="place">französisch</rs>e Diapason ange
+         <lb facs="#facs_1_region_1787808648399_626_tl_31" n="N031"/>ausdehnte. In <rs type="place" ref="#hsl_place_id_55">Wien</rs> wurde sie unter dem Ministerium
+         <lb facs="#facs_1_region_1787808648399_626_tl_32" n="N032"/><rs type="person" ref="#hsl_person_id_3785">Schmerling</rs> im Jahre <date>1862</date> in beiden Hoftheatern und der
+         <lb facs="#facs_1_region_1787808648399_626_tl_33" n="N033"/>Hofkapelle eingeführt, dann auch im Conservatorium. <rs type="place" ref="#hsl_place_id_177">Bel
+         <lb facs="#facs_1_region_1787808648399_626_tl_34" n="N034" break="no"/>gien</rs> und <rs type="place" ref="#hsl_place_id_48">Rußland</rs> haben das <rs type="place" ref="#hsl_place_id_21">französisch</rs>e Diapason ange
          <lb facs="#facs_1_region_1787808648399_626_tl_35" n="N035" break="no"/>nommen. Wir finden es außerdem in den Theatern und
-         <lb facs="#facs_1_region_1787808648399_626_tl_36" n="N036"/>Concert-Instituten von <rs type="place">Berlin</rs>, <rs type="place">Köln</rs>, <rs type="place">Karlsruhe</rs>,
-         <lb facs="#facs_1_region_1787808648399_626_tl_37" n="N037"/><rs type="place">Dresden</rs>, <rs type="place">Frankfurt</rs>, <rs type="place">Hamburg</rs>, <rs type="place">Leipzig</rs>, <rs type="place">München</rs>,
-         <lb facs="#facs_1_region_1787808648399_626_tl_38" n="N038"/><rs type="place">Meiningen</rs>, <rs type="place">Stuttgart</rs>, <rs type="place">Prag</rs>, <rs type="place">Stockholm</rs>, <rs type="place">Mailand</rs>,
-         <lb facs="#facs_1_region_1787808648399_626_tl_39" n="N039"/><rs type="place">Florenz</rs>, <rs type="place">Neapel</rs> und anderen. In neuester Zeit — und das
-            </p>
+         <lb facs="#facs_1_region_1787808648399_626_tl_36" n="N036"/>Concert-Instituten von <rs type="place" ref="#hsl_place_id_9">Berlin</rs>, <rs type="place" ref="#hsl_place_id_68">Köln</rs>, <rs type="place" ref="#hsl_place_id_29">Karlsruhe</rs>,
+         <lb facs="#facs_1_region_1787808648399_626_tl_37" n="N037"/><rs type="place" ref="#hsl_place_id_15">Dresden</rs>, <rs type="place" ref="#hsl_place_id_20">Frankfurt</rs>, <rs type="place" ref="#hsl_place_id_69">Hamburg</rs>, <rs type="place" ref="#hsl_place_id_32">Leipzig</rs>, <rs type="place" ref="#hsl_place_id_39">München</rs>,
+         <lb facs="#facs_1_region_1787808648399_626_tl_38" n="N038"/><rs type="place" ref="#hsl_place_id_192">Meiningen</rs>, <rs type="place" ref="#hsl_place_id_87">Stuttgart</rs>, <rs type="place" ref="#hsl_place_id_45">Prag</rs>, <rs type="place" ref="#hsl_place_id_431">Stockholm</rs>, <rs type="place" ref="#hsl_place_id_73">Mailand</rs>,
+         <lb facs="#facs_1_region_1787808648399_626_tl_39" n="N039"/><rs type="place" ref="#hsl_place_id_103">Florenz</rs>, <rs type="place" ref="#hsl_place_id_40">Neapel</rs> und anderen. In neuester Zeit — und das<space quantity="1" unit="char"/></p>
             <pb facs="#facs_2" n="2" xml:id="img_0002"/>
             <cb n="4"/>
-            <p>
+            <p prev="true">
          <lb facs="#facs_2_region_1787808657208_632_tl_1" n="N001"/>ist von Wichtigkeit — hat eine sehr große Zahl von Musikern
-         <lb facs="#facs_2_region_1787808657208_632_tl_2" n="N002"/>und Instrumentenmachern (angeregt von der Leipziger „<rs type="bibl">Zeit
+         <lb facs="#facs_2_region_1787808657208_632_tl_2" n="N002"/>und Instrumentenmachern (angeregt von der <rs type="place" ref="#hsl_place_id_32">Leipzig</rs>er „<rs type="bibl" ref="#hsl_work_id_7936">Zeit
          <lb facs="#facs_2_region_1787808657208_632_tl_3" n="N003" break="no"/>schrift für Instrumentenbau</rs>“) sich zu einer Petition an den
-         <lb facs="#facs_2_region_1787808657208_632_tl_4" n="N004"/>Reichskanzler Fürsten <rs type="person">Bismarck</rs> vereinigt, das <hi rendition="#em"><rs type="place">französisch</rs>e</hi><space quantity="1" unit="char"/>
-         <lb facs="#facs_2_region_1787808657208_632_tl_5" n="N005"/><hi rendition="#em">Diapason</hi> als obligatorisch <hi rendition="#em">für das ganze <rs type="place">deutsch</rs>e Reich</hi><space quantity="1" unit="char"/>
-         <lb facs="#facs_2_region_1787808657208_632_tl_6" n="N006"/>einzuführen. Am längsten hat sich <hi rendition="#em"><rs type="place">London</rs></hi> oder vielmehr
-         <lb facs="#facs_2_region_1787808657208_632_tl_7" n="N007"/>der allmächtige Michael <rs type="person">Costa</rs> gegen die <rs type="place">französisch</rs>e Stim
+         <lb facs="#facs_2_region_1787808657208_632_tl_4" n="N004"/>Reichskanzler Fürsten <rs type="person" ref="#hsl_person_id_1114">Bismarck</rs> vereinigt, das <hi rendition="#em"><rs type="place" ref="#hsl_place_id_21">französisch</rs>e</hi><space quantity="1" unit="char"/>
+         <lb facs="#facs_2_region_1787808657208_632_tl_5" n="N005"/><hi rendition="#em">Diapason</hi> als obligatorisch <hi rendition="#em">für das ganze <rs type="place" ref="#hsl_place_id_14">deutsch</rs>e Reich</hi><space quantity="1" unit="char"/>
+         <lb facs="#facs_2_region_1787808657208_632_tl_6" n="N006"/>einzuführen. Am längsten hat sich <hi rendition="#em"><rs type="place" ref="#hsl_place_id_34">London</rs></hi> oder vielmehr
+         <lb facs="#facs_2_region_1787808657208_632_tl_7" n="N007"/>der allmächtige Michael <rs type="person" ref="#hsl_person_id_9905">Costa</rs> gegen die <rs type="place" ref="#hsl_place_id_21">französisch</rs>e Stim
          <lb facs="#facs_2_region_1787808657208_632_tl_8" n="N008" break="no"/>mung gesträubt. Trotzdem ist das Diapason normal im
          <lb facs="#facs_2_region_1787808657208_632_tl_9" n="N009"/>Coventgarden-Theater eingeführt und dürfte bald weitere
-         <lb facs="#facs_2_region_1787808657208_632_tl_10" n="N010"/>Eroberungen in <rs type="place">England</rs> machen. Diesen Thatsachen gegen
-         <lb facs="#facs_2_region_1787808657208_632_tl_11" n="N011" break="no"/>über klingt das Zugeständniß des „Exposés“: Die <rs type="place">französisch</rs>e
+         <lb facs="#facs_2_region_1787808657208_632_tl_10" n="N010"/>Eroberungen in <rs type="place" ref="#hsl_place_id_17">England</rs> machen. Diesen Thatsachen gegen
+         <lb facs="#facs_2_region_1787808657208_632_tl_11" n="N011" break="no"/>über klingt das Zugeständniß des „<rs type="bibl" ref="#hsl_work_id_7934">Exposé</rs>s“: Die <rs type="place" ref="#hsl_place_id_21">französisch</rs>e
          <lb facs="#facs_2_region_1787808657208_632_tl_12" n="N012"/>Normalstimmung habe „eine gewisse Propaganda gemacht“,
          <lb facs="#facs_2_region_1787808657208_632_tl_13" n="N013"/>sehr kleinlich; es muß wol heißen: „eine <hi rendition="#em">große</hi> Propaganda“.
-         <lb facs="#facs_2_region_1787808657208_632_tl_14" n="N014"/>Das weite, von <rs type="place">Petersburg</rs> bis <rs type="place">Neapel</rs>, von <rs type="place">Paris</rs> bis <rs type="place">Berlin</rs><space quantity="1" unit="char"/>
-         <lb facs="#facs_2_region_1787808657208_632_tl_15" n="N015"/>sich erstreckende Territorium, das die <rs type="place">französisch</rs>e Normal
+         <lb facs="#facs_2_region_1787808657208_632_tl_14" n="N014"/>Das weite, von <rs type="place" ref="#hsl_place_id_50">Petersburg</rs> bis <rs type="place" ref="#hsl_place_id_40">Neapel</rs>, von <rs type="place" ref="#hsl_place_id_44">Paris</rs> bis <rs type="place" ref="#hsl_place_id_9">Berlin</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_2_region_1787808657208_632_tl_15" n="N015"/>sich erstreckende Territorium, das die <rs type="place" ref="#hsl_place_id_21">französisch</rs>e Normal
          <lb facs="#facs_2_region_1787808657208_632_tl_16" n="N016" break="no"/>stimmung bereits erobert hat und noch immer erweitert, be
          <lb facs="#facs_2_region_1787808657208_632_tl_17" n="N017" break="no"/>deutet ein unschätzbares Resultat, das durch neue Experimente
          <lb facs="#facs_2_region_1787808657208_632_tl_18" n="N018"/>nimmermehr in Frage gestellt werden sollte. Daß Letzteres
          <lb facs="#facs_2_region_1787808657208_632_tl_19" n="N019"/>von der „Gesellschaft der Musikfreunde“ beabsichtigt wird,
-         <lb facs="#facs_2_region_1787808657208_632_tl_20" n="N020"/>ist zwar in dem „Exposé“ nicht ausgesprochen, aber ebenso
+         <lb facs="#facs_2_region_1787808657208_632_tl_20" n="N020"/>ist zwar in dem „<rs type="bibl" ref="#hsl_work_id_7934">Exposé</rs>“ nicht ausgesprochen, aber ebenso
          <lb facs="#facs_2_region_1787808657208_632_tl_21" n="N021" break="no"/>wenig mit einer Sylbe als Ziel der Conferenz oder auch nur
-         <lb facs="#facs_2_region_1787808657208_632_tl_22" n="N022"/>als Wunsch angedeutet, daß alle bisher dem <rs type="place">französisch</rs>en
+         <lb facs="#facs_2_region_1787808657208_632_tl_22" n="N022"/>als Wunsch angedeutet, daß alle bisher dem <rs type="place" ref="#hsl_place_id_21">französisch</rs>en
          <lb facs="#facs_2_region_1787808657208_632_tl_23" n="N023"/>Diapason ferngebliebenen Staaten dasselbe adoptiren möchten.
          <lb facs="#facs_2_region_1787808657208_632_tl_24" n="N024"/>Und doch scheint mir nur durch diesen bestimmten Vorschlag
          <lb facs="#facs_2_region_1787808657208_632_tl_25" n="N025"/>die gewünschte Einigung zu erzielen, weil damit — wie es
          <lb facs="#facs_2_region_1787808657208_632_tl_26" n="N026"/>bei allen praktischen Reformen geschehen solle — an ein
          <lb facs="#facs_2_region_1787808657208_632_tl_27" n="N027"/>Gegebenes, Festbegründetes angeknüpft würde. Es ist in
          <lb facs="#facs_2_region_1787808657208_632_tl_28" n="N028"/>jüngster Zeit eine Agitation aufgetaucht für Einführung
-         <lb facs="#facs_2_region_1787808657208_632_tl_29" n="N029"/>einer noch <hi rendition="#em">tieferen</hi> als der Pariser Normalstimmung, für
-         <lb facs="#facs_2_region_1787808657208_632_tl_30" n="N030"/>das a von 864 Schwingungen, das für akust.sch. Rechnun
-         <lb facs="#facs_2_region_1787808657208_632_tl_31" n="N031" break="no"/>gen größere Bequemlichkeit und in dem Belgier Charles <rs type="person">Meerens</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_2_region_1787808657208_632_tl_29" n="N029"/>einer noch <hi rendition="#em">tieferen</hi> als der <rs type="place" ref="#hsl_place_id_44">Paris</rs>er Normalstimmung, für
+         <lb facs="#facs_2_region_1787808657208_632_tl_30" n="N030"/>das a von 864 Schwingungen, das für akustische Rechnun
+         <lb facs="#facs_2_region_1787808657208_632_tl_31" n="N031" break="no"/>gen größere Bequemlichkeit und in dem Belgier Charles <rs type="person" ref="#hsl_person_id_10308">Meerens</rs><space quantity="1" unit="char"/>
          <lb facs="#facs_2_region_1787808657208_632_tl_32" n="N032"/>seinen „genialsten Apostel“ besitzt. Eine Vorliebe für diese
-         <lb facs="#facs_2_region_1787808657208_632_tl_33" n="N033"/><rs type="person">Meerens</rs>’sche Stimmung (auch die „Mailänder“ oder
-         <lb facs="#facs_2_region_1787808657208_632_tl_35" n="N034"/>„Phythagorische“ genannt) läßt sich zwischen den Zeilen des
-         <lb facs="#facs_2_line_1789640883602_441" n="N035"/>„Exposés“ lesen; sie wird auch in einer Wiener Correspon
-         <lb facs="#facs_2_region_1787808657208_632_tl_37" n="N036" break="no"/>denz des <rs type="person">Ménestrel</rs> bereits als der Protégé unserer Commission
+         <lb facs="#facs_2_region_1787808657208_632_tl_33" n="N033"/><rs type="person" ref="#hsl_person_id_10308">Meerens</rs>’sche Stimmung (auch die „<rs type="place" ref="#hsl_place_id_73">Mailänd</rs>er“ oder
+         <lb facs="#facs_2_region_1787808657208_632_tl_35" n="N034"/>„<rs type="person" ref="#hsl_person_id_559">Phythagorisch</rs>e“ genannt) läßt sich zwischen den Zeilen des
+         <lb facs="#facs_2_line_1789640883602_441" n="N035"/>„<rs type="bibl" ref="#hsl_work_id_7934">Exposé</rs>s“ lesen; sie wird auch in einer <rs type="place" ref="#hsl_place_id_55">Wien</rs>er Correspon
+         <lb facs="#facs_2_region_1787808657208_632_tl_37" n="N036" break="no"/>denz des <rs type="bibl" ref="#hsl_work_id_2310">Ménestrel</rs> bereits als der Protégé unserer Commission
          <lb facs="#facs_2_region_1787808657208_632_tl_38" n="N037"/>signalisirt. Das wäre, fürchte ich, ein böses Omen für das
          <lb facs="#facs_2_region_1787808657208_632_tl_39" n="N038"/>Resultat der Conferenz. Der theoretischen Correctheilt dieses
-         <lb facs="#facs_2_region_1787808657208_632_tl_40" n="N039"/><rs type="person">Meerens</rs>’schen Diapasons möchte ich nicht um die kleinste
-         <lb facs="#facs_2_region_1787808657208_632_tl_41" n="N040"/>Schwingung zu nahe treten; aber wenn sie noch zehnmal
-            </p>
+         <lb facs="#facs_2_region_1787808657208_632_tl_40" n="N039"/><rs type="person" ref="#hsl_person_id_10308">Meerens</rs>’schen Diapasons möchte ich nicht um die kleinste
+         <lb facs="#facs_2_region_1787808657208_632_tl_41" n="N040"/>Schwingung zu nahe treten; aber wenn sie noch zehnmal<space quantity="1" unit="char"/></p>
             <cb n="5"/>
-            <p>
-         <lb facs="#facs_2_region_1787808661225_635_tl_1" n="N001"/>„bequemer“, wäre und Herr <rs type="person">Meerens</rs> noch zehnmal
+            <p prev="true">
+         <lb facs="#facs_2_region_1787808661225_635_tl_1" n="N001"/>„bequemer“, wäre und Herr <rs type="person" ref="#hsl_person_id_10308">Meerens</rs> noch zehnmal
          <lb facs="#facs_2_region_1787808661225_635_tl_2" n="N002"/>„genialer“ — diese Vorzüge verschwinden meines Erachtens
          <lb facs="#facs_2_region_1787808661225_635_tl_3" n="N003"/>gegen den unendlichen Nachtheil, die so schwer errungene und
-         <lb facs="#facs_2_region_1787808661225_635_tl_4" n="N004"/>bereits so weit verbreitete Pariser Stimmung wieder preis
+         <lb facs="#facs_2_region_1787808661225_635_tl_4" n="N004"/>bereits so weit verbreitete <rs type="place" ref="#hsl_place_id_44">Paris</rs>er Stimmung wieder preis
          <lb facs="#facs_2_region_1787808661225_635_tl_5" n="N005" break="no"/>geben zu wollen. Nur jetzt, wo es sich um Einigkeit handelt,
          <lb facs="#facs_2_region_1787808661225_635_tl_6" n="N006"/>kein Schisma, keine Sectenbildung. Man darf nicht vergessen,
          <lb facs="#facs_2_region_1787808661225_635_tl_7" n="N007"/>daß ein absoluter, unfehlbarer Maßstab für die Schwingungs
@@ -1307,9 +1309,9 @@
          <lb facs="#facs_2_region_1787808661225_635_tl_10" n="N010"/>sei das einzig richtige a und alle im geringsten davon ab
          <lb facs="#facs_2_region_1787808661225_635_tl_11" n="N011" break="no"/>weichenden seien falsch, seien nicht a. Eine gewisse „Latitude“
          <lb facs="#facs_2_region_1787808661225_635_tl_12" n="N012"/>spielt hier mit, wie in so vielen physikalischen Experimenten.
-         <lb facs="#facs_2_region_1787808661225_635_tl_13" n="N013"/>Das Stimmungs-a war ein anderes zu <rs type="person">Gluck</rs>’s und ein
-         <lb facs="#facs_2_region_1787808661225_635_tl_14" n="N014"/>anderes zu <rs type="person">Meyerbeer</rs>’s Zeiten, ein anderes in <rs type="place">Wien</rs> und
-         <lb facs="#facs_2_region_1787808661225_635_tl_15" n="N015"/>ein anderes in <rs type="place">Paris</rs>, und war doch überall a, das a einer
+         <lb facs="#facs_2_region_1787808661225_635_tl_13" n="N013"/>Das Stimmungs-a war ein anderes zu <rs type="person" ref="#hsl_person_id_99">Gluck</rs>’s und ein
+         <lb facs="#facs_2_region_1787808661225_635_tl_14" n="N014"/>anderes zu <rs type="person" ref="#hsl_person_id_182">Meyerbeer</rs>’s Zeiten, ein anderes in <rs type="place" ref="#hsl_place_id_55">Wien</rs> und
+         <lb facs="#facs_2_region_1787808661225_635_tl_15" n="N015"/>ein anderes in <rs type="place" ref="#hsl_place_id_44">Paris</rs>, und war doch überall a, das a einer
          <lb facs="#facs_2_region_1787808661225_635_tl_16" n="N016"/>bestimmten Zeit, einer bestimmten Stadt. Ja zur selben Zeit
          <lb facs="#facs_2_region_1787808661225_635_tl_17" n="N017"/>und am selben Orte unterschied man früher noch zwischen
          <lb facs="#facs_2_region_1787808661225_635_tl_18" n="N018"/>„Kammerton“ und „Chorton“. Die Tonhöhe ist somit
@@ -1317,101 +1319,106 @@
          <lb facs="#facs_2_region_1787808661225_635_tl_20" n="N020"/>es bedürfte auch sonst keiner Convention, keiner Con
          <lb facs="#facs_2_region_1787808661225_635_tl_21" n="N021" break="no"/>ferenz, um verschiedene Musikstädte zur einheitlichen
          <lb facs="#facs_2_region_1787808661225_635_tl_22" n="N022"/>Anerkennung eines bestimmten Normal-a zu bewegen.
-         <lb facs="#facs_2_region_1787808661225_635_tl_23" n="N023"/>Auch das <rs type="person">Meerens</rs>’sche Normal-a ist keineswegs das schlechthin
+         <lb facs="#facs_2_region_1787808661225_635_tl_23" n="N023"/>Auch das <rs type="person" ref="#hsl_person_id_10308">Meerens</rs>’sche Normal-a ist keineswegs das schlechthin
          <lb facs="#facs_2_region_1787808661225_635_tl_24" n="N024"/>und einzig richtige, obwol es sich unter Anderm auf die
-         <lb facs="#facs_2_region_1787808661225_635_tl_25" n="N025"/>Autorität <hi rendition="#em">Hoëné <rs type="person">Wronski</rs>’s</hi> stützt, eines geistreichen
+         <lb facs="#facs_2_region_1787808661225_635_tl_25" n="N025"/>Autorität <hi rendition="#em">Hoëné <rs type="person" ref="#hsl_person_id_7136">Wronski</rs>’s</hi> stützt, eines geistreichen
          <lb facs="#facs_2_region_1787808661225_635_tl_26" n="N026"/>Schwärmers, der sein System selbst „la Philosophie
-         <lb facs="#facs_2_region_1787808661225_635_tl_27" n="N027"/>absolué“ oder „le Messianisme“ nennt und in allen Wissen
+         <lb facs="#facs_2_region_1787808661225_635_tl_27" n="N027"/>absolue“ oder „le Messianisme“ nennt und in allen Wissen
          <lb facs="#facs_2_region_1787808661225_635_tl_28" n="N028" break="no"/>schaften die absolute Wahrheit gefunden zu haben behauptet.
          <lb facs="#facs_2_region_1787808661225_635_tl_29" n="N029"/>Wir besitzen für den Normalton nicht einmal jenes unfehl
          <lb facs="#facs_2_region_1787808661225_635_tl_30" n="N030" break="no"/>bare Naturmaß, welches die Franzosen bei Einführung
          <lb facs="#facs_2_region_1787808661225_635_tl_31" n="N031"/>des metrischen Systems in der Länge des Erdmeri
-         <lb facs="#facs_2_region_1787808661225_635_tl_32" n="N032" break="no"/>dian-Quadranten gefunden — zu haben <hi rendition="#em">glaubten</hi>.*)
-         <lb facs="#facs_2_line_1789641333537_502" n="N033"/>*) Der Stalon, der in <rs type="place">Paris</rs> als „Mètre“ aufbewahrt wird, 
-         <lb facs="#facs_2_line_1789641336753_505" n="N034"/>ist keineswegs der zehnmillionste Theil des nördlichen Erdmeridian-
-         <lb facs="#facs_2_line_1789641339770_508" n="N035"/>Quadranten, sondern ganz ebenso ein künstliches Maß, wie z.B. die
-         <lb facs="#facs_2_line_1789641343170_511" n="N036"/>Wiener Klaster. <hi rendition="#em"><rs type="person">Bessel</rs></hi>, der gefeierte Königsberger Astronom, hat
-         <lb facs="#facs_2_line_1789641346420_514" n="N037"/>zuerst auf das Widersinnige und Unausführbare in Bezug auf die
-         <lb facs="#facs_2_line_1789641350988_517" n="N038"/>allgemeine Einführung eines <hi rendition="#em">Naturmaßes für Längen</hi><space quantity="1" unit="char"/>
-         <lb facs="#facs_2_line_1789641354503_520" n="N039"/>hingewiesen. Nach einer hundertjährigen Arbeit hat man noch kaum
-         <lb facs="#facs_2_line_1789641357687_523" n="N040"/>den vierten Theil des Quadranten gemessen, und jede neue Messung
-         <lb facs="#facs_2_line_1789641360487_526" n="N041"/>ändert wieder die Resultate der früheren Messungen
-            </p>
+         <lb facs="#facs_2_region_1787808661225_635_tl_32" n="N032" break="no"/>dian-Quadranten gefunden — zu haben <hi rendition="#em">glaubten</hi>.
+            <note type="footnote" n="*)">
+            <lb facs="#facs_2_line_1789641333537_502" n="N033"/>Der Etalon, der in <rs type="place" ref="#hsl_place_id_44">Paris</rs> als „Mètre“ aufbewahrt wird, 
+            <lb facs="#facs_2_line_1789641336753_505" n="N034"/>ist keineswegs der zehnmillionste Theil des nördlichen Erdmeridian-
+            <lb facs="#facs_2_line_1789641339770_508" n="N035"/>Quadranten, sondern ganz ebenso ein künstliches Maß, wie z.B. die
+            <lb facs="#facs_2_line_1789641343170_511" n="N036"/><rs type="place" ref="#hsl_place_id_55">Wien</rs>er Klafter. <hi rendition="#em"><rs type="person" ref="#hsl_person_id_10369">Bessel</rs></hi>, der gefeierte <rs type="place" ref="#hsl_place_id_86">Königsberg</rs>er Astronom, hat
+            <lb facs="#facs_2_line_1789641346420_514" n="N037"/>zuerst auf das Widersinnige und Unausführbare in Bezug auf die
+            <lb facs="#facs_2_line_1789641350988_517" n="N038"/>allgemeine Einführung eines <hi rendition="#em">Naturmaßes für Längen</hi><space quantity="1" unit="char"/>
+            <lb facs="#facs_2_line_1789641354503_520" n="N039"/>hingewiesen. Nach einer hundertjährigen Arbeit hat man noch kaum
+            <lb facs="#facs_2_line_1789641357687_523" n="N040"/>den vierten Theil des Quadranten gemessen, und jede neue Messung
+            <lb facs="#facs_2_line_1789641360487_526" n="N041"/>ändert wieder die Resultate der früheren Messungen.
+            </note><space quantity="1" unit="char"/></p>
             <cb n="6"/>
             <p>
          <lb facs="#facs_2_region_1787808665073_638_tl_1" n="N001"/>Die Bemühungen, auch in der Stimmungseinheit Secten zu
          <lb facs="#facs_2_region_1787808665073_638_tl_2" n="N002"/>bilden, sind nicht neu. Gleich nach der Einführung des
-         <lb facs="#facs_2_region_1787808665073_638_tl_3" n="N003"/>Diapason normal in <rs type="place">Frankreich</rs> erhoben sich in <rs type="place">Deutschland</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_2_region_1787808665073_638_tl_3" n="N003"/>Diapason normal in <rs type="place" ref="#hsl_place_id_21">Frankreich</rs> erhoben sich in <rs type="place" ref="#hsl_place_id_14">Deutschland</rs><space quantity="1" unit="char"/>
          <lb facs="#facs_2_region_1787808665073_638_tl_4" n="N004"/>einzelne Stimmen, die eine etwas tiefere Stimmung für
          <lb facs="#facs_2_region_1787808665073_638_tl_5" n="N005"/><hi rendition="#em">noch</hi> besser erklärten. Ich erinnere mich namentlich eines
-         <lb facs="#facs_2_region_1787808665073_638_tl_6" n="N006"/>renommirten Gesanglehrers und Akustikers, <hi rendition="#em"><rs type="person">Näke</rs></hi> aus
-         <lb facs="#facs_2_region_1787808665073_638_tl_7" n="N007"/><rs type="place">Dresden</rs>, der im Jahre 1861 auch in <rs type="place">Wien</rs> lebhaft Propa
+         <lb facs="#facs_2_region_1787808665073_638_tl_6" n="N006"/>renommirten Gesanglehrers und Akustikers, <hi rendition="#em"><rs type="person" ref="#hsl_person_id_10370">Näke</rs></hi> aus
+         <lb facs="#facs_2_region_1787808665073_638_tl_7" n="N007"/><rs type="place" ref="#hsl_place_id_15">Dresden</rs>, der im Jahre <date>1861</date> auch in <rs type="place" ref="#hsl_place_id_55">Wien</rs> lebhaft Propa
          <lb facs="#facs_2_region_1787808665073_638_tl_8" n="N008" break="no"/>ganda machte für sein tieferes a von 838 Schwingungen.
-         <lb facs="#facs_2_region_1787808665073_638_tl_9" n="N009"/>In <rs type="place">Wien</rs> handelte es sich aber damals gerade um die Ein
-         <lb facs="#facs_2_region_1787808665073_638_tl_10" n="N010" break="no"/>führung des Pariser Diapason, und wenn es der Beredtsam
-         <lb facs="#facs_2_region_1787808665073_638_tl_11" n="N011" break="no"/>keit dieses genialsten Apostels der „<rs type="person">Mozart</rs>-Stimmung“ ge
+         <lb facs="#facs_2_region_1787808665073_638_tl_9" n="N009"/>In <rs type="place" ref="#hsl_place_id_55">Wien</rs> handelte es sich aber damals gerade um die Ein
+         <lb facs="#facs_2_region_1787808665073_638_tl_10" n="N010" break="no"/>führung des <rs type="place" ref="#hsl_place_id_44">Paris</rs>er Diapason, und wenn es der Beredtsam
+         <lb facs="#facs_2_region_1787808665073_638_tl_11" n="N011" break="no"/>keit dieses genialsten Apostels der „<rs type="person" ref="#hsl_person_id_189">Mozart</rs>-Stimmung“ ge
          <lb facs="#facs_2_region_1787808665073_638_tl_12" n="N012" break="no"/>lungen wäre, durchzudringen, so hätte er uns von dem
-         <lb facs="#facs_2_region_1787808665073_638_tl_13" n="N013"/>übrigen musikalischen <rs type="place">Europa</rs> glücklich isolirt. Vielleicht war
-         <lb facs="#facs_2_region_1787808665073_638_tl_14" n="N014"/>Herr <rs type="person">Näke</rs> wirklich klüger als die Anhänger der <rs type="place">französisch</rs>en
-         <lb facs="#facs_2_region_1787808665073_638_tl_15" n="N015"/>Stimmung, vielleicht ist es auch Herr Charles <rs type="person">Meerens</rs> —
-         <lb facs="#facs_2_region_1787808665073_638_tl_16" n="N016"/>aber der Klügere gibt nach. Herr Näke reiste ab, und Mi
-         <lb facs="#facs_2_region_1787808665073_638_tl_17" n="N017" break="no"/>nister <rs type="person">Schmerling</rs> decretirte uns unbeirrt die unschätzbare
-         <lb facs="#facs_2_region_1787808665073_638_tl_18" n="N018"/>Wohlthat des Pariser Diapason, d. h. die Herabsetzung der
+         <lb facs="#facs_2_region_1787808665073_638_tl_13" n="N013"/>übrigen musikalischen <rs type="place" ref="#hsl_place_id_19">Europa</rs> glücklich isolirt. Vielleicht war
+         <lb facs="#facs_2_region_1787808665073_638_tl_14" n="N014"/>Herr <rs type="person" ref="#hsl_person_id_10370">Näke</rs> wirklich klüger als die Anhänger der <rs type="place" ref="#hsl_place_id_21">französisch</rs>en
+         <lb facs="#facs_2_region_1787808665073_638_tl_15" n="N015"/>Stimmung, vielleicht ist es auch Herr Charles <rs type="person" ref="#hsl_person_id_10308">Meerens</rs> —
+         <lb facs="#facs_2_region_1787808665073_638_tl_16" n="N016"/>aber der Klügere gibt nach. Herr <rs type="person" ref="#hsl_person_id_10370">Näke</rs> reiste ab, und Mi
+         <lb facs="#facs_2_region_1787808665073_638_tl_17" n="N017" break="no"/>nister <rs type="person" ref="#hsl_person_id_3785">Schmerling</rs> decretirte uns unbeirrt die unschätzbare
+         <lb facs="#facs_2_region_1787808665073_638_tl_18" n="N018"/>Wohlthat des <rs type="place" ref="#hsl_place_id_44">Paris</rs>er Diapason, d. h. die Herabsetzung der
          <lb facs="#facs_2_region_1787808665073_638_tl_19" n="N019"/>damaligen enorm hohen Orchesterstimmung um fast einen
          <lb facs="#facs_2_region_1787808665073_638_tl_20" n="N020"/>halben Ton. Das war ein großes Resultat, das viel Mühe,
-         <lb facs="#facs_2_region_1787808665073_638_tl_21" n="N021"/>viel Streit und namentlich viel Geld kostete,*) ein Resultat,
+         <lb facs="#facs_2_region_1787808665073_638_tl_21" n="N021"/>viel Streit und namentlich viel Geld kostete,
+            <note type="footnote" n="**)">
+            <lb facs="#facs_2_line_1789643376364_603" n="N039"/>Die Anschaffung neuer Blasinstrumente für die beiden Hof
+            <lb facs="#facs_2_line_1789643379299_606" n="N040" break="no"/>theater und die Hofcapelle erheischte einen Aufwand von 10.846 fl.
+            </note>
+            ein Resultat,
          <lb facs="#facs_2_region_1787808665073_638_tl_22" n="N022"/>das seither immer werthvoller geworden in dem Maße, als
          <lb facs="#facs_2_region_1787808665073_638_tl_23" n="N023"/>andere Staaten sich gleichfalls demselben anschlossen. Würde
          <lb facs="#facs_2_region_1787808665073_638_tl_24" n="N024"/>diese Errungenschaft aus irgend einem akademischen Grunde
          <lb facs="#facs_2_region_1787808665073_638_tl_25" n="N025"/>wieder in Frage gestellt — ich möchte es fast ein Unglück
-         <lb facs="#facs_2_region_1787808665073_638_tl_26" n="N026"/>nennen. Wer seinerzeit so lebhaft wie ich für die Pariser
+         <lb facs="#facs_2_region_1787808665073_638_tl_26" n="N026"/>nennen. Wer seinerzeit so lebhaft wie ich für die <rs type="place" ref="#hsl_place_id_44">Paris</rs>er
          <lb facs="#facs_2_region_1787808665073_638_tl_27" n="N027"/>Stimmung plaidirt und an ihrer Durchführung mitgewirkt
          <lb facs="#facs_2_region_1787808665073_638_tl_28" n="N028"/>hat, dem verzeiht man wol angesichts der neuen bedenklichen
          <lb facs="#facs_2_region_1787808665073_638_tl_29" n="N029"/>Symptome auch ein bischen Eifer.
-         <lb facs="#facs_2_region_1787808665073_638_tl_30" n="N030"/>Man wendet uns ein, daß unsere Pariser Stimmung
+            </p><p>
+         <lb facs="#facs_2_region_1787808665073_638_tl_30" n="N030"/>Man wendet uns ein, daß unsere <rs type="place" ref="#hsl_place_id_44">Paris</rs>er Stimmung
          <lb facs="#facs_2_region_1787808665073_638_tl_31" n="N031"/>ja seit zwanzig Jahren wieder merklich gestiegen sei; das ist
          <lb facs="#facs_2_region_1787808665073_638_tl_32" n="N032"/>leider wahr. Es wird aber mit jeder andern Stimmung
          <lb facs="#facs_2_region_1787808665073_638_tl_33" n="N033"/>ebenso der Fall sein, wenn nicht auf deren Einhaltung sorg
-         <lb facs="#facs_2_region_1787808665073_638_tl_34" n="N034" break="no"/>fältig geachtet wird. Das „Exposé“ der Gesellschaft der
+         <lb facs="#facs_2_region_1787808665073_638_tl_34" n="N034" break="no"/>fältig geachtet wird. Das „<rs type="bibl" ref="#hsl_work_id_7934">Exposé</rs>“ der Gesellschaft der
          <lb facs="#facs_2_region_1787808665073_638_tl_35" n="N035"/>Musikfreunde constatirt selbst, daß „die Normalstimmung in
-         <lb facs="#facs_2_region_1787808665073_638_tl_36" n="N036"/>ganz <rs type="place">Frankreich</rs> seit fünfundzwanzig Jahren vollkommen un
+         <lb facs="#facs_2_region_1787808665073_638_tl_36" n="N036"/>ganz <rs type="place" ref="#hsl_place_id_21">Frankreich</rs> seit fünfundzwanzig Jahren vollkommen un
          <lb facs="#facs_2_region_1787808665073_638_tl_37" n="N037" break="no"/>verändert geblieben ist“. Offenbar hat man dort fleißig con
-         <lb facs="#facs_2_region_1787808665073_638_tl_38" n="N038" break="no"/>trolirt und nicht durch Sorglosigkeit es so weit kommen
-         <lb facs="#facs_2_line_1789643376364_603" n="N039"/>*) Die Anschaffung neuer Blasinstrumente für die beiden Hof
-         <lb facs="#facs_2_line_1789643379299_606" n="N040" break="no"/>theater und die Hofcapelle erheischte einen Aufwand von 10.846 fl.
-            </p>
+         <lb facs="#facs_2_region_1787808665073_638_tl_38" n="N038" break="no"/>trolirt und nicht durch Sorglosigkeit es so weit kommen<space quantity="1" unit="char"/></p>
             <pb facs="#facs_3" n="3" xml:id="img_0003"/>
             <cb n="7"/>
-            <p>
-         <lb facs="#facs_3_region_1787808679076_644_tl_1" n="N001"/>lassen, wie in <rs type="place">Wien</rs>. Gesetze müssen eben nicht blos gege
+            <p prev="true">
+         <lb facs="#facs_3_region_1787808679076_644_tl_1" n="N001"/>lassen, wie in <rs type="place" ref="#hsl_place_id_55">Wien</rs>. Gesetze müssen eben nicht blos gege
          <lb facs="#facs_3_region_1787808679076_644_tl_2" n="N002" break="no"/>ben, sondern auch eingehalten und überwacht werden.
          <lb facs="#facs_3_region_1787808679076_644_tl_3" n="N003"/>Und das ist allerdings ein wichtiger Punkt, meines Er
          <lb facs="#facs_3_region_1787808679076_644_tl_4" n="N004" break="no"/>achtens der allerwichtigste in dieser Angelegenheit. Die Zurück
          <lb facs="#facs_3_region_1787808679076_644_tl_5" n="N005" break="no"/>führung unserer allmälig höher gewordenen Stimmung auf
          <lb facs="#facs_3_region_1787808679076_644_tl_6" n="N006"/>ihren normalen Stand ist unerläßlich. Sie wird bei gutem
          <lb facs="#facs_3_region_1787808679076_644_tl_7" n="N007"/>Willen und mit einigen unbedeutenden Manipulationen an
-         <lb facs="#facs_3_region_1787808679076_644_tl_8" n="N008"/>den Blasinstrumenten (die ja eigens nach dem <rs type="place">französisch</rs>en
+         <lb facs="#facs_3_region_1787808679076_644_tl_8" n="N008"/>den Blasinstrumenten (die ja eigens nach dem <rs type="place" ref="#hsl_place_id_21">französisch</rs>en
          <lb facs="#facs_3_region_1787808679076_644_tl_9" n="N009"/>Diapason verfertigt wurden) leicht herzustellen sein. Director
-         <lb facs="#facs_3_region_1787808679076_644_tl_10" n="N010"/><hi rendition="#em"><rs type="person">Jahn</rs></hi> hat auch die lobenswerthe Absicht ausgesprochen, diese
+         <lb facs="#facs_3_region_1787808679076_644_tl_10" n="N010"/><hi rendition="#em"><rs type="person" ref="#hsl_person_id_979">Jahn</rs></hi> hat auch die lobenswerthe Absicht ausgesprochen, diese
          <lb facs="#facs_3_region_1787808679076_644_tl_11" n="N011"/>Maßregel unverzüglich und unabhängig von den Berathungen
          <lb facs="#facs_3_region_1787808679076_644_tl_12" n="N012"/>der „Conferenz“ auszuführen. Unsere Sänger werden es ihm
-         <lb facs="#facs_3_region_1787808679076_644_tl_13" n="N013"/>danken, denn das <rs type="place">französisch</rs>e Diapason gewährt jeder Stimm
+         <lb facs="#facs_3_region_1787808679076_644_tl_13" n="N013"/>danken, denn das <rs type="place" ref="#hsl_place_id_21">französisch</rs>e Diapason gewährt jeder Stimm
          <lb facs="#facs_3_region_1787808679076_644_tl_14" n="N014" break="no"/>gattung die entsprechende Entfaltung. Daß eine noch <hi rendition="#em">tiefere</hi><space quantity="1" unit="char"/>
          <lb facs="#facs_3_region_1787808679076_644_tl_15" n="N015"/>Stimmung überdies ihre praktischen Nachtheile hätte, das werden
          <lb facs="#facs_3_region_1787808679076_644_tl_16" n="N016"/>unsere hohen Tenore am besten bestätigen; in vielen Rollen
          <lb facs="#facs_3_region_1787808679076_644_tl_17" n="N017"/>wäre es um die glänzendste Lage ihrer Stimme geschehen
-         <lb facs="#facs_3_region_1787808679076_644_tl_18" n="N018"/>und den Max im „<rs type="bibl">Freischütz</rs>“ würde gar keiner mehr singen.
+         <lb facs="#facs_3_region_1787808679076_644_tl_18" n="N018"/>und den <rs type="person" ref="#hsl_person_id_2885">Max</rs> im „<rs type="bibl" ref="#hsl_work_id_236">Freischütz</rs>“ würde gar keiner mehr singen.
          <lb facs="#facs_3_region_1787808679076_644_tl_19" n="N019"/>Utopischen Hoffnungen auf ein unwandelbares Feststehen
          <lb facs="#facs_3_region_1787808679076_644_tl_20" n="N020"/>irgend einer Normalstimmung darf man sich übrigens nicht
          <lb facs="#facs_3_region_1787808679076_644_tl_21" n="N021"/>hingeben. Erhöht sich doch die Orchesterstimmung oft schon im
          <lb facs="#facs_3_region_1787808679076_644_tl_22" n="N022"/>Verlaufe einer Opernvorstellung, namentlich wenn die In
-         <lb facs="#facs_3_region_1787808679076_644_tl_23" n="N023" break="no"/>strumente sich bedeutend erwärmen. Nach <rs type="person">Näke</rs>’s Messungen
-         <lb facs="#facs_3_region_1787808679076_644_tl_24" n="N024"/>im Jahre 1861 stieg im Kärntnerthor-Orchester das dama
+         <lb facs="#facs_3_region_1787808679076_644_tl_23" n="N023" break="no"/>strumente sich bedeutend erwärmen. Nach <rs type="person" ref="#hsl_person_id_10370">Näke</rs>’s Messungen
+         <lb facs="#facs_3_region_1787808679076_644_tl_24" n="N024"/>im Jahre <date>1861</date> stieg im Kärntnerthor-Orchester das dama
          <lb facs="#facs_3_region_1787808679076_644_tl_25" n="N025" break="no"/>lige a von 932 Schwingungen im letzten Acte der Oper
-         <lb facs="#facs_3_region_1787808679076_644_tl_26" n="N026"/>„<rs type="bibl">Norma</rs>“ beinahe auf 936. Daß man am Schlusse einer
+         <lb facs="#facs_3_region_1787808679076_644_tl_26" n="N026"/>„<rs type="bibl" ref="#hsl_work_id_81">Norma</rs>“ beinahe auf 936. Daß man am Schlusse einer
          <lb facs="#facs_3_region_1787808679076_644_tl_27" n="N027"/>Oper zu hoch aufhört, ist kaum zu vermeiden; zu vermeiden
          <lb facs="#facs_3_region_1787808679076_644_tl_28" n="N028"/>ist aber, daß man an jedem nächsten Abende gleich zu hoch
          <lb facs="#facs_3_line_1789643802268_645" n="N029"/>anfängt.
+            </p><p>
          <lb facs="#facs_3_region_1787808679076_644_tl_29" n="N030"/>Eine besondere Schwierigkeit bereiten überall, wo es
          <lb facs="#facs_3_region_1787808679076_644_tl_30" n="N031"/>sich um Unification der Stimmung handelt, die <hi rendition="#em">Militär
          <lb facs="#facs_3_region_1787808679076_644_tl_31" n="N032" break="no"/>musiken</hi>. Da sie im Freien spielen und auf größere
@@ -1421,10 +1428,10 @@
          <lb facs="#facs_3_region_1787808679076_644_tl_35" n="N036" break="no"/>stimmen hinweg. Wenn es auch in der Musik „berechtigte
          <lb facs="#facs_3_region_1787808679076_644_tl_36" n="N037"/>Eigenthümlichkeiten“ gibt, die geschont werden müssen, so
          <lb facs="#facs_3_region_1787808679076_644_tl_37" n="N038"/>gehört ohne Zweifel die höhere Stimmung der Militärbanden
-         <lb facs="#facs_3_region_1787808679076_644_tl_38" n="N039"/>dazu. Ob es gerathen wäre, sie zu der tiefen Pariser Stim
+         <lb facs="#facs_3_region_1787808679076_644_tl_38" n="N039"/>dazu. Ob es gerathen wäre, sie zu der tiefen <rs type="place" ref="#hsl_place_id_44">Paris</rs>er Stim
          <lb facs="#facs_3_region_1787808679076_644_tl_39" n="N040" break="no"/>mung zu zwingen, möchte ich selbst, abgesehen von den enor</p>
             <cb n="8"/>
-            <p>
+            <p prev="true">
          <lb facs="#facs_3_region_1787808682773_647_tl_1" n="N001" break="no"/>men Kosten für so viele neue Blasinstrumente, fast bezweifeln.
          <lb facs="#facs_3_region_1787808682773_647_tl_2" n="N002"/>Gehört doch eine Nothwendigkeit des Zusammenwirkens von
          <lb facs="#facs_3_region_1787808682773_647_tl_3" n="N003"/>Militär- und Civilcapellen bei uns zu den seltensten Aus
@@ -1439,26 +1446,27 @@
          <lb facs="#facs_3_region_1787808682773_647_tl_12" n="N012" break="no"/>danzen wären für die Zukunft im Verordnungswege unmög
          <lb facs="#facs_3_region_1787808682773_647_tl_13" n="N013" break="no"/>lich zu machen, am wirksamsten vielleicht durch Wieder
          <lb facs="#facs_3_region_1787808682773_647_tl_14" n="N014" break="no"/>besetzung des eingegangenen Postens eines k. k. Armee-Capell
-         <lb facs="#facs_3_region_1787808682773_647_tl_15" n="N015" break="no"/>meisters, welcher die gleichmäßige Stimmung aller Regiments
-         <lb facs="#facs_3_region_1787808682773_647_tl_16" n="N016" break="no"/>Capellen einzuführen und stetig zu überwachen hätte. Auch
+         <lb facs="#facs_3_region_1787808682773_647_tl_15" n="N015" break="no"/>meisters, welcher die gleichmäßige Stimmung aller Regiments-
+         <lb facs="#facs_3_region_1787808682773_647_tl_16" n="N016"/>Capellen einzuführen und stetig zu überwachen hätte. Auch
          <lb facs="#facs_3_region_1787808682773_647_tl_17" n="N017"/>die Rücksicht auf Uebereinstimmung mit dem Auslande
          <lb facs="#facs_3_region_1787808682773_647_tl_18" n="N018"/>fällt hier weg, da unsere Regimenter mit denen fremder
          <lb facs="#facs_3_region_1787808682773_647_tl_19" n="N019"/>Staaten sich nicht zu begegnen pflegen, um harmonisch
          <lb facs="#facs_3_region_1787808682773_647_tl_20" n="N020"/>zusammenzuwirken; im Gegentheile.
+            </p><p>
          <lb facs="#facs_3_region_1787808682773_647_tl_21" n="N021"/>Wir kommen zum Schlusse. Für den Versuch, eine ein
          <lb facs="#facs_3_region_1787808682773_647_tl_22" n="N022" break="no"/>heitliche musikalische Normalstimmung in allen Ländern durch
-         <lb facs="#facs_3_region_1787808682773_647_tl_23" n="N023" break="no"/>zusetzen, schuldet man den Wiener Antragstellern den auf
+         <lb facs="#facs_3_region_1787808682773_647_tl_23" n="N023" break="no"/>zusetzen, schuldet man den <rs type="place" ref="#hsl_place_id_55">Wien</rs>er Antragstellern den auf
          <lb facs="#facs_3_region_1787808682773_647_tl_24" n="N024" break="no"/>richtigsten Dank. Diese Einigung scheint mir aber gegen
          <lb facs="#facs_3_region_1787808682773_647_tl_25" n="N025" break="no"/>wärtig nur in der Form erreichbar und wünschenswerth, daß
          <lb facs="#facs_3_region_1787808682773_647_tl_26" n="N026"/>sämmtliche dem Diapason normal bisher ferngebliebenen
-         <lb facs="#facs_3_region_1787808682773_647_tl_27" n="N027"/>Staaten eingeladen werden, dieser <hi rendition="#em"><rs type="place">französisch</rs>en Nor
+         <lb facs="#facs_3_region_1787808682773_647_tl_27" n="N027"/>Staaten eingeladen werden, dieser <hi rendition="#em"><rs type="place" ref="#hsl_place_id_21">französisch</rs>en Nor
          <lb facs="#facs_3_region_1787808682773_647_tl_28" n="N028" break="no"/>malstimmung</hi> gleichfalls beizutreten. Ob hiezu eine
          <lb facs="#facs_3_region_1787808682773_647_tl_29" n="N029"/>förmliche internationale Conferenz zahlreicher fremder Bevoll
          <lb facs="#facs_3_region_1787808682773_647_tl_30" n="N030" break="no"/>mächtigter nothwendig sei, wage ich nicht zu entscheiden.
          <lb facs="#facs_3_region_1787808682773_647_tl_31" n="N031"/>Möglich, daß dadurch die gewünschte Einigung rascher erzielt
          <lb facs="#facs_3_region_1787808682773_647_tl_32" n="N032"/>wird, als auf schriftlichem, diplomatischem Wege. Sollte aber
          <lb facs="#facs_3_region_1787808682773_647_tl_33" n="N033"/>der den fremden Delegirten hier vorzulegende Antrag nicht
-         <lb facs="#facs_3_region_1787808682773_647_tl_34" n="N034"/>einfach auf den Anschluß an das <rs type="place">französisch</rs>e Diapason lauten;
+         <lb facs="#facs_3_region_1787808682773_647_tl_34" n="N034"/>einfach auf den Anschluß an das <rs type="place" ref="#hsl_place_id_21">französisch</rs>e Diapason lauten;
          <lb facs="#facs_3_region_1787808682773_647_tl_35" n="N035"/>sollten erst die verschiedensten Stimmgabeln neuerdings probirt,
          <lb facs="#facs_3_region_1787808682773_647_tl_36" n="N036"/>Vibrationen gezählt und protocollirt und alle erdenklichen
          <lb facs="#facs_3_region_1787808682773_647_tl_37" n="N037"/>Abänderungs-Vorschläge discutirt werden, dann — fürchte

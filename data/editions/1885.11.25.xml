@@ -108,7 +108,7 @@
       <revisionDesc status="final">
          <change who="athell" when="2026-09-10">Transkribus OCR und Lektorat.</change>
          <change who="fsanzlazaro" when="2026-10-18">Transformierung der Daten des Transkribus TEI-Export mit "editions.xsl".</change>
-         <change who="awilfing" when="">Formatierung und Referenzen eingefügt.</change>
+         <change who="awilfing" when="2026-12-13">Formatierung und Referenzen eingefügt.</change>
          <change who="awilfing" when="">Letztkorrektur für Zwischenrelease.</change>
       </revisionDesc>
    </teiHeader>
@@ -1113,18 +1113,18 @@
             <cb n="1"/>
             <lb facs="#facs_1_region_1787808877068_780_tl_1" n="N001"/><head type="h1">Concerte.</head>
             <p>
-         <lb facs="#facs_1_region_1787808877068_780_tl_2" n="N002"/>Ed. H. <hi rendition="#em">Anton <rs type="person">Rubinstein</rs></hi><rs type="person"/> bietet uns einen
+         <lb facs="#facs_1_region_1787808877068_780_tl_2" n="N002"/><rs type="person" ref="#hsl_person_id_1">Ed. H.</rs><space quantity="1" unit="char"/><hi rendition="#em">Anton <rs type="person" ref="#hsl_person_id_244">Rubinstein</rs></hi> bietet uns einen
          <lb facs="#facs_1_region_1787808877068_780_tl_3" n="N003"/>Concertcyklus von nicht weniger als sieben Abenden in ganz
          <lb facs="#facs_1_region_1787808877068_780_tl_4" n="N004"/>neuer Form: eine gespielte Geschichte der Claviermusik von
          <lb facs="#facs_1_region_1787808877068_780_tl_5" n="N005"/>deren Anfängen bis auf die Gegenwart. Ausdrücklich an
          <lb facs="#facs_1_region_1787808877068_780_tl_6" n="N006" break="no"/>gekündigt hat er diese Tendenz keineswegs; nicht einmal in
          <lb facs="#facs_1_region_1787808877068_780_tl_7" n="N007"/>dem Titel, welcher einfach „Cylkus von 7 Claviervorträgen“
          <lb facs="#facs_1_region_1787808877068_780_tl_8" n="N008"/>lautet. Durch diese ganz allgemeine Bezeichnung wahrt sich
-         <lb facs="#facs_1_region_1787808877068_780_tl_9" n="N009"/><rs type="person">Rubinstein</rs> völlig freie Hand, zu spielen, was und wie viel
+         <lb facs="#facs_1_region_1787808877068_780_tl_9" n="N009"/><rs type="person" ref="#hsl_person_id_244">Rubinstein</rs> völlig freie Hand, zu spielen, was und wie viel
          <lb facs="#facs_1_region_1787808877068_780_tl_10" n="N010"/>er will. Er hat kein „historisches Concert“ versprochen, keine
          <lb facs="#facs_1_region_1787808877068_780_tl_11" n="N011"/>illustrirte „Entwicklung der Clavier-Composition“; so ist denn
          <lb facs="#facs_1_region_1787808877068_780_tl_12" n="N012"/>auch Niemand berechtigt, aus diesem Gesichtspunkte, den uns
-         <lb facs="#facs_1_region_1787808877068_780_tl_13" n="N013"/>ja <rs type="person">Rubinstein</rs> nicht octroyirt, Einwendungen gegen das Pro
+         <lb facs="#facs_1_region_1787808877068_780_tl_13" n="N013"/>ja <rs type="person" ref="#hsl_person_id_244">Rubinstein</rs> nicht octroyirt, Einwendungen gegen das Pro
          <lb facs="#facs_1_region_1787808877068_780_tl_14" n="N014" break="no"/>gramm zu erheben. Gewiß. Aber der ganze Inhalt und
          <lb facs="#facs_1_region_1787808877068_780_tl_15" n="N015"/>die chronologische Anordnung der „Sieben Claviervorträge“
          <lb facs="#facs_1_region_1787808877068_780_tl_16" n="N016"/>bekennt doch unverblümt, was diese Aufschrift verschweigt:
@@ -1132,35 +1132,37 @@
          <lb facs="#facs_1_region_1787808877068_780_tl_18" n="N018" break="no"/>sirend mit dieser Tendenz, glauben wir immerhin einige
          <lb facs="#facs_1_region_1787808877068_780_tl_19" n="N019"/>Bemerkungen und Wünsche im Interesse eines so anziehen
          <lb facs="#facs_1_region_1787808877068_780_tl_20" n="N020" break="no"/>den und bildenden Unternehmens aussprechen zu dürfen.
-         <lb facs="#facs_1_region_1787808877068_780_tl_21" n="N021"/><rs type="person">Rubinstein</rs>’s Sieben Abende sollen ebenso vielen Perioden
-         <lb facs="#facs_1_region_1787808877068_780_tl_22" n="N022"/>der Claviermusik entsprechen.*) Der erste Abend umfaßt
+         <lb facs="#facs_1_region_1787808877068_780_tl_21" n="N021"/><rs type="person" ref="#hsl_person_id_244">Rubinstein</rs>’s Sieben Abende sollen ebenso vielen Perioden
+         <lb facs="#facs_1_region_1787808877068_780_tl_22" n="N022"/>der Claviermusik entsprechen.
+            <note type="footnote" n="*)">
+            <lb facs="#facs_1_line_1789047391183_88" n="N033"/>Wer sich vollständig in dieser Materie zu orientiren wünscht,
+            <lb facs="#facs_1_line_1789047394318_91" n="N034"/>dem empfehlen wir das ungemein fleißig und kenntnißreich zusam
+            <lb facs="#facs_1_line_1789047397968_94" n="N035" break="no"/>mengestellte „<rs type="bibl" ref="#hsl_work_id_3359">Handbuch der Clavier-Literatur</rs>“ von <hi rendition="#em">Adolph
+            <lb facs="#facs_1_line_1789047401401_97" n="N036"/><rs type="person" ref="#hsl_person_id_5063">Prosniz</rs></hi>. (<rs type="place" ref="#hsl_place_id_55">Wien</rs> bei <rs type="person" ref="#hsl_person_id_5973">Wetzler</rs>, <date>1884</date>.)
+            </note>
+            Der erste Abend umfaßt
          <lb facs="#facs_1_region_1787808877068_780_tl_23" n="N023"/>weitaus den größten Zeitraum, etwa zwei Jahrhunderte,
-         <lb facs="#facs_1_region_1787808877068_780_tl_24" n="N024"/>nämlich von William <hi rendition="#em"><rs type="person">Bird</rs></hi> (geboren 1540) bis <hi rendition="#em"><rs type="person">Mozart</rs></hi><space quantity="1" unit="char"/>
-         <lb facs="#facs_1_region_1787808877068_780_tl_25" n="N025"/>(geboren 1756). Er enthält auch die meisten Namen: zehn
+         <lb facs="#facs_1_region_1787808877068_780_tl_24" n="N024"/>nämlich von William <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1353">Bird</rs></hi> (geboren <date>1540</date>) bis <hi rendition="#em"><rs type="person" ref="#hsl_person_id_189">Mozart</rs></hi><space quantity="1" unit="char"/>
+         <lb facs="#facs_1_region_1787808877068_780_tl_25" n="N025"/>(geboren <date>1756</date>). Er enthält auch die meisten Namen: zehn
          <lb facs="#facs_1_region_1787808877068_780_tl_26" n="N026"/>Tonsetzer mit 36 Stücken. Das ist etwas viel. Wir hätten
-         <lb facs="#facs_1_region_1787808877068_780_tl_27" n="N027"/>die steifen Compositionen der Engländer <hi rendition="#em"><rs type="person">Bird</rs></hi> und <hi rendition="#em"><rs type="person">Bull</rs></hi>,
+         <lb facs="#facs_1_region_1787808877068_780_tl_27" n="N027"/>die steifen <rs type="bibl" ref="#hsl_work_id_8050 #hsl_work_id_8051">Compositionen</rs> der Engländer <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1353">Bird</rs></hi> und <hi rendition="#em"><rs type="person" ref="#hsl_person_id_2659">Bull</rs></hi>,
          <lb facs="#facs_1_region_1787808877068_780_tl_28" n="N028"/>die nur Interesse für den Historiker, nicht für das Publi
          <lb facs="#facs_1_region_1787808877068_780_tl_29" n="N029" break="no"/>cum haben, übrigens auch ohne Einfluß auf die weitere
          <lb facs="#facs_1_region_1787808877068_780_tl_30" n="N030"/>Kunstentwicklung blieben, dem Concertgeber gern erlassen.
-         <lb facs="#facs_1_region_1787808877068_780_tl_31" n="N031"/>Von den interessanten Genrebildchen <hi rendition="#em"><rs type="person">Couperin</rs>’s</hi> und
-         <lb facs="#facs_1_region_1787808877068_780_tl_32" n="N032"/><hi rendition="#em"><rs type="person">Rameau</rs>’s</hi> mochten wol zwei bis drei genügen, während
-         <lb facs="#facs_1_line_1789047391183_88" n="N033"/>*) Wer sich vollständig in dieser Materie zu orientiren wünscht,
-         <lb facs="#facs_1_line_1789047394318_91" n="N034"/>dem empfehlen wir das ungemein fleißig und kenntnißreich zusam
-         <lb facs="#facs_1_line_1789047397968_94" n="N035" break="no"/>mengestellte „Handbuch der Clavier-Literatur“ von <hi rendition="#em">Adolph
-         <lb facs="#facs_1_line_1789047401401_97" n="N036"/><rs type="person">Prosniz</rs></hi>. (<rs type="place">Wien</rs> bei <rs type="person">Wetzler</rs>, 1884.)
-            </p>
+         <lb facs="#facs_1_region_1787808877068_780_tl_31" n="N031"/>Von den interessanten Genrebildchen <hi rendition="#em"><rs type="person" ref="#hsl_person_id_4488">Couperin</rs>’s</hi> und
+         <lb facs="#facs_1_region_1787808877068_780_tl_32" n="N032"/><hi rendition="#em"><rs type="person" ref="#hsl_person_id_227">Rameau</rs>’s</hi> mochten wol zwei bis drei genügen, während<space quantity="1" unit="char"/></p>
             <cb n="2"/>
-            <p>
+            <p prev="true">
          <lb facs="#facs_1_region_1787808881396_783_tl_1" n="N001"/>sie in dem Programm zehn Nummern füllen. Wenn
-         <lb facs="#facs_1_region_1787808881396_783_tl_2" n="N002"/>übrigens <rs type="person">Rubinstein</rs> auf diese ältere Gruppe <rs type="place">französi
+         <lb facs="#facs_1_region_1787808881396_783_tl_2" n="N002"/>übrigens <rs type="person" ref="#hsl_person_id_244">Rubinstein</rs> auf diese ältere Gruppe <rs type="place" ref="#hsl_place_id_21">französi
          <lb facs="#facs_1_region_1787808881396_783_tl_3" n="N003" break="no"/>sch</rs>er Componisten ein besonderes Gewicht legen wollte,
-         <lb facs="#facs_1_region_1787808881396_783_tl_4" n="N004"/>dann durfte er auf George <hi rendition="#em"><rs type="person">Muffat</rs></hi> nicht vergessen. Eine
+         <lb facs="#facs_1_region_1787808881396_783_tl_4" n="N004"/>dann durfte er auf George <hi rendition="#em"><rs type="person" ref="#hsl_person_id_3581">Muffat</rs></hi> nicht vergessen. Eine
          <lb facs="#facs_1_region_1787808881396_783_tl_5" n="N005"/>so lange Reihe von Clavier-Compositionen dieser Periode
          <lb facs="#facs_1_region_1787808881396_783_tl_6" n="N006"/>kann die Theilnahme eines großen Concertpublicums kaum
          <lb facs="#facs_1_region_1787808881396_783_tl_7" n="N007"/>nachhaltig erregen; sie gewähren aber, auf dem heutigen
          <lb facs="#facs_1_region_1787808881396_783_tl_8" n="N008"/>Pianoforte gespielt, nicht einmal die richtige Anschauung
          <lb facs="#facs_1_region_1787808881396_783_tl_9" n="N009"/>ihres Original-Charakters. Sie müßten, wie es unser Lands
-         <lb facs="#facs_1_region_1787808881396_783_tl_10" n="N010" break="no"/>mann Ernst <hi rendition="#em"><rs type="person">Pauer</rs></hi> in <rs type="place">London</rs> gethan, auf den Instru
+         <lb facs="#facs_1_region_1787808881396_783_tl_10" n="N010" break="no"/>mann Ernst <hi rendition="#em"><rs type="person" ref="#hsl_person_id_210">Pauer</rs></hi> in <rs type="place" ref="#hsl_place_id_34">London</rs> gethan, auf den Instru
          <lb facs="#facs_1_region_1787808881396_783_tl_11" n="N011" break="no"/>menten ihrer Zeit (Virginal, Clavichord, Clavicymbel) vor
          <lb facs="#facs_1_region_1787808881396_783_tl_12" n="N012" break="no"/>getragen werden, deren kurzer, zirpender Ton erst diese Art
          <lb facs="#facs_1_region_1787808881396_783_tl_13" n="N013"/>Clavierstyl begreiflich macht, worin unaufhörliche Mordente,
@@ -1171,142 +1173,143 @@
          <lb facs="#facs_1_region_1787808881396_783_tl_18" n="N018"/>Hämmerchen zum Tönen zu bringen, anstatt durch ritzende
          <lb facs="#facs_1_region_1787808881396_783_tl_19" n="N019"/>Kielfedern oder Metallplättchen, ist das moderne Clavierspiel
          <lb facs="#facs_1_region_1787808881396_783_tl_20" n="N020"/>um die Mitte des vorigen Jahrhunderts erstanden. Was
-         <lb facs="#facs_1_region_1787808881396_783_tl_21" n="N021"/>uns also von <rs type="person">Bird</rs>, <rs type="person">Bull</rs> rc. auf einem neuen Piano
+         <lb facs="#facs_1_region_1787808881396_783_tl_21" n="N021"/>uns also von <rs type="person" ref="#hsl_person_id_1353">Bird</rs>, <rs type="person" ref="#hsl_person_id_2659">Bull</rs> etc. auf einem neuen Piano
          <lb facs="#facs_1_region_1787808881396_783_tl_22" n="N022"/>vorgetragen wird, ist zwar ihre Composition, aber es war
          <lb facs="#facs_1_region_1787808881396_783_tl_23" n="N023"/>anders gedacht, hat anders geklungen. Von dem geistvollen,
-         <lb facs="#facs_1_region_1787808881396_783_tl_24" n="N024"/>viel zu wenig gekannten Domenico <hi rendition="#em"><rs type="person">Scarlatti</rs></hi> gab uns
-         <lb facs="#facs_1_region_1787808881396_783_tl_25" n="N025"/><rs type="person">Rubinstein</rs> nur zwei, durch häufige Concert-Productionen
-         <lb facs="#facs_1_region_1787808881396_783_tl_26" n="N026"/>allgemein bekannte Stücke: die Katzenfuge und die A-dur-
-         <lb facs="#facs_1_region_1787808881396_783_tl_27" n="N027"/>Sonate. In der <rs type="person">Czerny</rs>’schen Ausgabe der <rs type="person">Scarlatti</rs>’schen
-         <lb facs="#facs_1_region_1787808881396_783_tl_28" n="N028"/>Sonaten standen <rs type="person">Rubinstein</rs> ganz andere, ungehobene Schätze
+         <lb facs="#facs_1_region_1787808881396_783_tl_24" n="N024"/>viel zu wenig gekannten Domenico <hi rendition="#em"><rs type="person" ref="#hsl_person_id_6611">Scarlatti</rs></hi> gab uns
+         <lb facs="#facs_1_region_1787808881396_783_tl_25" n="N025"/><rs type="person" ref="#hsl_person_id_244">Rubinstein</rs> nur zwei, durch häufige Concert-Productionen
+         <lb facs="#facs_1_region_1787808881396_783_tl_26" n="N026"/>allgemein bekannte Stücke: die <rs type="bibl" ref="#hsl_work_id_8052">Katzenfuge</rs> und die <rs type="bibl" ref="#hsl_work_id_8053">A-dur-
+         <lb facs="#facs_1_region_1787808881396_783_tl_27" n="N027"/>Sonate</rs>. In der <rs type="person" ref="#hsl_person_id_1823">Czerny</rs>’schen <rs type="bibl" ref="#hsl_work_id_8054">Ausgabe</rs> der <rs type="person" ref="#hsl_person_id_6611">Scarlatti</rs>’schen
+         <lb facs="#facs_1_region_1787808881396_783_tl_28" n="N028"/>Sonaten standen <rs type="person" ref="#hsl_person_id_244">Rubinstein</rs> ganz andere, ungehobene Schätze
          <lb facs="#facs_1_region_1787808881396_783_tl_29" n="N029"/>zu Gebote, deren Vortrag das Publicum zu viel größerem
-         <lb facs="#facs_1_region_1787808881396_783_tl_30" n="N030"/>Dank verpflichtet hätte. Sebastian <hi rendition="#em"><rs type="person">Bach</rs></hi> ist mit neun,
-         <lb facs="#facs_1_region_1787808881396_783_tl_31" n="N031"/><hi rendition="#em"><rs type="person">Händel</rs></hi> mit sechs Compositionen vertreten; gewiß nicht zu
+         <lb facs="#facs_1_region_1787808881396_783_tl_30" n="N030"/>Dank verpflichtet hätte. Sebastian <hi rendition="#em"><rs type="person" ref="#hsl_person_id_18">Bach</rs></hi> ist mit neun,
+         <lb facs="#facs_1_region_1787808881396_783_tl_31" n="N031"/><hi rendition="#em"><rs type="person" ref="#hsl_person_id_108">Händel</rs></hi> mit sechs Compositionen vertreten; gewiß nicht zu
          <lb facs="#facs_1_region_1787808881396_783_tl_32" n="N032"/>viel für die Bedeutung dieser Großmeister, wol aber zu viel
          <lb facs="#facs_1_region_1787808881396_783_tl_33" n="N033"/>für das ohnehin maßlos ausgedehnte Programm. Jedenfalls
-         <lb facs="#facs_1_region_1787808881396_783_tl_34" n="N034"/>hätte <rs type="person">Bach</rs>, der Vater, zwei bis drei Stücke opfern dürfen
-         <lb facs="#facs_1_region_1787808881396_783_tl_35" n="N035"/>zu Gunsten seines Sohnes <hi rendition="#em">Friedemann</hi><rs type="person">Bach</rs>. Dieser
+         <lb facs="#facs_1_region_1787808881396_783_tl_34" n="N034"/>hätte <rs type="person" ref="#hsl_person_id_18">Bach</rs>, der Vater, zwei bis drei Stücke opfern dürfen
+         <lb facs="#facs_1_region_1787808881396_783_tl_35" n="N035"/>zu Gunsten seines Sohnes <hi rendition="#em">Friedemann</hi><space quantity="1" unit="char"/><rs type="person" ref="#hsl_person_id_1793">Bach</rs>. Dieser
          <lb facs="#facs_1_region_1787808881396_783_tl_36" n="N036"/>wahrhaft geniale Geist, den unsere Musikfreunde höchstens
-         <lb facs="#facs_1_region_1787808881396_783_tl_37" n="N037"/>aus <rs type="person">Brachvogel</rs>’s Roman kennen, durfte in dieser Reihe
-         <lb facs="#facs_1_region_1787808881396_783_tl_38" n="N038"/>schlechterdings nicht fehlen. Man sehe sich seine „<rs type="bibl">Zwölf
-         <lb facs="#facs_1_region_1787808881396_783_tl_39" n="N039"/>Polonaisen</rs>“ an, Erfindungen von reicher Phantasie
-            </p>
+         <lb facs="#facs_1_region_1787808881396_783_tl_37" n="N037"/>aus <rs type="person" ref="#hsl_person_id_4651">Brachvogel</rs>’s <rs type="bibl" ref="#hsl_work_id_4478">Roman</rs> kennen, durfte in dieser Reihe
+         <lb facs="#facs_1_region_1787808881396_783_tl_38" n="N038"/>schlechterdings nicht fehlen. Man sehe sich seine „<rs type="bibl" ref="#hsl_work_id_4827">Zwölf
+         <lb facs="#facs_1_region_1787808881396_783_tl_39" n="N039"/>Polonaisen</rs>“ an, Erfindungen von reicher Phantasie<space quantity="1" unit="char"/></p>
             <cb n="3"/>
-            <p>
+            <p prev="true">
          <lb facs="#facs_1_region_1787808888022_786_tl_1" n="N001"/>und energischem Gefühl, und entscheide dann, ob nicht Vieles
-         <lb facs="#facs_1_region_1787808888022_786_tl_2" n="N002"/>darin (zum Beispiel Nr. 4 in D-moll) geradezu auf <rs type="person">Beet
-         <lb facs="#facs_1_region_1787808888022_786_tl_3" n="N003" break="no"/>hoven</rs> hinweist. Joseph <hi rendition="#em"><rs type="person">Haydn</rs></hi>, von dem wir 24 Sonaten
-         <lb facs="#facs_1_region_1787808888022_786_tl_4" n="N004"/>besitzen, ist von <rs type="person">Rubinstein</rs> auffallend kärglich nur mit einer
-         <lb facs="#facs_1_region_1787808888022_786_tl_5" n="N005"/>Partie Variationen bedacht. Von <hi rendition="#em"><rs type="person">Mozart</rs></hi> hörten wir die
-         <lb facs="#facs_1_region_1787808888022_786_tl_6" n="N006"/><rs type="bibl">C-moll-Phantasie</rs> und das Rondo „<rs type="bibl">alla turca</rs>“. Man weiß,
-         <lb facs="#facs_1_region_1787808888022_786_tl_7" n="N007"/>wie köstlich <rs type="person">Rubinstein</rs> beide Stücke spielt, die er öffentlich
+         <lb facs="#facs_1_region_1787808888022_786_tl_2" n="N002"/>darin (zum Beispiel <rs type="bibl" ref="#hsl_work_id_8055">Nr. 4 in D-moll</rs>) geradezu auf <rs type="person" ref="#hsl_person_id_25">Beet
+         <lb facs="#facs_1_region_1787808888022_786_tl_3" n="N003" break="no"/>hoven</rs> hinweist. Joseph <hi rendition="#em"><rs type="person" ref="#hsl_person_id_114">Haydn</rs></hi>, von dem wir 24 Sonaten
+         <lb facs="#facs_1_region_1787808888022_786_tl_4" n="N004"/>besitzen, ist von <rs type="person" ref="#hsl_person_id_244">Rubinstein</rs> auffallend kärglich nur mit einer
+         <lb facs="#facs_1_region_1787808888022_786_tl_5" n="N005"/>Partie <rs type="bibl" ref="#hsl_work_id_8056">Variationen</rs> bedacht. Von <hi rendition="#em"><rs type="person" ref="#hsl_person_id_189">Mozart</rs></hi> hörten wir die
+         <lb facs="#facs_1_region_1787808888022_786_tl_6" n="N006"/><rs type="bibl" ref="#hsl_work_id_929">C-moll-Phantasie</rs> und das <rs type="bibl" ref="#hsl_work_id_2763">Rondo „alla turca“</rs>. Man weiß,
+         <lb facs="#facs_1_region_1787808888022_786_tl_7" n="N007"/>wie köstlich <rs type="person" ref="#hsl_person_id_244">Rubinstein</rs> beide Stücke spielt, die er öffentlich
          <lb facs="#facs_1_region_1787808888022_786_tl_8" n="N008"/>sehr oft vorgetragen — aber gerade deßhalb war in diesem
          <lb facs="#facs_1_region_1787808888022_786_tl_9" n="N009"/>Cyklus die Wahl anderer, minder bekannter Compositionen
-         <lb facs="#facs_1_region_1787808888022_786_tl_10" n="N010"/>wünschenswerth. Daß <hi rendition="#em"><rs type="person">Beethoven</rs></hi> allein einen ganzen
+         <lb facs="#facs_1_region_1787808888022_786_tl_10" n="N010"/>wünschenswerth. Daß <hi rendition="#em"><rs type="person" ref="#hsl_person_id_25">Beethoven</rs></hi> allein einen ganzen
          <lb facs="#facs_1_region_1787808888022_786_tl_11" n="N011"/>Abend in Anspruch nimmt, ist nicht anzufechten, wenngleich
-         <lb facs="#facs_1_region_1787808888022_786_tl_12" n="N012"/>das Hintereinanderspielen von <hi rendition="#em">acht</hi><rs type="person">Beethoven</rs>’schen Sonaten
+         <lb facs="#facs_1_region_1787808888022_786_tl_12" n="N012"/>das Hintereinanderspielen von <hi rendition="#em">acht</hi><space quantity="1" unit="char"/><rs type="person" ref="#hsl_person_id_25">Beethoven</rs>’schen Sonaten
          <lb facs="#facs_1_region_1787808888022_786_tl_13" n="N013"/>nur mit einer completen Abspannung des Hörers enden kann.
-         <lb facs="#facs_1_region_1787808888022_786_tl_14" n="N014"/>Hingegen dünkt es uns nicht motivirt, <hi rendition="#em"><rs type="person">Chopin</rs></hi> einen gan
+         <lb facs="#facs_1_region_1787808888022_786_tl_14" n="N014"/>Hingegen dünkt es uns nicht motivirt, <hi rendition="#em"><rs type="person" ref="#hsl_person_id_48">Chopin</rs></hi> einen gan
          <lb facs="#facs_1_region_1787808888022_786_tl_15" n="N015" break="no"/>zen Abend, also den siebenten Theil der gesammten Musik
          <lb facs="#facs_1_region_1787808888022_786_tl_16" n="N016" break="no"/>entwicklung, zu widmen und ihn überdies noch am folgenden
          <lb facs="#facs_1_region_1787808888022_786_tl_17" n="N017"/>Abend mit elf Nummern zu bedenken. Einer der genialsten
-         <lb facs="#facs_1_region_1787808888022_786_tl_18" n="N018"/>und eigenartigsten Tondichter, kommt <rs type="person">Chopin</rs> doch nie auf
+         <lb facs="#facs_1_region_1787808888022_786_tl_18" n="N018"/>und eigenartigsten Tondichter, kommt <rs type="person" ref="#hsl_person_id_48">Chopin</rs> doch nie auf
          <lb facs="#facs_1_region_1787808888022_786_tl_19" n="N019"/>eine wesentliche Umbildung seines Styls, er erlebt keine
          <lb facs="#facs_1_region_1787808888022_786_tl_20" n="N020"/>Wandlungen, keine einschneidenden Phasen, und bleibt mehr
          <lb facs="#facs_1_region_1787808888022_786_tl_21" n="N021"/>als irgend ein anderer Componist in demselben höchst subjec
          <lb facs="#facs_1_region_1787808888022_786_tl_22" n="N022" break="no"/>tiven Empfindungskreise verharren. Einen ganzen Abend hin
          <lb facs="#facs_1_region_1787808888022_786_tl_23" n="N023" break="no"/>durch ausschließlich diese nervös aufregende Luft zu athmen,
-         <lb facs="#facs_1_region_1787808888022_786_tl_24" n="N024"/>dreißig Stücke von <rs type="person">Chopin</rs> — und wäre jedes für sich das
+         <lb facs="#facs_1_region_1787808888022_786_tl_24" n="N024"/>dreißig Stücke von <rs type="person" ref="#hsl_person_id_48">Chopin</rs> — und wäre jedes für sich das
          <lb facs="#facs_1_region_1787808888022_786_tl_25" n="N025"/>reizendste — rasch nacheinander in sich aufzunehmen, das ist
          <lb facs="#facs_1_region_1787808888022_786_tl_26" n="N026"/>eine starke Zumuthung, die uns weder ästhetisch gefordert,
          <lb facs="#facs_1_region_1787808888022_786_tl_27" n="N027"/>noch praktisch vernünftig erscheint. In dem fünften Pro
-         <lb facs="#facs_1_region_1787808888022_786_tl_28" n="N028" break="no"/>gramm, das die Periode von <rs type="person">Clementi</rs> bis <rs type="person">Liszt</rs>, etwa die
+         <lb facs="#facs_1_region_1787808888022_786_tl_28" n="N028" break="no"/>gramm, das die Periode von <rs type="person" ref="#hsl_person_id_5363">Clementi</rs> bis <rs type="person" ref="#hsl_person_id_164">Liszt</rs>, etwa die
          <lb facs="#facs_1_region_1787808888022_786_tl_29" n="N029"/>letzten achtzig Jahre, umfaßt, hätte der treffliche, einst hoch
-         <lb facs="#facs_1_region_1787808888022_786_tl_30" n="N030" break="no"/>gefeierte Zeitgenosse <rs type="person">Clementi</rs>’s, <hi rendition="#em"><rs type="person">Dussek</rs></hi>, gewiß ein Plätz
-         <lb facs="#facs_1_region_1787808888022_786_tl_31" n="N031" break="no"/>chen verdient, und <hi rendition="#em"><rs type="person">Clementi</rs></hi> selbst, der hochbedeutende,
+         <lb facs="#facs_1_region_1787808888022_786_tl_30" n="N030" break="no"/>gefeierte Zeitgenosse <rs type="person" ref="#hsl_person_id_5363">Clementi</rs>’s, <hi rendition="#em"><rs type="person" ref="#hsl_person_id_10475">Dussek</rs></hi>, gewiß ein Plätz
+         <lb facs="#facs_1_region_1787808888022_786_tl_31" n="N031" break="no"/>chen verdient, und <hi rendition="#em"><rs type="person" ref="#hsl_person_id_5363">Clementi</rs></hi> selbst, der hochbedeutende,
          <lb facs="#facs_1_region_1787808888022_786_tl_32" n="N032"/>viel zu wenig gekannte Sonaten-Componist, einen
-         <lb facs="#facs_1_region_1787808888022_786_tl_33" n="N033"/>weit größeren Platz, als ihm <rs type="person">Rubinstein</rs> mit Einer, oben
-         <lb facs="#facs_1_region_1787808888022_786_tl_34" n="N034" break="no"/>drein unvollständigen Nummer vergönnt. Von <rs type="person">Clementi</rs> Eine,
-         <lb facs="#facs_1_region_1787808888022_786_tl_35" n="N035"/>von <hi rendition="#em"><rs type="person">Liszt</rs></hi> neun Compositionen (worunter die bekanntesten
+         <lb facs="#facs_1_region_1787808888022_786_tl_33" n="N033"/>weit größeren Platz, als ihm <rs type="person" ref="#hsl_person_id_244">Rubinstein</rs> mit Einer, oben
+         <lb facs="#facs_1_region_1787808888022_786_tl_34" n="N034" break="no"/>drein unvollständigen <rs type="bibl" ref="#hsl_work_id_8057">Nummer</rs> vergönnt. Von <rs type="person" ref="#hsl_person_id_5363">Clementi</rs> Eine,
+         <lb facs="#facs_1_region_1787808888022_786_tl_35" n="N035"/>von <hi rendition="#em"><rs type="person" ref="#hsl_person_id_164">Liszt</rs></hi> neun Compositionen (worunter die bekanntesten
          <lb facs="#facs_1_region_1787808888022_786_tl_36" n="N036"/>Transscriptionen) — das Mißverhältniß ist etwas stark. Von
-         <lb facs="#facs_1_region_1787808888022_786_tl_37" n="N037"/>lebenden Tondichtern ist Franz <rs type="person">Liszt</rs> der erste, dem wir in
-         <lb facs="#facs_1_region_1787808888022_786_tl_38" n="N038"/><rs type="person">Rubinstein</rs>’s Programm begegnen. Es folgen auf diesen am
-         <lb facs="#facs_1_region_1787808888022_786_tl_39" n="N039"/>letzten Abend: Anton <hi rendition="#em"><rs type="person">Rubinstein</rs></hi> selbst, <hi rendition="#em"><rs type="person">Tschai</rs></hi></p>
+         <lb facs="#facs_1_region_1787808888022_786_tl_37" n="N037"/>lebenden Tondichtern ist Franz <rs type="person" ref="#hsl_person_id_164">Liszt</rs> der erste, dem wir in
+         <lb facs="#facs_1_region_1787808888022_786_tl_38" n="N038"/><rs type="person" ref="#hsl_person_id_244">Rubinstein</rs>’s Programm begegnen. Es folgen auf diesen am
+         <lb facs="#facs_1_region_1787808888022_786_tl_39" n="N039"/>letzten Abend: Anton <hi rendition="#em"><rs type="person" ref="#hsl_person_id_244">Rubinstein</rs></hi> selbst, <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1014">Tschai</rs></hi></p>
             <pb facs="#facs_2" n="2" xml:id="img_0002"/>
             <cb n="4"/>
-            <p>
-         <lb facs="#facs_2_region_1787808897255_792_tl_1" n="N001" break="no"/><rs type="person" prev="true">kowsky</rs>, <hi rendition="#em"><rs type="person">Rimsky-Korsakow</rs></hi>, C. <hi rendition="#em"><rs type="person">Cui</rs></hi>, <hi rendition="#em"><rs type="person">Bola
-         <lb facs="#facs_2_region_1787808897255_792_tl_2" n="N002" break="no"/>kirew</rs></hi>, <hi rendition="#em"><rs type="person">Liadow</rs></hi> — lauter lebende Componisten, meist aller
-         <lb facs="#facs_2_region_1787808897255_792_tl_3" n="N003" break="no"/>neuesten Datums. Und <hi rendition="#em"><rs type="person">Brahms</rs></hi>? Er fehlt auch diesmal auf
-         <lb facs="#facs_2_region_1787808897255_792_tl_4" n="N004"/><rs type="person">Rubinstein</rs>’s Programm. Wir haben schon früher einmal die
-         <lb facs="#facs_2_region_1787808897255_792_tl_5" n="N005"/>Anomalie hervorgehoben, daß <rs type="person">Rubinstein</rs>, dessen Concerte
+            <p prev="true">
+         <lb facs="#facs_2_region_1787808897255_792_tl_1" n="N001" break="no"/><rs type="person" ref="#hsl_person_id_1014">kowsky</rs>, <hi rendition="#em"><rs type="person" ref="#hsl_person_id_2759">Rimsky-Korsakow</rs></hi>, C. <hi rendition="#em"><rs type="person" ref="#hsl_person_id_10365">Cui</rs></hi>, <hi rendition="#em"><rs type="person" ref="#hsl_person_id_2767">Bola
+         <lb facs="#facs_2_region_1787808897255_792_tl_2" n="N002" break="no"/>kirew</rs></hi>, <hi rendition="#em"><rs type="person" ref="#hsl_person_id_10364">Liadow</rs></hi> — lauter lebende Componisten, meist aller
+         <lb facs="#facs_2_region_1787808897255_792_tl_3" n="N003" break="no"/>neuesten Datums. Und <hi rendition="#em"><rs type="person" ref="#hsl_person_id_41">Brahms</rs></hi>? Er fehlt auch diesmal auf
+         <lb facs="#facs_2_region_1787808897255_792_tl_4" n="N004"/><rs type="person" ref="#hsl_person_id_244">Rubinstein</rs>’s Programm. Wir haben schon früher einmal die
+         <lb facs="#facs_2_region_1787808897255_792_tl_5" n="N005"/>Anomalie hervorgehoben, daß <rs type="person" ref="#hsl_person_id_244">Rubinstein</rs>, dessen Concerte
          <lb facs="#facs_2_region_1787808897255_792_tl_6" n="N006"/>doch eine Musterkarte von Tondichtern aller Zeiten und
-         <lb facs="#facs_2_region_1787808897255_792_tl_7" n="N007"/>Nationen darstellen, nie eine Note von <rs type="person">Brahms</rs> spielt. Man
+         <lb facs="#facs_2_region_1787808897255_792_tl_7" n="N007"/>Nationen darstellen, nie eine Note von <rs type="person" ref="#hsl_person_id_41">Brahms</rs> spielt. Man
          <lb facs="#facs_2_region_1787808897255_792_tl_8" n="N008"/>mochte das damals, wunderlich genug, „Geschmackssache“
          <lb facs="#facs_2_region_1787808897255_792_tl_9" n="N009"/>nennen. In einem historischen Cyklus jedoch, welcher alle be
          <lb facs="#facs_2_region_1787808897255_792_tl_10" n="N010" break="no"/>deutendsten Claviercomponisten bis auf die neueste Zeit mit
          <lb facs="#facs_2_region_1787808897255_792_tl_11" n="N011"/>mehreren Werken repräsentirt, ist das Fehlen des Namens
-         <lb facs="#facs_2_region_1787808897255_792_tl_12" n="N012"/><hi rendition="#em"><rs type="person">Brahms</rs></hi> eine unbegreifliche und unverzeihliche Unter
+         <lb facs="#facs_2_region_1787808897255_792_tl_12" n="N012"/><hi rendition="#em"><rs type="person" ref="#hsl_person_id_41">Brahms</rs></hi> eine unbegreifliche und unverzeihliche Unter
          <lb facs="#facs_2_region_1787808897255_792_tl_13" n="N013" break="no"/>lassung.
+            </p><p>
          <lb facs="#facs_2_region_1787808897255_792_tl_14" n="N014"/>Wir kehren nach dieser flüchtigen Durchsicht des Pro
          <lb facs="#facs_2_region_1787808897255_792_tl_15" n="N015" break="no"/>gramms, dessen Einzelheiten uns noch in künftigen Berichten
-         <lb facs="#facs_2_region_1787808897255_792_tl_16" n="N016"/>beschäftigen werden, zurück zu dem ersten <rs type="person">Rubinstein</rs>-Abend.
+         <lb facs="#facs_2_region_1787808897255_792_tl_16" n="N016"/>beschäftigen werden, zurück zu dem ersten <rs type="person" ref="#hsl_person_id_244">Rubinstein</rs>-Abend.
          <lb facs="#facs_2_region_1787808897255_792_tl_17" n="N017"/>Die darin aufgeführten Componisten haben wir bereits ge
-         <lb facs="#facs_2_region_1787808897255_792_tl_18" n="N018" break="no"/>nannt. Wie sie <rs type="person">Rubinstein</rs> gespielt hat, bedarf nicht vieler
-         <lb facs="#facs_2_region_1787808897255_792_tl_19" n="N019"/>Worte. <rs type="person">Rubinstein</rs> ist als der Erste in seiner Kunst längst
+         <lb facs="#facs_2_region_1787808897255_792_tl_18" n="N018" break="no"/>nannt. Wie sie <rs type="person" ref="#hsl_person_id_244">Rubinstein</rs> gespielt hat, bedarf nicht vieler
+         <lb facs="#facs_2_region_1787808897255_792_tl_19" n="N019"/>Worte. <rs type="person" ref="#hsl_person_id_244">Rubinstein</rs> ist als der Erste in seiner Kunst längst
          <lb facs="#facs_2_region_1787808897255_792_tl_20" n="N020"/>anerkannt, und ich habe seit dreißig Jahren sein Lob so oft
          <lb facs="#facs_2_region_1787808897255_792_tl_21" n="N021"/>und gern gesungen, daß ich den Leser nicht abermals mit
          <lb facs="#facs_2_region_1787808897255_792_tl_22" n="N022"/>Wiederholungen behelligen möchte. In seinem diesjährigen
          <lb facs="#facs_2_region_1787808897255_792_tl_23" n="N023"/>Cyklus entfalteten sich vielleicht imposanter als je die unver
          <lb facs="#facs_2_region_1787808897255_792_tl_24" n="N024" break="no"/>gleichlichen Vorzüge dieses Künstlers; der wundervolle An
          <lb facs="#facs_2_region_1787808897255_792_tl_25" n="N025" break="no"/>schlag, die unfehlbare Virtuosität, der männlich feurige (nur
-         <lb facs="#facs_2_region_1787808897255_792_tl_26" n="N026"/>manchmal zur Ueberhaftung neigende) Vortrag, das fabel
+         <lb facs="#facs_2_region_1787808897255_792_tl_26" n="N026"/>manchmal zur Ueberhastung neigende) Vortrag, das fabel
          <lb facs="#facs_2_region_1787808897255_792_tl_27" n="N027" break="no"/>hafte Gedächtniß und die ebenso fabelhafte Ausdauer. Die
-         <lb facs="#facs_2_region_1787808897255_792_tl_28" n="N028"/>Ausdauer <rs type="person">Rubinstein</rs>’s! Man möchte sie fast etwas ge
-         <lb facs="#facs_2_region_1787808897255_792_tl_29" n="N029" break="no"/>ringer wünschen. In seinem ersten Concert hat <rs type="person">Rubinstein</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_2_region_1787808897255_792_tl_28" n="N028"/>Ausdauer <rs type="person" ref="#hsl_person_id_244">Rubinstein</rs>’s! Man möchte sie fast etwas ge
+         <lb facs="#facs_2_region_1787808897255_792_tl_29" n="N029" break="no"/>ringer wünschen. In seinem ersten Concert hat <rs type="person" ref="#hsl_person_id_244">Rubinstein</rs><space quantity="1" unit="char"/>
          <lb facs="#facs_2_region_1787808897255_792_tl_30" n="N030"/>27 Stücke von sieben verschiedenen Tonsetzern hinter
          <lb facs="#facs_2_region_1787808897255_792_tl_31" n="N031" break="no"/>einander gespielt; erst nach dem 27. erhob er sich für
          <lb facs="#facs_2_region_1787808897255_792_tl_32" n="N032"/>einige Minuten und führte dann die ganze zweite Abtheilung
-         <lb facs="#facs_2_region_1787808897255_792_tl_33" n="N033"/>(Emanuel <rs type="person">Bach</rs>, <rs type="person">Haydn</rs>, <rs type="person">Mozart</rs>) wieder in Einem Zuge
+         <lb facs="#facs_2_region_1787808897255_792_tl_33" n="N033"/>(Emanuel <rs type="person" ref="#hsl_person_id_17">Bach</rs>, <rs type="person" ref="#hsl_person_id_114">Haydn</rs>, <rs type="person" ref="#hsl_person_id_189">Mozart</rs>) wieder in Einem Zuge
          <lb facs="#facs_2_region_1787808897255_792_tl_34" n="N034"/>durch. Zwischen den einzelnen Vorträgen läßt er dem Hörer
          <lb facs="#facs_2_region_1787808897255_792_tl_35" n="N035"/>kaum Zeit zu einem Athemzuge, er wartet keine ganze Se
          <lb facs="#facs_2_region_1787808897255_792_tl_36" n="N036" break="no"/>cunde, um das nächste neue Stück zu beginnen, und so geht
          <lb facs="#facs_2_region_1787808897255_792_tl_37" n="N037"/>das durch anderthalb Stunden fort, um nach kurzer Rast
          <lb facs="#facs_2_region_1787808897255_792_tl_38" n="N038"/>wieder zu beginnen. Dieses athemversetzende, ruhelose Ab
-         <lb facs="#facs_2_region_1787808897255_792_tl_39" n="N039" break="no"/>hetzen einer sehr langen Reihe verschiedener Stücke ist eine
-            </p>
+         <lb facs="#facs_2_region_1787808897255_792_tl_39" n="N039" break="no"/>hetzen einer sehr langen Reihe verschiedener Stücke ist eine<space quantity="1" unit="char"/></p>
             <cb n="5"/>
-            <p>
+            <p prev="true">
          <lb facs="#facs_2_region_1787808901096_795_tl_1" n="N001"/>Geschmacklosigkeit, um nicht zu sagen eine Barbarei. So
-         <lb facs="#facs_2_region_1787808901096_795_tl_2" n="N002"/>künstlerisch jeder einzelne Vortrag <rs type="person">Rubinstein</rs>’s für sich da
+         <lb facs="#facs_2_region_1787808901096_795_tl_2" n="N002"/>künstlerisch jeder einzelne Vortrag <rs type="person" ref="#hsl_person_id_244">Rubinstein</rs>’s für sich da
          <lb facs="#facs_2_region_1787808901096_795_tl_3" n="N003" break="no"/>steht, der ganze Vortragsabend bekommt durch dieses unge
          <lb facs="#facs_2_region_1787808901096_795_tl_4" n="N004" break="no"/>duldige Aufräumen etwas Fabriksmäßiges; denn möglichst
          <lb facs="#facs_2_region_1787808901096_795_tl_5" n="N005"/>viel Stücke in kürzester Zeit zu expediren, ist Princip des
          <lb facs="#facs_2_region_1787808901096_795_tl_6" n="N006"/>Fabriksarbeiters. Wir wünschten — und es ist der Wunsch
-         <lb facs="#facs_2_region_1787808901096_795_tl_7" n="N007"/>Vieler — daß <rs type="person">Rubinstein</rs> lieber einige Nummern weniger
+         <lb facs="#facs_2_region_1787808901096_795_tl_7" n="N007"/>Vieler — daß <rs type="person" ref="#hsl_person_id_244">Rubinstein</rs> lieber einige Nummern weniger
          <lb facs="#facs_2_region_1787808901096_795_tl_8" n="N008"/>spielte und dafür nach jedem Stücke uns eine kurze Rast
          <lb facs="#facs_2_region_1787808901096_795_tl_9" n="N009"/>gönnte. Nur dann vermöchten wir wirklich zu <hi rendition="#em">genießen</hi>,
          <lb facs="#facs_2_region_1787808901096_795_tl_10" n="N010"/>was wir jetzt <hi rendition="#em">verschlingen</hi> müssen.
-         <lb facs="#facs_2_region_1787808901096_795_tl_11" n="N011"/><rs type="person">Rubinstein</rs>’s beispiellose Anziehungskraft hat das Wunder
+            </p><p>
+         <lb facs="#facs_2_region_1787808901096_795_tl_11" n="N011"/><rs type="person" ref="#hsl_person_id_244">Rubinstein</rs>’s beispiellose Anziehungskraft hat das Wunder
          <lb facs="#facs_2_region_1787808901096_795_tl_12" n="N012"/>bewirkt, daß für seinen ganzen Cyklus von sieben Abenden
          <lb facs="#facs_2_region_1787808901096_795_tl_13" n="N013"/>der große Musikvereinssaal sofort im Abonnement ausver
          <lb facs="#facs_2_region_1787808901096_795_tl_14" n="N014" break="no"/>kauft war. Und hier müssen wir eines menschlich schönen
-         <lb facs="#facs_2_region_1787808901096_795_tl_15" n="N015"/>Zuges von <rs type="person">Rubinstein</rs> erwähnen: er wiederholt diesen voll
+         <lb facs="#facs_2_region_1787808901096_795_tl_15" n="N015"/>Zuges von <rs type="person" ref="#hsl_person_id_244">Rubinstein</rs> erwähnen: er wiederholt diesen voll
          <lb facs="#facs_2_region_1787808901096_795_tl_16" n="N016" break="no"/>ständigen Cyklus gratis für unbemittelte Clavierschüler,
          <lb facs="#facs_2_region_1787808901096_795_tl_17" n="N017"/>Lehrer und Musiker. Es ist dies ein Act echt künstlerischer
          <lb facs="#facs_2_region_1787808901096_795_tl_18" n="N018"/>Großmuth, dem wir in der ganzen Geschichte des Concert
          <lb facs="#facs_2_region_1787808901096_795_tl_19" n="N019" break="no"/>wesens zum erstenmale begegnen.
+            </p><p>
          <lb facs="#facs_2_region_1787808901096_795_tl_20" n="N020"/>Der nächste Abend führte uns abermals in den großen
          <lb facs="#facs_2_region_1787808901096_795_tl_21" n="N021"/>Musikvereinssaal zu dem einzigen Concert der berühmten
-         <lb facs="#facs_2_region_1787808901096_795_tl_22" n="N022"/>Sängerin <hi rendition="#em">Christine <rs type="person">Nilsson</rs></hi><rs type="person"/>, deren glänzenden Erfolg
+         <lb facs="#facs_2_region_1787808901096_795_tl_22" n="N022"/>Sängerin <hi rendition="#em">Christine <rs type="person" ref="#hsl_person_id_1704">Nilsson</rs></hi>, deren glänzenden Erfolg
          <lb facs="#facs_2_region_1787808901096_795_tl_23" n="N023"/>wir bereits kurz gemeldet haben. Es war eine Art Auf
          <lb facs="#facs_2_region_1787808901096_795_tl_24" n="N024" break="no"/>erstehungsfeier gar lieber Erinnerungen. Vor zwanzig Jahren
-         <lb facs="#facs_2_region_1787808901096_795_tl_25" n="N025"/>erschien uns im Pariser Théâtre Lyrique zum erstenmale die
-         <lb facs="#facs_2_region_1787808901096_795_tl_26" n="N026"/>schlanke, jugendlich schöne Gestalt der <rs type="person">Nilsson</rs>. Mit <rs type="person">Mozart</rs>’s
+         <lb facs="#facs_2_region_1787808901096_795_tl_25" n="N025"/>erschien uns im <rs type="place" ref="#hsl_place_id_44">Paris</rs>er Théâtre Lyrique zum erstenmale die
+         <lb facs="#facs_2_region_1787808901096_795_tl_26" n="N026"/>schlanke, jugendlich schöne Gestalt der <rs type="person" ref="#hsl_person_id_1704">Nilsson</rs>. Mit <rs type="person" ref="#hsl_person_id_189">Mozart</rs>’s
          <lb facs="#facs_2_region_1787808901096_795_tl_27" n="N027"/>Tönen bestrickte uns zuerst die weiche, glockenhelle Stimme
-         <lb facs="#facs_2_region_1787808901096_795_tl_28" n="N028"/>dieser „<rs type="person">Königin der Nacht</rs>“, die in Wahrheit einer Königin
+         <lb facs="#facs_2_region_1787808901096_795_tl_28" n="N028"/>dieser „<rs type="person" ref="#hsl_person_id_3309">Königin der Nacht</rs>“, die in Wahrheit einer Königin
          <lb facs="#facs_2_region_1787808901096_795_tl_29" n="N029"/>des Lichtes glich. Dann später, vor neun Jahren, kam sie
-         <lb facs="#facs_2_region_1787808901096_795_tl_30" n="N030"/>nach <rs type="place">Wien</rs>. Welch ideale, ja geradezu einzige „<rs type="person">Ophelia</rs>“!
+         <lb facs="#facs_2_region_1787808901096_795_tl_30" n="N030"/>nach <rs type="place" ref="#hsl_place_id_55">Wien</rs>. Welch ideale, ja geradezu einzige „<rs type="person" ref="#hsl_person_id_1004">Ophelia</rs>“!
          <lb facs="#facs_2_region_1787808901096_795_tl_31" n="N031"/>Ihre Stimme, wie ich damals schon constatiren mußte, besaß
          <lb facs="#facs_2_region_1787808901096_795_tl_32" n="N032"/>nicht mehr die volle erste Jugendfrische, sie schmeichelte sich
          <lb facs="#facs_2_region_1787808901096_795_tl_33" n="N033"/>aber mit süßen, reinen Flötentönen unwiderstehlich in Ohr
@@ -1315,21 +1318,20 @@
          <lb facs="#facs_2_region_1787808901096_795_tl_36" n="N036"/>Töne des Brustregisters, die tiefen geben nicht jene Klang
          <lb facs="#facs_2_region_1787808901096_795_tl_37" n="N037" break="no"/>fülle, welche die Sängerin durch breiten, offenen Ansatz beab
          <lb facs="#facs_2_region_1787808901096_795_tl_38" n="N038" break="no"/>sichtigt. Die Mittellage und die Kopfstimme hingegen haben,
-         <lb facs="#facs_2_region_1787808901096_795_tl_39" n="N039"/>insbesondere im Piano und colorirten Gesang, ihren vollen
-            </p>
+         <lb facs="#facs_2_region_1787808901096_795_tl_39" n="N039"/>insbesondere im Piano und colorirten Gesang, ihren vollen<space quantity="1" unit="char"/></p>
             <cb n="6"/>
-            <p>
+            <p prev="true">
          <lb facs="#facs_2_region_1787808904304_798_tl_1" n="N001"/>Zauber bewahrt. Die schöne Ausgleichung der Register, der
          <lb facs="#facs_2_region_1787808904304_798_tl_2" n="N002"/>reine, sichere Tonansatz, endlich die glänzende Virtuosität —
-         <lb facs="#facs_2_region_1787808904304_798_tl_3" n="N003"/>Vorzüge, welche die <rs type="person">Nilsson</rs> zu einer der ersten Gesangs
+         <lb facs="#facs_2_region_1787808904304_798_tl_3" n="N003"/>Vorzüge, welche die <rs type="person" ref="#hsl_person_id_1704">Nilsson</rs> zu einer der ersten Gesangs
          <lb facs="#facs_2_region_1787808904304_798_tl_4" n="N004" break="no"/>künstlerinnen stempeln — kamen in jedem ihrer Concert
          <lb facs="#facs_2_region_1787808904304_798_tl_5" n="N005" break="no"/>vorträge zur erfreulichsten Geltung. In der großen Arie der
-         <lb facs="#facs_2_region_1787808904304_798_tl_6" n="N006"/>„<rs type="person">Semiramis</rs>“ zeigte sie sich als eine der vorzüglichsten, leider
+         <lb facs="#facs_2_region_1787808904304_798_tl_6" n="N006"/>„<rs type="person" ref="#hsl_person_id_6652">Semiramis</rs>“ zeigte sie sich als eine der vorzüglichsten, leider
          <lb facs="#facs_2_region_1787808904304_798_tl_7" n="N007"/>auch letzten Repräsentantinnen der im jähen Absterben begriffe
-         <lb facs="#facs_2_region_1787808904304_798_tl_8" n="N008" break="no"/>nen <rs type="place">italienisch</rs>en Gesangskunst. In der vollendet feinen Ausge
-         <lb facs="#facs_2_region_1787808904304_798_tl_9" n="N009" break="no"/>staltung des „Schmuckwalzers“ aus <rs type="bibl">Faust</rs> ist bekanntlich die
-         <lb facs="#facs_2_region_1787808904304_798_tl_10" n="N010"/><rs type="person">Nilsson</rs> von keiner Sängerin erreicht worden. Wer hätte ihr
-         <lb facs="#facs_2_region_1787808904304_798_tl_11" n="N011"/><rs type="person">Gretchen</rs>, diese lichtumflossene Gestalt, vergessen! Frau <rs type="person">Nilsson</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_2_region_1787808904304_798_tl_8" n="N008" break="no"/>nen <rs type="place" ref="#hsl_place_id_28">italienisch</rs>en Gesangskunst. In der vollendet feinen Ausge
+         <lb facs="#facs_2_region_1787808904304_798_tl_9" n="N009" break="no"/>staltung des „Schmuckwalzers“ aus <rs type="bibl" ref="#hsl_person_id_1111">Faust</rs> ist bekanntlich die
+         <lb facs="#facs_2_region_1787808904304_798_tl_10" n="N010"/><rs type="person" ref="#hsl_person_id_1704">Nilsson</rs> von keiner Sängerin erreicht worden. Wer hätte ihr
+         <lb facs="#facs_2_region_1787808904304_798_tl_11" n="N011"/><rs type="person" ref="#hsl_person_id_549">Gretchen</rs>, diese lichtumflossene Gestalt, vergessen! Frau <rs type="person" ref="#hsl_person_id_1704">Nilsson</rs><space quantity="1" unit="char"/>
          <lb facs="#facs_2_region_1787808904304_798_tl_12" n="N012"/>selbst schien von unwiderstehlicher Erinnerung an die Bühne
          <lb facs="#facs_2_region_1787808904304_798_tl_13" n="N013"/>erfaßt: sie sang die Arie, ihrer Concert-Toilette zum Trotz,
          <lb facs="#facs_2_region_1787808904304_798_tl_14" n="N014"/>mit fast theatralischer Action und Mimik. Das ist neu und
@@ -1342,105 +1344,106 @@
          <lb facs="#facs_2_region_1787808904304_798_tl_21" n="N021"/>wirklichen Darstellung auf der Bühne und der blos andeuten
          <lb facs="#facs_2_region_1787808904304_798_tl_22" n="N022" break="no"/>den im Concertsaale; sie richtig zu ziehen und einzuhalten ist
          <lb facs="#facs_2_region_1787808904304_798_tl_23" n="N023"/>Sache des Geschmacks und der Bescheidenheit des Vortragenden.
-         <lb facs="#facs_2_region_1787808904304_798_tl_24" n="N024"/>Diese seine Grenzlinie wurde von Frau <rs type="person">Nilsson</rs> nicht immer
+         <lb facs="#facs_2_region_1787808904304_798_tl_24" n="N024"/>Diese feine Grenzlinie wurde von Frau <rs type="person" ref="#hsl_person_id_1704">Nilsson</rs> nicht immer
          <lb facs="#facs_2_region_1787808904304_798_tl_25" n="N025"/>eingehalten, was uns weniger in der durchwegs dramatisch
-         <lb facs="#facs_2_region_1787808904304_798_tl_26" n="N026"/>gedachten Schmuckscene beirrte, als in dem zweiten <rs type="place">schwedisch</rs>en
-         <lb facs="#facs_2_region_1787808904304_798_tl_27" n="N027"/>Volksliede, dessen Schlußstrophe die Künstlerin fast wie eine
-         <lb facs="#facs_2_region_1787808904304_798_tl_28" n="N028"/>Sterbescene vortrug. In dem <rs type="person">Verdi</rs>’schen Miserere, das
-         <lb facs="#facs_2_region_1787808904304_798_tl_29" n="N029"/>Frau <rs type="person">Nilsson</rs> mit einem feingeschniegelten jungen Tenor,
-         <lb facs="#facs_2_region_1787808904304_798_tl_30" n="N030"/>Herrn <hi rendition="#em"><rs type="person">Björksten</rs></hi>, sang, konnte man recht auffallend wahr
+         <lb facs="#facs_2_region_1787808904304_798_tl_26" n="N026"/>gedachten Schmuckscene beirrte, als in dem zweiten <rs type="place" ref="#hsl_place_id_104">schwedisch</rs>en
+         <lb facs="#facs_2_region_1787808904304_798_tl_27" n="N027"/><rs type="bibl" ref="#hsl_work_id_8058">Volkslied</rs>e, dessen Schlußstrophe die Künstlerin fast wie eine
+         <lb facs="#facs_2_region_1787808904304_798_tl_28" n="N028"/>Sterbescene vortrug. In dem <rs type="person" ref="#hsl_person_id_312">Verdi</rs>’schen <rs type="bibl" ref="#hsl_work_id_171">Miserere</rs>, das
+         <lb facs="#facs_2_region_1787808904304_798_tl_29" n="N029"/>Frau <rs type="person" ref="#hsl_person_id_1704">Nilsson</rs> mit einem feingeschniegelten jungen Tenor,
+         <lb facs="#facs_2_region_1787808904304_798_tl_30" n="N030"/>Herrn <hi rendition="#em"><rs type="person" ref="#hsl_person_id_10476">Björksten</rs></hi>, sang, konnte man recht auffallend wahr
          <lb facs="#facs_2_region_1787808904304_798_tl_31" n="N031" break="no"/>nehmen, wo jene ästhetische Grenzlinie liege. Mitten zwischen
-         <lb facs="#facs_2_region_1787808904304_798_tl_32" n="N032"/>Frau <rs type="person">Nilsson</rs> und Herrn <rs type="person">Björksten</rs>. Neben der dramatisch
+         <lb facs="#facs_2_region_1787808904304_798_tl_32" n="N032"/>Frau <rs type="person" ref="#hsl_person_id_1704">Nilsson</rs> und Herrn <rs type="person" ref="#hsl_person_id_10476">Björksten</rs>. Neben der dramatisch
          <lb facs="#facs_2_region_1787808904304_798_tl_33" n="N033"/>ausmalenden Sängerin stand kerzengerade der unbewegliche
          <lb facs="#facs_2_region_1787808904304_798_tl_34" n="N034"/>Tenorist, mit steif herabhängenden Armen und völlig lebloser
          <lb facs="#facs_2_region_1787808904304_798_tl_35" n="N035"/>Miene, ganz wie eine der eleganten Modepuppen in den
          <lb facs="#facs_2_region_1787808904304_798_tl_36" n="N036"/>Auslagekästen unserer Herrenschneider. Zwischen diese beiden
          <lb facs="#facs_2_region_1787808904304_798_tl_37" n="N037"/>Gegensätze gestellt, hat wol jeder der Zuhörer sich auf Seite
-         <lb facs="#facs_2_region_1787808904304_798_tl_38" n="N038"/>der <rs type="person">Nilsson</rs> geschlagen und ihre immerhin etwas zu drama
+         <lb facs="#facs_2_region_1787808904304_798_tl_38" n="N038"/>der <rs type="person" ref="#hsl_person_id_1704">Nilsson</rs> geschlagen und ihre immerhin etwas zu drama
          <lb facs="#facs_2_region_1787808904304_798_tl_39" n="N039" break="no"/>tische Vortragsmanier als die überzeugendere, bessere empfun</p>
             <pb facs="#facs_3" n="3" xml:id="img_0003"/>
             <cb n="7"/>
-            <p>
-         <lb facs="#facs_3_region_1787808913546_804_tl_1" n="N001" break="no"/>den. Nach all den Glanzstücken der <rs type="person">Nilsson</rs> ist uns doch das
-         <lb facs="#facs_3_region_1787808913546_804_tl_2" n="N002"/>einfache <rs type="place">schwedisch</rs>e Volkslied „<rs type="bibl">Wermeland</rs>“ das liebste geblieben.
+            <p prev="true">
+         <lb facs="#facs_3_region_1787808913546_804_tl_1" n="N001" break="no"/>den. Nach all den Glanzstücken der <rs type="person" ref="#hsl_person_id_1704">Nilsson</rs> ist uns doch das
+         <lb facs="#facs_3_region_1787808913546_804_tl_2" n="N002"/>einfache <rs type="place" ref="#hsl_place_id_104">schwedisch</rs>e Volkslied „<rs type="bibl" ref="#hsl_work_id_8059">Wermeland</rs>“ das liebste geblieben.
          <lb facs="#facs_3_region_1787808913546_804_tl_3" n="N003"/>Der Zauber echten Volkstones webte darin und eine stille
          <lb facs="#facs_3_region_1787808913546_804_tl_4" n="N004"/>Wehmuth, die sich tief in jedes Herz eindrückte. Zwei
          <lb facs="#facs_3_region_1787808913546_804_tl_5" n="N005"/>Künstler, ein Sänger und ein Pianist, wirkten in dem
-         <lb facs="#facs_3_region_1787808913546_804_tl_6" n="N006"/>Concert der <rs type="person">Nilsson</rs> mit, ohne besondere Aufmerksamkeit zu
-         <lb facs="#facs_3_region_1787808913546_804_tl_7" n="N007"/>erregen. Der bereits erwähnte <rs type="place">schwedisch</rs>e Tenorist behandelt
+         <lb facs="#facs_3_region_1787808913546_804_tl_6" n="N006"/>Concert der <rs type="person" ref="#hsl_person_id_1704">Nilsson</rs> mit, ohne besondere Aufmerksamkeit zu
+         <lb facs="#facs_3_region_1787808913546_804_tl_7" n="N007"/>erregen. Der bereits erwähnte <rs type="place" ref="#hsl_place_id_104">schwedisch</rs>e Tenorist behandelt
          <lb facs="#facs_3_region_1787808913546_804_tl_8" n="N008"/>sein kleines, nicht übelgeschultes Stimmchen mit einer Gleich
          <lb facs="#facs_3_region_1787808913546_804_tl_9" n="N009" break="no"/>giltigkeit, als wenn es gar nicht ihm gehörte. Ein Mechaniker
          <lb facs="#facs_3_region_1787808913546_804_tl_10" n="N010"/>in meiner Nähe paßte stark auf, ob dieser Sänger nicht rück
          <lb facs="#facs_3_region_1787808913546_804_tl_11" n="N011" break="no"/>wärts mit einem Schlüssel aufgezogen werde. Der Pianist
-         <lb facs="#facs_3_region_1787808913546_804_tl_12" n="N012"/>hingegen, Herr Felix <hi rendition="#em"><rs type="person">Dreyschock</rs></hi>, spielt von selbst, und
+         <lb facs="#facs_3_region_1787808913546_804_tl_12" n="N012"/>hingegen, Herr Felix <hi rendition="#em"><rs type="person" ref="#hsl_person_id_10478">Dreyschock</rs></hi>, spielt von selbst, und
          <lb facs="#facs_3_region_1787808913546_804_tl_13" n="N013"/>das sehr stark. Er besitzt eine für seine Jugend bedeutende
          <lb facs="#facs_3_region_1787808913546_804_tl_14" n="N014"/>Bravour, die aber noch der Klarheit und Ruhe, wie des
          <lb facs="#facs_3_region_1787808913546_804_tl_15" n="N015"/>feinen Geschmaks entbehrt.
+            </p><p>
          <lb facs="#facs_3_region_1787808913546_804_tl_16" n="N016"/>Das erste „<hi rendition="#em">Philharmonische Concert</hi>“ brachte
          <lb facs="#facs_3_region_1787808913546_804_tl_17" n="N017"/>weder ein neues Tonstück, noch einen fremden Künstler zum
          <lb facs="#facs_3_region_1787808913546_804_tl_18" n="N018"/>Vorschein; genüge somit die Meldung, daß es vor einem
          <lb facs="#facs_3_region_1787808913546_804_tl_19" n="N019"/>dankbaren Publicum programmgemäß stattgefunden hat.
          <lb facs="#facs_3_region_1787808913546_804_tl_20" n="N020"/>Dafür haben wir im ersten „<hi rendition="#em">Gesellschaftsconcert</hi>“
          <lb facs="#facs_3_region_1787808913546_804_tl_21" n="N021"/>einen neuen vorzüglichen Geiger kennen gelernt. Es ist der
-         <lb facs="#facs_3_region_1787808913546_804_tl_22" n="N022"/>weimar’sche Concertmeister Herr <hi rendition="#em"><rs type="person">Halir</rs></hi>, eigentlich <hi rendition="#em"><rs type="person">Halirz</rs></hi>,
+         <lb facs="#facs_3_region_1787808913546_804_tl_22" n="N022"/>weimar’sche Concertmeister Herr <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1516">Halir</rs></hi>, eigentlich <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1516">Halirz</rs></hi>,
          <lb facs="#facs_3_region_1787808913546_804_tl_23" n="N023"/>ein Böhme von Geburt, der — lange vor den neuesten Er
-         <lb facs="#facs_3_region_1787808913546_804_tl_24" n="N024" break="no"/>fahrungen seines Landsmanns <rs type="person">Dvorak</rs> — den knirschenden
+         <lb facs="#facs_3_region_1787808913546_804_tl_24" n="N024" break="no"/>fahrungen seines Landsmanns <rs type="person" ref="#hsl_person_id_1265">Dvorak</rs> — den knirschenden
          <lb facs="#facs_3_region_1787808913546_804_tl_25" n="N025"/>Accent von seinen letzten Buchstaben abgenommen hat, zur
-         <lb facs="#facs_3_region_1787808913546_804_tl_26" n="N026"/>großen Bequemlichkeit aller <rs type="place">deutsch</rs>en Zungen, Leser und
-         <lb facs="#facs_3_region_1787808913546_804_tl_27" n="N027"/>Schriftsetzer in <rs type="place">Thüringen</rs>. Sein markiger Ton bei ruhigster
-         <lb facs="#facs_3_region_1787808913546_804_tl_28" n="N028"/>Bogenführung erinnert an seinen Meister <hi rendition="#em"><rs type="person">Joachim</rs></hi>, dem
+         <lb facs="#facs_3_region_1787808913546_804_tl_26" n="N026"/>großen Bequemlichkeit aller <rs type="place" ref="#hsl_place_id_14">deutsch</rs>en Zungen, Leser und
+         <lb facs="#facs_3_region_1787808913546_804_tl_27" n="N027"/>Schriftsetzer in <rs type="place" ref="#hsl_place_id_110">Thüringen</rs>. Sein markiger Ton bei ruhigster
+         <lb facs="#facs_3_region_1787808913546_804_tl_28" n="N028"/>Bogenführung erinnert an seinen Meister <hi rendition="#em"><rs type="person" ref="#hsl_person_id_140">Joachim</rs></hi>, dem
          <lb facs="#facs_3_region_1787808913546_804_tl_29" n="N029"/>er auch rühmlich nacheifert in den Künsten der Passagen
          <lb facs="#facs_3_region_1787808913546_804_tl_30" n="N030" break="no"/>technik und des polyphonen Spiels. Dies Alles glänzend
          <lb facs="#facs_3_region_1787808913546_804_tl_31" n="N031"/>zu entfalten, gab ihm das zweite Violinconcert von
-         <lb facs="#facs_3_region_1787808913546_804_tl_32" n="N032"/><hi rendition="#em"><rs type="person">Raff</rs></hi> reiche Gelegenheit; schade, daß sie nicht auch
+         <lb facs="#facs_3_region_1787808913546_804_tl_32" n="N032"/><hi rendition="#em"><rs type="person" ref="#hsl_person_id_1674">Raff</rs></hi> reiche Gelegenheit; schade, daß sie nicht auch
          <lb facs="#facs_3_region_1787808913546_804_tl_33" n="N033"/>der Componist benützt hat, um seinerseits einen
-         <lb facs="#facs_3_region_1787808913546_804_tl_34" n="N034"/>größeren Ideenwohlstand an Tag zu legen. J. <rs type="person">Raff</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_3_region_1787808913546_804_tl_34" n="N034"/>größeren Ideenwohlstand an Tag zu legen. J. <rs type="person" ref="#hsl_person_id_1674">Raff</rs><space quantity="1" unit="char"/>
          <lb facs="#facs_3_region_1787808913546_804_tl_35" n="N035"/>gehört zu jenen gewandten und unsäglich fruchtbaren Autoren
          <lb facs="#facs_3_region_1787808913546_804_tl_36" n="N036"/>welche lange Zeit fortzusprechen wissen, ohne geradewegs
          <lb facs="#facs_3_region_1787808913546_804_tl_37" n="N037"/>trivial zu werden, was sie aber durchaus nicht hindert, uns
-         <lb facs="#facs_3_region_1787808913546_804_tl_38" n="N038"/>zu langweilen. <rs type="person">Raff</rs>’s neues Violinconcert dauert an drei
-         <lb facs="#facs_3_region_1787808913546_804_tl_39" n="N039"/>Viertelstunden, eine Ausdehnung, zu welcher der dürftige
-            </p>
+         <lb facs="#facs_3_region_1787808913546_804_tl_38" n="N038"/>zu langweilen. <rs type="person" ref="#hsl_person_id_1674">Raff</rs>’s neues Violinconcert dauert an drei
+         <lb facs="#facs_3_region_1787808913546_804_tl_39" n="N039"/>Viertelstunden, eine Ausdehnung, zu welcher der dürftige<space quantity="1" unit="char"/></p>
             <cb n="8"/>
-            <p>
+            <p prev="true">
          <lb facs="#facs_3_region_1787808916442_807_tl_1" n="N001"/>Ideengehalt keineswegs herausfordern konnte. Auf ihrem
          <lb facs="#facs_3_region_1787808916442_807_tl_2" n="N002"/>langen Wege erlebt diese Riesenschlange immerhin einige an
          <lb facs="#facs_3_region_1787808916442_807_tl_3" n="N003" break="no"/>ziehende Momente (zum Beispiel im Adagio, die von den
          <lb facs="#facs_3_region_1787808916442_807_tl_4" n="N004"/>Holzbläsern choralartig getragene Melodie, welche von raschen
          <lb facs="#facs_3_region_1787808916442_807_tl_5" n="N005"/>Zweiunddreißigstel-Passagen der Violine umstrickt wird), aber
          <lb facs="#facs_3_region_1787808916442_807_tl_6" n="N006"/>schließlich macht uns die Creatur doch furchtbar ungeduldig.
-         <lb facs="#facs_3_region_1787808916442_807_tl_7" n="N007"/>Herr <hi rendition="#em"><rs type="person">Halir</rs></hi> kann den nach jedem Satze laut gewordenen
+         <lb facs="#facs_3_region_1787808916442_807_tl_7" n="N007"/>Herr <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1516">Halir</rs></hi> kann den nach jedem Satze laut gewordenen
          <lb facs="#facs_3_region_1787808916442_807_tl_8" n="N008"/>Beifall getrost auf seine alleinige Rechnung schreiben.
+            </p><p>
          <lb facs="#facs_3_region_1787808916442_807_tl_9" n="N009"/>Das Gesellschaftsconcert schloß in großem Style mit
-         <lb facs="#facs_3_region_1787808916442_807_tl_10" n="N010"/>Sebastian <rs type="person">Bach</rs>’s „<rs type="bibl">Magnificat</rs>“. Das Werk, aus einer früheren
+         <lb facs="#facs_3_region_1787808916442_807_tl_10" n="N010"/>Sebastian <rs type="person" ref="#hsl_person_id_18">Bach</rs>’s „<rs type="bibl" ref="#hsl_work_id_1186">Magnificat</rs>“. Das Werk, aus einer früheren
          <lb facs="#facs_3_region_1787808916442_807_tl_11" n="N011"/>unvollkommeneren Aufführung hier bekannt, wurde diesmal
-         <lb facs="#facs_3_region_1787808916442_807_tl_12" n="N012"/>nach der Bearbeitung von <hi rendition="#em">Robert <rs type="person">Franz</rs></hi> gegeben und
+         <lb facs="#facs_3_region_1787808916442_807_tl_12" n="N012"/>nach der <rs type="bibl" ref="#hsl_work_id_4424">Bearbeitung</rs> von <hi rendition="#em">Robert <rs type="person" ref="#hsl_person_id_1708">Franz</rs></hi> gegeben und
          <lb facs="#facs_3_region_1787808916442_807_tl_13" n="N013"/>machte, vom Hofkapellmeister Hanns <hi rendition="#em">Richter</hi> geleitet,
          <lb facs="#facs_3_region_1787808916442_807_tl_14" n="N014"/>einen ungleich tieferen Eindruck als im Jahre 1871. Das
-         <lb facs="#facs_3_region_1787808916442_807_tl_15" n="N015"/>„<rs type="bibl">Magnificat</rs>“ gehört nicht blos zu den kunstvollendetsten,
+         <lb facs="#facs_3_region_1787808916442_807_tl_15" n="N015"/>„<rs type="bibl" ref="#hsl_work_id_1186">Magnificat</rs>“ gehört nicht blos zu den kunstvollendetsten,
          <lb facs="#facs_3_region_1787808916442_807_tl_16" n="N016"/>sondern nebenbei zu den unmittelbar ansprechendsten und
          <lb facs="#facs_3_region_1787808916442_807_tl_17" n="N017"/>klarsten Tondichtungen des großen Cantors. Es erobert das
          <lb facs="#facs_3_region_1787808916442_807_tl_18" n="N018"/>Herz auch jener Musikfreunde, die vor dem strengen Ernst
-         <lb facs="#facs_3_region_1787808916442_807_tl_19" n="N019"/>und der verflochtenen Contrapunktik mancher <rs type="person">Bach</rs>’schen Kirchen
+         <lb facs="#facs_3_region_1787808916442_807_tl_19" n="N019"/>und der verflochtenen Contrapunktik mancher <rs type="person" ref="#hsl_person_id_18">Bach</rs>’schen Kirchen
          <lb facs="#facs_3_region_1787808916442_807_tl_20" n="N020" break="no"/>cantate nur mit scheuer Ehrfurcht sich beugen. Dieser eigen
-         <lb facs="#facs_3_region_1787808916442_807_tl_21" n="N021" break="no"/>thümliche Vorzug des „<rs type="bibl">Magnificat</rs>“ liegt theils in der größeren
+         <lb facs="#facs_3_region_1787808916442_807_tl_21" n="N021" break="no"/>thümliche Vorzug des „<rs type="bibl" ref="#hsl_work_id_1186">Magnificat</rs>“ liegt theils in der größeren
          <lb facs="#facs_3_region_1787808916442_807_tl_22" n="N022"/>Knappheit und Rundung der rasch auf einander folgenden
          <lb facs="#facs_3_region_1787808916442_807_tl_23" n="N023"/>Nummern, theils in dem innigen Ausdrucke dieses holden
          <lb facs="#facs_3_region_1787808916442_807_tl_24" n="N024"/>musikalischen Mariencultus. Eine eingehende Würdigung des
-         <lb facs="#facs_3_region_1787808916442_807_tl_25" n="N025"/>schönen Werkes möge man bei <hi rendition="#em"><rs type="person">Spitta</rs></hi> oder in der älteren
-         <lb facs="#facs_3_region_1787808916442_807_tl_26" n="N026"/>Broschüre von Robert <hi rendition="#em"><rs type="person">Franz</rs></hi> nachsehen. In letzterer finden
+         <lb facs="#facs_3_region_1787808916442_807_tl_25" n="N025"/>schönen Werkes möge man bei <hi rendition="#em"><rs type="person" ref="#hsl_person_id_825">Spitta</rs></hi> oder in der älteren
+         <lb facs="#facs_3_region_1787808916442_807_tl_26" n="N026"/>Broschüre von Robert <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1708">Franz</rs></hi> nachsehen. In letzterer finden
          <lb facs="#facs_3_region_1787808916442_807_tl_27" n="N027"/>sich mitunter mystische Auffassungen, überschwengliche Deu
-         <lb facs="#facs_3_region_1787808916442_807_tl_28" n="N028" break="no"/>tungen, die uns widerstreben und wahrscheinlich <rs type="person">Bach</rs> selbst
+         <lb facs="#facs_3_region_1787808916442_807_tl_28" n="N028" break="no"/>tungen, die uns widerstreben und wahrscheinlich <rs type="person" ref="#hsl_person_id_18">Bach</rs> selbst
          <lb facs="#facs_3_region_1787808916442_807_tl_29" n="N029"/>in Verwunderung gesetzt hätten; so die Auslegung der Arie
-         <lb facs="#facs_3_region_1787808916442_807_tl_30" n="N030"/>„<rs type="bibl">Quia respexit</rs>“ und des Chors „<rs type="bibl">Omnes generationes</rs>“.
-         <lb facs="#facs_3_region_1787808916442_807_tl_31" n="N031"/>Desto ungetheilteres Lob verdient Robert <rs type="person">Franz</rs> für seine
+         <lb facs="#facs_3_region_1787808916442_807_tl_30" n="N030"/>„Quia respexit“ und des Chors „Omnes generationes“.
+         <lb facs="#facs_3_region_1787808916442_807_tl_31" n="N031"/>Desto ungetheilteres Lob verdient Robert <rs type="person" ref="#hsl_person_id_1708">Franz</rs> für seine
          <lb facs="#facs_3_region_1787808916442_807_tl_32" n="N032"/>feinsinnige Orchester-Bearbeitung, welche uns die Schönheit
-         <lb facs="#facs_3_region_1787808916442_807_tl_33" n="N033"/>des „<rs type="bibl">Magnificat</rs>“ näher bringt und auch ein größeres Publi
+         <lb facs="#facs_3_region_1787808916442_807_tl_33" n="N033"/>des „<rs type="bibl" ref="#hsl_work_id_1186">Magnificat</rs>“ näher bringt und auch ein größeres Publi
          <lb facs="#facs_3_region_1787808916442_807_tl_34" n="N034" break="no"/>cum befähigt, das herrliche Werk voll und rein zu genießen.
          <lb facs="#facs_3_region_1787808916442_807_tl_35" n="N035"/>Die Chöre wurden von unserm trefflichen „Singverein“ mit
          <lb facs="#facs_3_region_1787808916442_807_tl_36" n="N036"/>großer Wirkung gesungen, und von den Solisten entbehrten
-         <lb facs="#facs_3_region_1787808916442_807_tl_37" n="N037"/>weder die Damen (<hi rendition="#em"><rs type="person">Nicklas</rs></hi>, <hi rendition="#em"><rs type="person">Ullrich</rs></hi>, <hi rendition="#em"><rs type="person">Friedländer</rs></hi>)
-         <lb facs="#facs_3_region_1787808916442_807_tl_38" n="N038"/>noch die Herren (<hi rendition="#em"><rs type="person">Nigg</rs></hi> und <hi rendition="#em"><rs type="person">Schittenhelm</rs></hi>) des lohnenden
+         <lb facs="#facs_3_region_1787808916442_807_tl_37" n="N037"/>weder die Damen (<hi rendition="#em"><rs type="person" ref="#hsl_person_id_3499">Nicklas</rs></hi>, <hi rendition="#em"><rs type="person" ref="#hsl_person_id_10015">Ullrich</rs></hi>, <hi rendition="#em"><rs type="person" ref="#hsl_person_id_10479">Friedländer</rs></hi>)
+         <lb facs="#facs_3_region_1787808916442_807_tl_38" n="N038"/>noch die Herren (<hi rendition="#em"><rs type="person" ref="#hsl_person_id_10058">Nigg</rs></hi> und <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1058">Schittenhelm</rs></hi>) des lohnenden
          <lb facs="#facs_3_region_1787808916442_807_tl_39" n="N039"/>Beifalls.
             </p>
          </div>

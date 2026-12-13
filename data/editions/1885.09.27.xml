@@ -108,7 +108,7 @@
       <revisionDesc status="final">
          <change who="athell" when="2026-09-21">Transkribus OCR und Lektorat.</change>
          <change who="fsanzlazaro" when="2026-10-18">Transformierung der Daten des Transkribus TEI-Export mit "editions.xsl".</change>
-         <change who="awilfing" when="">Formatierung und Referenzen eingefügt.</change>
+         <change who="awilfing" when="2026-12-02">Formatierung und Referenzen eingefügt.</change>
          <change who="awilfing" when="">Letztkorrektur für Zwischenrelease.</change>
       </revisionDesc>
    </teiHeader>
@@ -1127,149 +1127,149 @@
             <pb facs="#facs_1" n="1" xml:id="img_0001"/>
             <cb n="1"/>
             <lb facs="#facs_1_region_1787808486189_534_tl_1" n="N001"/><head type="h1">Ein Opernausflug.</head>
-            <lb facs="#facs_1_region_1787808486189_534_tl_2" n="N002"/><head type="h2">(„<rs type="bibl">Manon Lescaut</rs>“ und „<rs type="bibl">Der Trompeter von Säckingen</rs>“.)</head>
+            <lb facs="#facs_1_region_1787808486189_534_tl_2" n="N002"/><head type="h2">(„<rs type="bibl" ref="#hsl_work_id_822">Manon Lescaut</rs>“ und „<rs type="bibl" ref="#hsl_work_id_953">Der Trompeter von Säckingen</rs>“.)</head>
             <p>
-         <lb facs="#facs_1_region_1787808486189_534_tl_3" n="N003"/>Ed. H. Man darf sich eine kleine Reise nicht verdrießen
+         <lb facs="#facs_1_region_1787808486189_534_tl_3" n="N003"/><rs type="person" ref="#hsl_person_id_1">Ed. H.</rs> Man darf sich eine kleine Reise nicht verdrießen
          <lb facs="#facs_1_region_1787808486189_534_tl_4" n="N004"/>lassen, um die Bekanntschaft neuer Opern zu machen. Scheint
          <lb facs="#facs_1_region_1787808486189_534_tl_5" n="N005"/>doch unser Hofoperntheater in neuester Zeit die berühmte
-         <lb facs="#facs_1_region_1787808486189_534_tl_6" n="N006"/>„majestätische Langsamkeit“ der Pariser Großen Oper zu
+         <lb facs="#facs_1_region_1787808486189_534_tl_6" n="N006"/>„majestätische Langsamkeit“ der <rs type="place" ref="#hsl_place_id_44">Paris</rs>er Großen Oper zu
          <lb facs="#facs_1_region_1787808486189_534_tl_7" n="N007"/>adoptiren und recht sparsam zu werden mit Novitäten, von
          <lb facs="#facs_1_region_1787808486189_534_tl_8" n="N008"/>denen überdies kaum die Hälfte schon erfolggekrönt aus dem
          <lb facs="#facs_1_region_1787808486189_534_tl_9" n="N009"/>Auslande kommt oder gar berühmt wird von hier aus.
          <lb facs="#facs_1_region_1787808486189_534_tl_10" n="N010"/>Thatsache ist, daß die meisten Opern-Novitäten von Ruf
-         <lb facs="#facs_1_region_1787808486189_534_tl_11" n="N011"/>früher in der Provinz als in <rs type="place">Wien</rs> ans Lampenlicht ge
-         <lb facs="#facs_1_region_1787808486189_534_tl_12" n="N012" break="no"/>langen. Insbesondere <rs type="place">Prag</rs> behauptet darin einen Vorsprung,
-         <lb facs="#facs_1_region_1787808486189_534_tl_13" n="N013"/>und durch die Rivalität des <rs type="place">deutsch</rs>en mit dem <rs type="place">czechisch</rs>en
+         <lb facs="#facs_1_region_1787808486189_534_tl_11" n="N011"/>früher in der Provinz als in <rs type="place" ref="#hsl_place_id_55">Wien</rs> ans Lampenlicht ge
+         <lb facs="#facs_1_region_1787808486189_534_tl_12" n="N012" break="no"/>langen. Insbesondere <rs type="place" ref="#hsl_place_id_45">Prag</rs> behauptet darin einen Vorsprung,
+         <lb facs="#facs_1_region_1787808486189_534_tl_13" n="N013"/>und durch die Rivalität des <rs type="place" ref="#hsl_place_id_14">deutsch</rs>en mit dem <rs type="place" ref="#hsl_place_id_204">czechisch</rs>en
          <lb facs="#facs_1_region_1787808486189_534_tl_14" n="N014"/>Theater einen doppelten Vorsprung. Man kann dort drei
-         <lb facs="#facs_1_region_1787808486189_534_tl_15" n="N015"/>Opern von <hi rendition="#em"><rs type="person">Massenet</rs></hi>: den „<rs type="bibl">König von Lahore</rs>“,
-         <lb facs="#facs_1_region_1787808486189_534_tl_16" n="N016"/>„<rs type="bibl">Herodias</rs>“ und „<rs type="bibl">Manon Lescant</rs>“ hören, dazu <hi rendition="#em"><rs type="person">Neßler</rs>’s</hi><space quantity="1" unit="char"/>
-         <lb facs="#facs_1_region_1787808486189_534_tl_17" n="N017"/>„<rs type="bibl">Trompeter von Säckingen</rs>“, „<rs type="bibl">Lakmé</rs>“ von <hi rendition="#em"><rs type="person">Délibes</rs></hi> und
-         <lb facs="#facs_1_region_1787808486189_534_tl_18" n="N018"/>vieles Andere. Die günstige Fügung, daß eben in <rs type="place">Prag</rs> un
-         <lb facs="#facs_1_region_1787808486189_534_tl_19" n="N019" break="no"/>mittelbar nach einander zwei vielgenannte Novitäten („<rs type="bibl">Manon
-         <lb facs="#facs_1_region_1787808486189_534_tl_20" n="N020"/>Lescaut</rs>“ und „<rs type="bibl">Der Trompeter von Säckingen</rs>“) angesagt
+         <lb facs="#facs_1_region_1787808486189_534_tl_15" n="N015"/>Opern von <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1302">Massenet</rs></hi>: den „<rs type="bibl" ref="#hsl_work_id_1755">König von Lahore</rs>“,
+         <lb facs="#facs_1_region_1787808486189_534_tl_16" n="N016"/>„<rs type="bibl" ref="#hsl_work_id_3641">Herodias</rs>“ und „<rs type="bibl" ref="#hsl_work_id_822">Manon Lescant</rs>“ hören, dazu <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1529">Neßler</rs>’s</hi><space quantity="1" unit="char"/>
+         <lb facs="#facs_1_region_1787808486189_534_tl_17" n="N017"/>„<rs type="bibl" ref="#hsl_work_id_953">Trompeter von Säckingen</rs>“, „<rs type="bibl" ref="#hsl_work_id_1612">Lakmé</rs>“ von <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1447">Délibes</rs></hi> und
+         <lb facs="#facs_1_region_1787808486189_534_tl_18" n="N018"/>vieles Andere. Die günstige Fügung, daß eben in <rs type="place" ref="#hsl_place_id_45">Prag</rs> un
+         <lb facs="#facs_1_region_1787808486189_534_tl_19" n="N019" break="no"/>mittelbar nach einander zwei vielgenannte Novitäten („<rs type="bibl" ref="#hsl_work_id_822">Manon
+         <lb facs="#facs_1_region_1787808486189_534_tl_20" n="N020"/>Lescaut</rs>“ und „<rs type="bibl"  ref="#hsl_work_id_953">Der Trompeter von Säckingen</rs>“) angesagt
          <lb facs="#facs_1_region_1787808486189_534_tl_21" n="N021"/>waren, führte mich dahin. Da beide Opern, wie verlautet,
-         <lb facs="#facs_1_region_1787808486189_534_tl_22" n="N022"/>auch in <rs type="place">Wien</rs> zur Vorbereitung kommen sollen, dürfte
+         <lb facs="#facs_1_region_1787808486189_534_tl_22" n="N022"/>auch in <rs type="place" ref="#hsl_place_id_55">Wien</rs> zur Vorbereitung kommen sollen, dürfte
          <lb facs="#facs_1_region_1787808486189_534_tl_23" n="N023"/>unseren Lesern ein flüchtiger, nur den ersten Eindruck schildern
          <lb facs="#facs_1_region_1787808486189_534_tl_24" n="N024" break="no"/>der Bericht vielleicht willkommen sein.
-         <lb facs="#facs_1_region_1787808486189_534_tl_25" n="N025"/><hi rendition="#em">Jules <rs type="person">Massenet</rs></hi>, dessen „<rs type="bibl">Roi de Lahore</rs>“, und
-         <lb facs="#facs_1_region_1787808486189_534_tl_26" n="N026"/>„<rs type="bibl">Herodiade</rs>“ auf den meisten Bühnen des Continents Fuß
-         <lb facs="#facs_1_region_1787808486189_534_tl_27" n="N027"/>gefaßt haben, darf nach dem günstigen Vorgange von <rs type="place">Paris</rs><space quantity="1" unit="char"/>
-         <lb facs="#facs_1_region_1787808486189_534_tl_28" n="N028"/>und <rs type="place">London</rs> auf eine gleich erfolgreiche Verbreitung seiner komi
-         <lb facs="#facs_1_region_1787808486189_534_tl_29" n="N029" break="no"/>schen Oper „<rs type="bibl">Manon Lescaut</rs>“ zählen. <hi rendition="#em">Victor <rs type="person">Neßler</rs></hi>,
-         <lb facs="#facs_1_region_1787808486189_534_tl_30" n="N030"/>welcher vordem mit seinem „<rs type="bibl">Rattensänger von Hameln</rs>“
-         <lb facs="#facs_1_region_1787808486189_534_tl_31" n="N031"/>halb <rs type="place">Deutschland</rs> verheerte, beherrscht nun mit seinem „<rs type="bibl">Trom
+            </p><p>
+         <lb facs="#facs_1_region_1787808486189_534_tl_25" n="N025"/><hi rendition="#em">Jules <rs type="person" ref="#hsl_person_id_1302">Massenet</rs></hi>, dessen „<rs type="bibl" ref="#hsl_work_id_1755">Roi de Lahore</rs>“, und
+         <lb facs="#facs_1_region_1787808486189_534_tl_26" n="N026"/>„<rs type="bibl" ref="#hsl_work_id_3641">Herodiade</rs>“ auf den meisten Bühnen des Continents Fuß
+         <lb facs="#facs_1_region_1787808486189_534_tl_27" n="N027"/>gefaßt haben, darf nach dem günstigen Vorgange von <rs type="place" ref="#hsl_place_id_44">Paris</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_1_region_1787808486189_534_tl_28" n="N028"/>und <rs type="place" ref="#hsl_place_id_34">London</rs> auf eine gleich erfolgreiche Verbreitung seiner komi
+         <lb facs="#facs_1_region_1787808486189_534_tl_29" n="N029" break="no"/>schen Oper „<rs type="bibl" ref="#hsl_work_id_822">Manon Lescaut</rs>“ zählen. <hi rendition="#em">Victor <rs type="person" ref="#hsl_person_id_1529">Neßler</rs></hi>,
+         <lb facs="#facs_1_region_1787808486189_534_tl_30" n="N030"/>welcher vordem mit seinem „<rs type="bibl" ref="#hsl_work_id_1379">Rattenfänger von Hameln</rs>“
+         <lb facs="#facs_1_region_1787808486189_534_tl_31" n="N031"/>halb <rs type="place" ref="#hsl_place_id_14">Deutschland</rs> verheerte, beherrscht nun mit seinem „<rs type="bibl" ref="#hsl_work_id_953">Trom
          <lb facs="#facs_1_region_1787808486189_534_tl_32" n="N032" break="no"/>peter von Säckingen</rs>“ das ganze. Auf die Frage, ob der
          <lb facs="#facs_1_region_1787808486189_534_tl_33" n="N033"/>musikalische Werth dieser Werke ihrem großen Erfolge ent
-         <lb facs="#facs_1_region_1787808486189_534_tl_34" n="N034" break="no"/>spricht, kann man getrost mit Nein antworten. Ihre rasche
-            </p>
+         <lb facs="#facs_1_region_1787808486189_534_tl_34" n="N034" break="no"/>spricht, kann man getrost mit Nein antworten. Ihre rasche<space quantity="1" unit="char"/></p>
             <cb n="2"/>
-            <p>
+            <p prev="true">
          <lb facs="#facs_1_region_1787808490909_537_tl_1" n="N001"/>Carrière ist weniger ein Triumph des Genies, als ein
          <lb facs="#facs_1_region_1787808490909_537_tl_2" n="N002"/>Zeichen der Zeit, einer an echter Musik verarmten Zeit.
-         <lb facs="#facs_1_region_1787808490909_537_tl_3" n="N003"/>Beide sind Einängige in dem großen lyrischen Blinden-
+         <lb facs="#facs_1_region_1787808490909_537_tl_3" n="N003"/>Beide sind Einäugige in dem großen lyrischen Blinden-
          <lb facs="#facs_1_region_1787808490909_537_tl_4" n="N004"/>Institute der Gegenwart. Beide machen unzweifelhaften Ein
          <lb facs="#facs_1_region_1787808490909_537_tl_5" n="N005" break="no"/>druck auf das Publicum durch gewisse Specialitäten des
          <lb facs="#facs_1_region_1787808490909_537_tl_6" n="N006"/>Textbuches und der Musik, welche mit Strömungen des
          <lb facs="#facs_1_region_1787808490909_537_tl_7" n="N007"/>Zeitgeistes zusammenhängen, ohne eine Gewähr zu bieten für
          <lb facs="#facs_1_region_1787808490909_537_tl_8" n="N008"/>bleibende künstlerische Wirkung.
-         <lb facs="#facs_1_region_1787808490909_537_tl_9" n="N009"/>Beginnen wir mit <hi rendition="#em"><rs type="person">Massenet</rs>’s</hi> Oper. Sie behandelt
+            </p><p>
+         <lb facs="#facs_1_region_1787808490909_537_tl_9" n="N009"/>Beginnen wir mit <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1302">Massenet</rs>’s</hi><space quantity="1" unit="char"/><rs type="bibl" ref="#hsl_work_id_822">Oper</rs>. Sie behandelt
          <lb facs="#facs_1_region_1787808490909_537_tl_10" n="N010"/>eine Herzensgeschichte in jener Mischung von Sentimentalität
-         <lb facs="#facs_1_region_1787808490909_537_tl_11" n="N011"/>und sittlicher Fäulniß, welche seit der <rs type="bibl">Camelien-Dame</rs> und
-         <lb facs="#facs_1_region_1787808490909_537_tl_12" n="N012"/><rs type="bibl">Carmen</rs> noch immer die Theilnahme eines großstädtischen
-         <lb facs="#facs_1_region_1787808490909_537_tl_13" n="N013"/>Publicums erregt. Wäre <rs type="person">Massenet</rs> der Wirkung dieses
+         <lb facs="#facs_1_region_1787808490909_537_tl_11" n="N011"/>und sittlicher Fäulniß, welche seit der <rs type="bibl" ref="#hsl_work_id_981">Camelien-Dame</rs> und
+         <lb facs="#facs_1_region_1787808490909_537_tl_12" n="N012"/><rs type="bibl" ref="#hsl_work_id_4882">Carmen</rs> noch immer die Theilnahme eines großstädtischen
+         <lb facs="#facs_1_region_1787808490909_537_tl_13" n="N013"/>Publicums erregt. Wäre <rs type="person" ref="#hsl_person_id_1302">Massenet</rs> der Wirkung dieses
          <lb facs="#facs_1_region_1787808490909_537_tl_14" n="N014"/>Sujets nicht vollkommen sicher gewesen, er hätte es gewiß
-         <lb facs="#facs_1_region_1787808490909_537_tl_15" n="N015"/>vermieden, einen bereits von <hi rendition="#em"><rs type="person">Auber</rs></hi> benützten Stoff noch
-         <lb facs="#facs_1_region_1787808490909_537_tl_16" n="N016" break="no"/>mals zu componiren. <hi rendition="#em"><rs type="person">Auber</rs>’s</hi> komische Oper „<rs type="bibl">Manon
-         <lb facs="#facs_1_region_1787808490909_537_tl_17" n="N017"/>Lescaut</rs>“, eine der späten „Jugendsünden“ des greifen Jüng
-         <lb facs="#facs_1_region_1787808490909_537_tl_18" n="N018" break="no"/>lings, wurde 1856 in <rs type="place">Paris</rs> mit Beifall gegeben, ohne
+         <lb facs="#facs_1_region_1787808490909_537_tl_15" n="N015"/>vermieden, einen bereits von <hi rendition="#em"><rs type="person" ref="#hsl_person_id_16">Auber</rs></hi> benützten Stoff noch
+         <lb facs="#facs_1_region_1787808490909_537_tl_16" n="N016" break="no"/>mals zu componiren. <hi rendition="#em"><rs type="person" ref="#hsl_person_id_16">Auber</rs>’s</hi> komische Oper „<rs type="bibl" ref="#hsl_work_id_940">Manon
+         <lb facs="#facs_1_region_1787808490909_537_tl_17" n="N017"/>Lescaut</rs>“, eine der späten „Jugendsünden“ des greisen Jüng
+         <lb facs="#facs_1_region_1787808490909_537_tl_18" n="N018" break="no"/>lings, wurde <date>1856</date> in <rs type="place" ref="#hsl_place_id_44">Paris</rs> mit Beifall gegeben, ohne
          <lb facs="#facs_1_region_1787808490909_537_tl_19" n="N019"/>jedoch weitere Verbreitung zu gewinnen. Beiden Opern
-         <lb facs="#facs_1_region_1787808490909_537_tl_20" n="N020"/>liegt die berühmte „Histoire de Manon Lescaut et du
-         <lb facs="#facs_1_region_1787808490909_537_tl_21" n="N021"/>Chevalier Des Grieux“ vom Abbé <hi rendition="#em"><rs type="person">Prevost</rs></hi> (+ 1763) zu
+         <lb facs="#facs_1_region_1787808490909_537_tl_20" n="N020"/>liegt die berühmte „<rs type="bibl" ref="#hsl_work_id_3640">Histoire de Manon Lescaut et du
+         <lb facs="#facs_1_region_1787808490909_537_tl_21" n="N021"/>Chevalier Des Grieux</rs>“ vom Abbé <hi rendition="#em"><rs type="person" ref="#hsl_person_id_5392">Prevost</rs></hi> (+ <date>1763</date>) zu
          <lb facs="#facs_1_region_1787808490909_537_tl_22" n="N022"/>Grunde. Ein Meisterstück schlichter, plastischer Erzählung voll
          <lb facs="#facs_1_region_1787808490909_537_tl_23" n="N023"/>spannenden Interesses und rührender Gewalt, gehört die
          <lb facs="#facs_1_region_1787808490909_537_tl_24" n="N024"/>alte Novelle noch heute zu den populärsten Büchern in
-         <lb facs="#facs_1_region_1787808490909_537_tl_25" n="N025"/><rs type="place">Frankreich</rs> und hat unzählige Nachahmungen bis auf
-         <lb facs="#facs_1_region_1787808490909_537_tl_26" n="N026"/><rs type="person">Dumas</rs>’ <rs type="bibl">Camelien-Dame</rs> hervorgerufen. Ihr psychologisches
+         <lb facs="#facs_1_region_1787808490909_537_tl_25" n="N025"/><rs type="place" ref="#hsl_place_id_21">Frankreich</rs> und hat unzählige Nachahmungen bis auf
+         <lb facs="#facs_1_region_1787808490909_537_tl_26" n="N026"/><rs type="person" ref="#hsl_person_id_65">Dumas</rs>’ <rs type="bibl" ref="#hsl_work_id_981">Camelien-Dame</rs> hervorgerufen. Ihr psychologisches
          <lb facs="#facs_1_region_1787808490909_537_tl_27" n="N027"/>Motiv ist der dämonische Zauber, mit welchem die
-         <lb facs="#facs_1_region_1787808490909_537_tl_28" n="N028"/>schöne, ebenso leichtfertige als gutmüthige Manon den
-         <lb facs="#facs_1_region_1787808490909_537_tl_29" n="N029"/>jungen Chevalier <rs type="person">Des Grieux</rs> fesselt und verwirrt, bis
+         <lb facs="#facs_1_region_1787808490909_537_tl_28" n="N028"/>schöne, ebenso leichtfertige als gutmüthige <rs type="person" ref="#hsl_person_id_5394">Manon</rs> den
+         <lb facs="#facs_1_region_1787808490909_537_tl_29" n="N029"/>jungen Chevalier <rs type="person" ref="#hsl_person_id_5395">Des Grieux</rs> fesselt und verwirrt, bis
          <lb facs="#facs_1_region_1787808490909_537_tl_30" n="N030"/>er Sitte und Gesetz, endlich auch das Anstandsgefühl des
          <lb facs="#facs_1_region_1787808490909_537_tl_31" n="N031"/>Edelmannes mit Füßen tritt. Die Oper beginnt mit der
-         <lb facs="#facs_1_region_1787808490909_537_tl_32" n="N032"/>Scene im Posthause zu Amiens, wo <rs type="person">Manon</rs>, die ihres
-         <lb facs="#facs_1_region_1787808490909_537_tl_33" n="N033"/>Leichtsinns wegen von ihrem Bruder ins Kloster gebracht
+         <lb facs="#facs_1_region_1787808490909_537_tl_32" n="N032"/>Scene im Posthause zu <rs type="place" ref="#hsl_place_id_623">Amiens</rs>, wo <rs type="person" ref="#hsl_person_id_3564">Manon</rs>, die ihres
+         <lb facs="#facs_1_region_1787808490909_537_tl_33" n="N033"/>Leichtsinns wegen von ihrem <rs type="person" ref="#hsl_person_id_5400">Bruder</rs> ins Kloster gebracht
          <lb facs="#facs_1_region_1787808490909_537_tl_34" n="N034"/>werden soll, Rast macht und dem zwanzigjährigen Chevalier
-         <lb facs="#facs_1_region_1787808490909_537_tl_35" n="N035"/><rs type="person">Des Grieux</rs> zum erstenmale begegnet. Von augenblicklichen
-         <lb facs="#facs_1_region_1787808490909_537_tl_36" n="N036"/>Leidenschaft für <rs type="person">Manon</rs> erfaßt, beredet er sie leicht, mit ihm
-         <lb facs="#facs_1_region_1787808490909_537_tl_37" n="N037"/>heimlich nach <rs type="place">Paris</rs> zu entfliehen. Im zweiten Acte finden
-         <lb facs="#facs_1_region_1787808490909_537_tl_38" n="N038"/>wir das Pärchen bereits in <rs type="place">Paris</rs>, bescheiden eingerichtet, im
+         <lb facs="#facs_1_region_1787808490909_537_tl_35" n="N035"/><rs type="person" ref="#hsl_person_id_5396">Des Grieux</rs> zum erstenmale begegnet. Von augenblicklichen
+         <lb facs="#facs_1_region_1787808490909_537_tl_36" n="N036"/>Leidenschaft für <rs type="person" ref="#hsl_person_id_5394">Manon</rs> erfaßt, beredet er sie leicht, mit ihm
+         <lb facs="#facs_1_region_1787808490909_537_tl_37" n="N037"/>heimlich nach <rs type="place" ref="#hsl_place_id_44">Paris</rs> zu entfliehen. Im zweiten Acte finden
+         <lb facs="#facs_1_region_1787808490909_537_tl_38" n="N038"/>wir das Pärchen bereits in <rs type="place" ref="#hsl_place_id_44">Paris</rs>, bescheiden eingerichtet, im
          <lb facs="#facs_1_region_1787808490909_537_tl_39" n="N039"/>glücklichen Rausch der ersten Liebe. Dieser nimmt jedoch ein
-         <lb facs="#facs_1_region_1787808490909_537_tl_40" n="N040"/>jähes Ende: der Vater des Chevaliers, von dem Verstecke
-            </p>
+         <lb facs="#facs_1_region_1787808490909_537_tl_40" n="N040"/>jähes Ende: der <rs type="person" ref="#hsl_person_id_5397">Vater</rs> des Chevaliers, von dem Verstecke<space quantity="1" unit="char"/></p>
             <cb n="3"/>
-            <p>
-         <lb facs="#facs_1_region_1787808493991_540_tl_1" n="N001"/>des Sohnes unterrichtet, läßt ihn gewaltsam aufheben und
-         <lb facs="#facs_1_region_1787808493991_540_tl_2" n="N002"/>nach Hause in die Provinz entführen. <rs type="person">Manon</rs> tröstet sich
+            <p prev="true">
+         <lb facs="#facs_1_region_1787808493991_540_tl_1" n="N001"/>des <rs type="person" ref="#hsl_person_id_5396">Sohn</rs>es unterrichtet, läßt ihn gewaltsam aufheben und
+         <lb facs="#facs_1_region_1787808493991_540_tl_2" n="N002"/>nach Hause in die Provinz entführen. <rs type="person" ref="#hsl_person_id_3564">Manon</rs> tröstet sich
          <lb facs="#facs_1_region_1787808493991_540_tl_3" n="N003"/>mit dem Gedanken, es geschehe zum Besten ihres Geliebten,
          <lb facs="#facs_1_region_1787808493991_540_tl_4" n="N004"/>und zugleich mit den Huldigungen eines sehr reichen Lebe
-         <lb facs="#facs_1_region_1787808493991_540_tl_5" n="N005" break="no"/>mannes, <rs type="person">de Brétigny</rs>. Sie kann eben ohne schöne Kleider
+         <lb facs="#facs_1_region_1787808493991_540_tl_5" n="N005" break="no"/>mannes, de <rs type="person" ref="#hsl_person_id_5398">Brétigny</rs>. Sie kann eben ohne schöne Kleider
          <lb facs="#facs_1_region_1787808493991_540_tl_6" n="N006"/>und Juwelen, ohne Bälle und Theater nicht leben. Auf
          <lb facs="#facs_1_region_1787808493991_540_tl_7" n="N007"/>einem ländlichen Feste, das den dritten Act eröffnet, erfährt
-         <lb facs="#facs_1_region_1787808493991_540_tl_8" n="N008"/><rs type="person">Manon</rs>, daß <rs type="person">Des Grieux</rs> im Begriffe stehe, Priester zu
+         <lb facs="#facs_1_region_1787808493991_540_tl_8" n="N008"/><rs type="person" ref="#hsl_person_id_3564">Manon</rs>, daß <rs type="person" ref="#hsl_person_id_5396">Des Grieux</rs> im Begriffe stehe, Priester zu
          <lb facs="#facs_1_region_1787808493991_540_tl_9" n="N009"/>werden, und bereits seine Probepredigt gehalten habe. Sie
-         <lb facs="#facs_1_region_1787808493991_540_tl_10" n="N010"/>reißt sich vom Arme ihres reichen Anbeters los und eilt in
-         <lb facs="#facs_1_region_1787808493991_540_tl_11" n="N011"/>die Sacristei der Kirche St. Sulpice, um <rs type="person">Des Grieux</rs>, der
+         <lb facs="#facs_1_region_1787808493991_540_tl_10" n="N010"/>reißt sich vom Arme ihres reichen <rs type="person" ref="#hsl_person_id_5398">Anbeter</rs>s los und eilt in
+         <lb facs="#facs_1_region_1787808493991_540_tl_11" n="N011"/>die Sacristei der Kirche St. Sulpice, um <rs type="person" ref="#hsl_person_id_5396">Des Grieux</rs>, der
          <lb facs="#facs_1_region_1787808493991_540_tl_12" n="N012"/>ihr im Abbékleid entgegentritt, wieder zu gewinnen. Lange
          <lb facs="#facs_1_region_1787808493991_540_tl_13" n="N013"/>sträubt er sich gegen ihr zärtliches Flehen, endlich überrennt
          <lb facs="#facs_1_region_1787808493991_540_tl_14" n="N014"/>die alte Leidenschaft alle guten Vorsätze, und er flieht mit
-         <lb facs="#facs_1_region_1787808493991_540_tl_15" n="N015"/><rs type="person">Manon</rs> aus dem Kloster. Die Scene bildet den dramatischen
+         <lb facs="#facs_1_region_1787808493991_540_tl_15" n="N015"/><rs type="person" ref="#hsl_person_id_3564">Manon</rs> aus dem Kloster. Die Scene bildet den dramatischen
          <lb facs="#facs_1_region_1787808493991_540_tl_16" n="N016"/>Höhepunkt der Oper und bietet beiden Darstellern eine ungemein
-         <lb facs="#facs_1_region_1787808493991_540_tl_17" n="N017"/>lohnende Aufgabe. Wie vorauszusehen, hat <rs type="person">Manon</rs> ihren Ge
+         <lb facs="#facs_1_region_1787808493991_540_tl_17" n="N017"/>lohnende Aufgabe. Wie vorauszusehen, hat <rs type="person" ref="#hsl_person_id_3564">Manon</rs> ihren Ge
          <lb facs="#facs_1_region_1787808493991_540_tl_18" n="N018" break="no"/>liebten wieder in den Strudel der Vergnügungen gerissen; um
-         <lb facs="#facs_1_region_1787808493991_540_tl_19" n="N019"/>ihre kostspieligen Launen zu befriedigen, ergibt sich <rs type="person">Des Grieux</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_1_region_1787808493991_540_tl_19" n="N019"/>ihre kostspieligen Launen zu befriedigen, ergibt sich <rs type="person" ref="#hsl_person_id_5396">Des Grieux</rs><space quantity="1" unit="char"/>
          <lb facs="#facs_1_region_1787808493991_540_tl_20" n="N020"/>dem Hazardspiel. Wir sehen ihn im vierten Acte am Arme
-         <lb facs="#facs_1_region_1787808493991_540_tl_21" n="N021"/><rs type="person">Manon</rs>’s eine verrufene Spielhölle betreten, wo er rasch
+         <lb facs="#facs_1_region_1787808493991_540_tl_21" n="N021"/><rs type="person" ref="#hsl_person_id_3564">Manon</rs>’s eine verrufene Spielhölle betreten, wo er rasch
          <lb facs="#facs_1_region_1787808493991_540_tl_22" n="N022"/>fabelhafte Summen gewinnt, aber von einem rachsüchtigen
-         <lb facs="#facs_1_region_1787808493991_540_tl_23" n="N023"/>Nebenbuhler des Betruges angeklagt und sammt <rs type="person">Manon</rs><space quantity="1" unit="char"/>
-         <lb facs="#facs_1_region_1787808493991_540_tl_24" n="N024"/>verhaftet wird. In <rs type="person">Prévost</rs>’s Erzählung hat der <rs type="person">Chevalier</rs><space quantity="1" unit="char"/>
-         <lb facs="#facs_1_region_1787808493991_540_tl_25" n="N025"/><rs type="person">Manon</rs> zuliebe immer und professionsmäßig falsch gespielt
+         <lb facs="#facs_1_region_1787808493991_540_tl_23" n="N023"/>Nebenbuhler des Betruges angeklagt und sammt <rs type="person" ref="#hsl_person_id_3564">Manon</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_1_region_1787808493991_540_tl_24" n="N024"/>verhaftet wird. In <rs type="person" ref="#hsl_person_id_5392">Prévost</rs>’s <rs type="bibl" ref="#hsl_work_id_3640">Erzählung</rs> hat der <rs type="person" ref="#hsl_person_id_5395">Chevalier</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_1_region_1787808493991_540_tl_25" n="N025"/><rs type="person" ref="#hsl_person_id_5394">Manon</rs> zuliebe immer und professionsmäßig falsch gespielt
          <lb facs="#facs_1_region_1787808493991_540_tl_26" n="N026"/>und ist zweimal aus dem Gefängnisse ausgebrochen, um die
-         <lb facs="#facs_1_region_1787808493991_540_tl_27" n="N027"/>wegen Betrugs und Diebstahls verhaftete Geliebte gewaltsam
+         <lb facs="#facs_1_region_1787808493991_540_tl_27" n="N027"/>wegen Betrugs und Diebstahls verhaftete <rs type="person" ref="#hsl_person_id_5394">Geliebte</rs> gewaltsam
          <lb facs="#facs_1_region_1787808493991_540_tl_28" n="N028"/>zu befreien. In dem löblichen Bestreben, den Charakter der
          <lb facs="#facs_1_region_1787808493991_540_tl_29" n="N029"/>beiden Liebenden von den schmutzigsten Flecken zu reinigen,
-         <lb facs="#facs_1_region_1787808493991_540_tl_30" n="N030"/>sind <rs type="person">Massenet</rs>’s Librettisten doch wol zu weit gegangen. Da
+         <lb facs="#facs_1_region_1787808493991_540_tl_30" n="N030"/>sind <rs type="person" ref="#hsl_person_id_1302">Massenet</rs>’s Librettisten doch wol zu weit gegangen. Da
          <lb facs="#facs_1_region_1787808493991_540_tl_31" n="N031" break="no"/>durch wird die Katastrophe unverständlich, und es begreift
-         <lb facs="#facs_1_region_1787808493991_540_tl_32" n="N032"/>Niemand, mit welchem Rechte <rs type="person">Manon</rs>, deren einziges Ver
+         <lb facs="#facs_1_region_1787808493991_540_tl_32" n="N032"/>Niemand, mit welchem Rechte <rs type="person" ref="#hsl_person_id_3564">Manon</rs>, deren einziges Ver
          <lb facs="#facs_1_region_1787808493991_540_tl_33" n="N033" break="no"/>gehen hier in der Abwechslung von Liebhabern besteht, zu
          <lb facs="#facs_1_region_1787808493991_540_tl_34" n="N034"/>lebenslänglicher Deportation nach den Colonien verurtheilt
          <lb facs="#facs_1_region_1787808493991_540_tl_35" n="N035"/>wird. Wir sehen im letzten Acte die Unglückliche in Fesseln
-         <lb facs="#facs_1_region_1787808493991_540_tl_36" n="N036"/>unter militärischer Escorte auf dem Wege nach <rs type="place">Havre</rs>, von
-         <lb facs="#facs_1_region_1787808493991_540_tl_37" n="N037"/>wo sie mit anderen Sträflingen nach <rs type="place">Neworleans</rs> eingeschifft
-         <lb facs="#facs_1_region_1787808493991_540_tl_38" n="N038"/>werden soll. In der Original-Erzählung folgt ihr der treue
-         <lb facs="#facs_1_line_1789991493711_140" n="N039"/><rs type="person">Des Grieux</rs> bis in die neue Welt, mit aufopfernder Liebe
-         <lb facs="#facs_1_line_1789991520080_150" n="N040"/>pflegt er die rettungslos Verlorene bis zu ihrem Tode und
-            </p>
+         <lb facs="#facs_1_region_1787808493991_540_tl_36" n="N036"/>unter militärischer Escorte auf dem Wege nach <rs type="place" ref="#hsl_place_id_622">Havre</rs>, von
+         <lb facs="#facs_1_region_1787808493991_540_tl_37" n="N037"/>wo sie mit anderen Sträflingen nach <rs type="place" ref="#hsl_place_id_599">Neworleans</rs> eingeschifft
+         <lb facs="#facs_1_region_1787808493991_540_tl_38" n="N038"/>werden soll. In der <rs type="bibl" ref="#hsl_work_id_3640">Original-Erzählung</rs> folgt ihr der treue
+         <lb facs="#facs_1_line_1789991493711_140" n="N039"/><rs type="person" ref="#hsl_person_id_5395">Des Grieux</rs> bis in die neue Welt, mit aufopfernder Liebe
+         <lb facs="#facs_1_line_1789991520080_150" n="N040"/>pflegt er die rettungslos Verlorene bis zu ihrem Tode und<space quantity="1" unit="char"/></p>
             <pb facs="#facs_2" n="2" xml:id="img_0002"/>
             <cb n="4"/>
-            <p>
+            <p prev="true">
          <lb facs="#facs_2_region_1787808511337_546_tl_1" n="N001"/>gräbt mit eigenen Händen ihr Grab. Unser Drama, das
          <lb facs="#facs_2_region_1787808511337_546_tl_2" n="N002"/>gegen die Gesetze von Zeit und Raum doch nicht gar zu
-         <lb facs="#facs_2_region_1787808511337_546_tl_3" n="N003"/>stark sündigen durfte, läßt <rs type="person">Manon</rs> schon auf dem Wege von
-         <lb facs="#facs_2_region_1787808511337_546_tl_4" n="N004"/><rs type="place">Paris</rs> nach <rs type="place">Havre</rs> sterben; ihr reuevoller Abschied und ihr
-         <lb facs="#facs_2_region_1787808511337_546_tl_5" n="N005"/>Tod in <rs type="person">Des Grieux</rs>’ Armeen bilden den Schluß der fünf
+         <lb facs="#facs_2_region_1787808511337_546_tl_3" n="N003"/>stark sündigen durfte, läßt <rs type="person" ref="#hsl_person_id_3564">Manon</rs> schon auf dem Wege von
+         <lb facs="#facs_2_region_1787808511337_546_tl_4" n="N004"/><rs type="place" ref="#hsl_place_id_44">Paris</rs> nach <rs type="place" ref="#hsl_place_id_622">Havre</rs> sterben; ihr reuevoller Abschied und ihr
+         <lb facs="#facs_2_region_1787808511337_546_tl_5" n="N005"/>Tod in <rs type="person" ref="#hsl_person_id_5396">Des Grieux</rs>’ Armen bilden den Schluß der fünf
          <lb facs="#facs_2_line_1789991720997_172" n="N006" break="no"/>actigen Oper.
+            </p><p>
          <lb facs="#facs_2_region_1787808511337_546_tl_7" n="N007"/>Die Handlung ist geschickt geführt und von wechselnden
          <lb facs="#facs_2_region_1787808511337_546_tl_8" n="N008"/>Scenen bunt belebt; einige ermüdende Längen fallen weit
          <lb facs="#facs_2_region_1787808511337_546_tl_9" n="N009"/>mehr dem Componisten als dem Dichter zur Last, sind übri
          <lb facs="#facs_2_region_1787808511337_546_tl_10" n="N010" break="no"/>gens leicht zu beseitigen. Die beiden Hauptpersonen fesseln
          <lb facs="#facs_2_region_1787808511337_546_tl_11" n="N011"/>unsere Theilnahme, von der freilich sehr wenig auf die
          <lb facs="#facs_2_region_1787808511337_546_tl_12" n="N012"/>übrigen Figuren abfärbt. Höchstens daß ein schneidiger
-         <lb facs="#facs_2_region_1787808511337_546_tl_13" n="N013"/>Charakter-Darsteller aus dem Bruder <rs type="person">Manon</rs>’s eine origi
-         <lb facs="#facs_2_region_1787808511337_546_tl_14" n="N014" break="no"/>nelle Renommisten-Figur im Style von <rs type="person">Coquelin</rs>’s <rs type="person">Don
-         <lb facs="#facs_2_region_1787808511337_546_tl_15" n="N015"/>Hanibal</rs> (in der „<rs type="bibl">Avanturière</rs>“) schaffen könnte. Auf Einzel
+         <lb facs="#facs_2_region_1787808511337_546_tl_13" n="N013"/>Charakter-Darsteller aus dem <rs type="person" ref="#hsl_person_id_5400">Bruder</rs><space quantity="1" unit="char"/><rs type="person" ref="#hsl_person_id_3564">Manon</rs>’s eine origi
+         <lb facs="#facs_2_region_1787808511337_546_tl_14" n="N014" break="no"/>nelle Renommisten-Figur im Style von <rs type="person" ref="#hsl_person_id_4700">Coquelin</rs>’s <rs type="person" ref="#hsl_person_id_10297">Don
+         <lb facs="#facs_2_region_1787808511337_546_tl_15" n="N015"/>Hanibal</rs> (in der „<rs type="bibl" ref="#hsl_work_id_7888">Avanturière</rs>“) schaffen könnte. Auf Einzel
          <lb facs="#facs_2_region_1787808511337_546_tl_16" n="N016" break="no"/>heiten des Textbuches will ich vorläufig ebensowenig eingehen,
          <lb facs="#facs_2_region_1787808511337_546_tl_17" n="N017"/>wie auf die Details der Musik. Eigentlich besteht diese ganze
          <lb facs="#facs_2_region_1787808511337_546_tl_18" n="N018"/>Musik aus Details; sie bilden den Reiz und zugleich das
-         <lb facs="#facs_2_region_1787808511337_546_tl_19" n="N019"/>fundamentale Gebrechen von <rs type="person">Massenet</rs>’s Partitur. Fein und
+         <lb facs="#facs_2_region_1787808511337_546_tl_19" n="N019"/>fundamentale Gebrechen von <rs type="person" ref="#hsl_person_id_1302">Massenet</rs>’s Partitur. Fein und
          <lb facs="#facs_2_region_1787808511337_546_tl_20" n="N020"/>pikant erdacht, mit sorgfältiger, erfahrener Hand ausgearbeitet,
          <lb facs="#facs_2_region_1787808511337_546_tl_21" n="N021"/>ermangelt sie doch der voll und zwanglos strömenden Er
          <lb facs="#facs_2_region_1787808511337_546_tl_22" n="N022" break="no"/>findung, sowie der plastischen Schönheit. Zahlreiche hübsche
@@ -1280,188 +1280,191 @@
          <lb facs="#facs_2_region_1787808511337_546_tl_27" n="N027" break="no"/>dung — aber das Alles bleibt musivisch zerrissen, ohne fest
          <lb facs="#facs_2_region_1787808511337_546_tl_28" n="N028"/>zusammenhaltende und schön abrundende Form. Lauter dra
          <lb facs="#facs_2_region_1787808511337_546_tl_29" n="N029" break="no"/>matische Pointen, lauter Stimmungsmackerei und distinguirte
-         <lb facs="#facs_2_region_1787808511337_546_tl_30" n="N030"/>Charakteristik — man wartet immer nur auf Musik. <rs type="person">Masse
-         <lb facs="#facs_2_region_1787808511337_546_tl_31" n="N031" break="no"/>net</rs> ist wol der raffinirteste unter den neuen <rs type="place">französisch</rs>en
+         <lb facs="#facs_2_region_1787808511337_546_tl_30" n="N030"/>Charakteristik — man wartet immer nur auf Musik. <rs type="person" ref="#hsl_person_id_1302">Masse
+         <lb facs="#facs_2_region_1787808511337_546_tl_31" n="N031" break="no"/>net</rs> ist wol der raffinirteste unter den neuen <rs type="place" ref="#hsl_place_id_21">französisch</rs>en
          <lb facs="#facs_2_region_1787808511337_546_tl_32" n="N032"/>Operncomponisten; ein feiner Kopf, aber im Grunde ein
          <lb facs="#facs_2_region_1787808511337_546_tl_33" n="N033"/>trockener Musiker. Die stete Besorgniß, gewöhnlich zu werden,
          <lb facs="#facs_2_region_1787808511337_546_tl_34" n="N034"/>verkünstelt seine Musik, macht seinen Gesang widerhaarig,
          <lb facs="#facs_2_region_1787808511337_546_tl_35" n="N035"/>nervös, gereizt. Wie hoch an musikalischem Talente überragen
-         <lb facs="#facs_2_region_1787808511337_546_tl_36" n="N036"/>„<rs type="bibl">Mignon</rs>“ und „<rs type="bibl">Carmen</rs>“, die mitunter als Vorbild durch
-         <lb facs="#facs_2_region_1787808511337_546_tl_37" n="N037" break="no"/>schimmern, das <rs type="person">Massenet</rs>’sche Werk! <rs type="bibl">Mignon</rs> und <rs type="bibl">Carmen</rs><space quantity="1" unit="char"/>
-         <lb facs="#facs_2_region_1787808511337_546_tl_38" n="N038"/>bedeuten ohne Frage die Höhenpunkte, der Opéra comique
+         <lb facs="#facs_2_region_1787808511337_546_tl_36" n="N036"/>„<rs type="bibl" ref="#hsl_work_id_894">Mignon</rs>“ und „<rs type="bibl" ref="#hsl_work_id_1225">Carmen</rs>“, die mitunter als Vorbild durch
+         <lb facs="#facs_2_region_1787808511337_546_tl_37" n="N037" break="no"/>schimmern, das <rs type="person" ref="#hsl_person_id_1302">Massenet</rs>’sche Werk! <rs type="bibl" ref="#hsl_work_id_894">Mignon</rs> und <rs type="bibl" ref="#hsl_work_id_1225">Carmen</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_2_region_1787808511337_546_tl_38" n="N038"/>bedeuten ohne Frage die Höhenpunkte der Opéra comique
          <lb facs="#facs_2_region_1787808511337_546_tl_39" n="N039"/>in den letzten zwanzig Jahren. Welch bedenklichen Vorschritt
-         <lb facs="#facs_2_region_1787808511337_546_tl_40" n="N040"/>seither die <rs type="place">französisch</rs>e Spielper in Zu spitzung des Drama</p>
+         <lb facs="#facs_2_region_1787808511337_546_tl_40" n="N040"/>seither die <rs type="place" ref="#hsl_place_id_21">französisch</rs>e Spielper in Zuspitzung des Drama</p>
             <cb n="5"/>
-            <p>
+            <p prev="true">
          <lb facs="#facs_2_region_1787808515873_549_tl_1" n="N001" break="no"/>tischen und in Verarmung des Musikalischen gemacht
-         <lb facs="#facs_2_region_1787808515873_549_tl_2" n="N002"/>hat, kann man an <rs type="person">Massenet</rs>’s „<rs type="bibl">Manon</rs>“ beobachten.
-         <lb facs="#facs_2_region_1787808515873_549_tl_3" n="N003"/>Nach Vorschrift der Opéra comique bringt <rs type="person">Massenet</rs> in
-         <lb facs="#facs_2_region_1787808515873_549_tl_4" n="N004"/>„<rs type="bibl">Manon</rs>“ auch einige gesprochene Scenen, zu welchen er jedoch
+         <lb facs="#facs_2_region_1787808515873_549_tl_2" n="N002"/>hat, kann man an <rs type="person" ref="#hsl_person_id_1302">Massenet</rs>’s „<rs type="bibl" ref="#hsl_work_id_822">Manon</rs>“ beobachten.
+         <lb facs="#facs_2_region_1787808515873_549_tl_3" n="N003"/>Nach Vorschrift der Opéra comique bringt <rs type="person" ref="#hsl_person_id_1302">Massenet</rs> in
+         <lb facs="#facs_2_region_1787808515873_549_tl_4" n="N004"/>„<rs type="bibl" ref="#hsl_work_id_822">Manon</rs>“ auch einige gesprochene Scenen, zu welchen er jedoch
          <lb facs="#facs_2_region_1787808515873_549_tl_5" n="N005"/>ununterbrochen die Orchester-Begleitung fortspielen läßt. Das
-         <lb facs="#facs_2_region_1787808515873_549_tl_6" n="N006"/>Princip des alten Melodrams, stellenweise schon von <rs type="person">Auber</rs><space quantity="1" unit="char"/>
-         <lb facs="#facs_2_region_1787808515873_549_tl_7" n="N007"/>und Ambroise <rs type="person">Thomas</rs> glücklich verwendet, erscheint hier bei
-         <lb facs="#facs_2_region_1787808515873_549_tl_8" n="N008"/><rs type="person">Massenet</rs> zum erstenmale mit strenger Consequenz durchge
+         <lb facs="#facs_2_region_1787808515873_549_tl_6" n="N006"/>Princip des alten Melodrams, stellenweise schon von <rs type="person" ref="#hsl_person_id_16">Auber</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_2_region_1787808515873_549_tl_7" n="N007"/>und Ambroise <rs type="person" ref="#hsl_person_id_305">Thomas</rs> glücklich verwendet, erscheint hier bei
+         <lb facs="#facs_2_region_1787808515873_549_tl_8" n="N008"/><rs type="person" ref="#hsl_person_id_1302">Massenet</rs> zum erstenmale mit strenger Consequenz durchge
          <lb facs="#facs_2_region_1787808515873_549_tl_9" n="N009" break="no"/>führt für alle Prosastellen. Vielleicht kommt irgend einmal
          <lb facs="#facs_2_region_1787808515873_549_tl_10" n="N010"/>eine Zeit oder ein Land, wo man es ergötzlicher findet, alle
-         <lb facs="#facs_2_region_1787808515873_549_tl_11" n="N011"/>Rollen in „<rs type="bibl">Manon Lescaut</rs>“ blos sprechen zu lassen, zur
-         <lb facs="#facs_2_region_1787808515873_549_tl_12" n="N012"/>beibehaltenen Musik von <rs type="person">Massenet</rs>. Es wäre dies eigentlich
+         <lb facs="#facs_2_region_1787808515873_549_tl_11" n="N011"/>Rollen in „<rs type="bibl" ref="#hsl_work_id_822">Manon Lescaut</rs>“ blos sprechen zu lassen, zur
+         <lb facs="#facs_2_region_1787808515873_549_tl_12" n="N012"/>beibehaltenen Musik von <rs type="person" ref="#hsl_person_id_1302">Massenet</rs>. Es wäre dies eigentlich
          <lb facs="#facs_2_region_1787808515873_549_tl_13" n="N013"/>die letzte Consequenz der neuesten eminent dramatischen
-         <lb facs="#facs_2_region_1787808515873_549_tl_14" n="N014"/>Opernrichtung. In <rs type="place">Antwerpen</rs> ist man jetzt noch einen Schritt
-         <lb facs="#facs_2_region_1787808515873_549_tl_16" n="N015"/>weiter gegangen und gibt die Oper „<hi rendition="#em"><rs type="bibl">Nero</rs></hi>“ — von dem
-         <lb facs="#facs_2_region_1787808515873_549_tl_18" n="N016"/>Librettisten Jules <rs type="person">Barbier</rs>, mit mäßigen Erweiterungen zum
-         <lb facs="#facs_2_region_1787808515873_549_tl_19" n="N017"/>Drama umgewandelt — als Schauspiel, <hi rendition="#em">ohne</hi><rs type="person">Rubinstein</rs>’s
+         <lb facs="#facs_2_region_1787808515873_549_tl_14" n="N014"/>Opernrichtung. In <rs type="place" ref="#hsl_place_id_203">Antwerpen</rs> ist man jetzt noch einen Schritt
+         <lb facs="#facs_2_region_1787808515873_549_tl_16" n="N015"/>weiter gegangen und gibt die Oper „<hi rendition="#em"><rs type="bibl" ref="#hsl_work_id_1067">Nero</rs></hi>“ — von dem
+         <lb facs="#facs_2_region_1787808515873_549_tl_18" n="N016"/>Librettisten Jules <rs type="person" ref="#hsl_person_id_90">Barbier</rs> mit mäßigen Erweiterungen zum
+         <lb facs="#facs_2_region_1787808515873_549_tl_19" n="N017"/>Drama umgewandelt — als Schauspiel, <hi rendition="#em">ohne</hi><space quantity="1" unit="char"/><rs type="person" ref="#hsl_person_id_244">Rubinstein</rs>’s
          <lb facs="#facs_2_region_1787808515873_549_tl_20" n="N018"/>Musik. Es überrascht uns nicht gerade, daß das Publicum
          <lb facs="#facs_2_region_1787808515873_549_tl_21" n="N019"/>sich von dieser Abänderung äußerst befriedigt zeigt.
-         <lb facs="#facs_2_region_1787808515873_549_tl_22" n="N020"/>Die Oper „<rs type="bibl">Manon Lescaut</rs>“, die unter den Novitäten
-         <lb facs="#facs_2_region_1787808515873_549_tl_23" n="N021"/>der letzten Jahre nur an <hi rendition="#em"><rs type="person">Délibes</rs></hi>’ „<rs type="bibl">Lakmé</rs>“ eine Rivalin
+            </p><p>
+         <lb facs="#facs_2_region_1787808515873_549_tl_22" n="N020"/>Die Oper „<rs type="bibl" ref="#hsl_work_id_822">Manon Lescaut</rs>“, die unter den Novitäten
+         <lb facs="#facs_2_region_1787808515873_549_tl_23" n="N021"/>der letzten Jahre nur an <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1447">Délibes</rs></hi>’ „<rs type="bibl" ref="#hsl_work_id_1612">Lakmé</rs>“ eine Rivalin
          <lb facs="#facs_2_region_1787808515873_549_tl_24" n="N022"/>hat, dürfte wol überall interessiren, wo sich für die Titel
-         <lb facs="#facs_2_region_1787808515873_549_tl_25" n="N023" break="no"/>rolle ein ausgezeichnetes Talent darbietet. In <rs type="place">Wien</rs> wüßte
+         <lb facs="#facs_2_region_1787808515873_549_tl_25" n="N023" break="no"/>rolle ein ausgezeichnetes Talent darbietet. In <rs type="place" ref="#hsl_place_id_55">Wien</rs> wüßte
          <lb facs="#facs_2_region_1787808515873_549_tl_26" n="N024"/>ich nur Eine vollkommene Repräsentantin dafür. Pauline
-         <lb facs="#facs_2_region_1787808515873_549_tl_27" n="N025"/><hi rendition="#em"><rs type="person">Lucca</rs></hi> würde mit der Freiheit, die sie sich gerne nimmt
-         <lb facs="#facs_2_region_1787808515873_549_tl_28" n="N026"/>und die man ihr gerne zugesteht, die „<rs type="person">Manon</rs>“ sich im Ein
+         <lb facs="#facs_2_region_1787808515873_549_tl_27" n="N025"/><hi rendition="#em"><rs type="person" ref="#hsl_person_id_820">Lucca</rs></hi> würde mit der Freiheit, die sie sich gerne nimmt
+         <lb facs="#facs_2_region_1787808515873_549_tl_28" n="N026"/>und die man ihr gerne zugesteht, die „<rs type="person" ref="#hsl_person_id_3564">Manon</rs>“ sich im Ein
          <lb facs="#facs_2_region_1787808515873_549_tl_29" n="N027" break="no"/>zelnen zurechtlegen und im Ganzen zu einem genialen Seiten
-         <lb facs="#facs_2_region_1787808515873_549_tl_30" n="N028" break="no"/>stück ihrer „<rs type="person">Carmen</rs>“ gestalten. Im Prager <rs type="place">czechisch</rs>en Theater
-         <lb facs="#facs_2_region_1787808515873_549_tl_31" n="N029"/>hat <hi rendition="#em">Minnie <rs type="person">Hauck</rs></hi><rs type="person"/> (jetzt verehelichte Frau <rs type="person">v. Wartegg</rs>) die
-         <lb facs="#facs_2_region_1787808515873_549_tl_32" n="N030"/>Rolle mit großem Erfolge <rs type="place">italienisch</rs> gesungen. Die Wiener
+         <lb facs="#facs_2_region_1787808515873_549_tl_30" n="N028" break="no"/>stück ihrer „<rs type="person" ref="#hsl_person_id_1884">Carmen</rs>“ gestalten. Im <rs type="place" ref="#hsl_place_id_45">Prag</rs>er <rs type="place" ref="#hsl_place_id_204">czechisch</rs>en Theater
+         <lb facs="#facs_2_region_1787808515873_549_tl_31" n="N029"/>hat <hi rendition="#em">Minnie <rs type="person" ref="#hsl_person_id_1047">Hauck</rs></hi> (jetzt verehelichte Frau v. <rs type="person" ref="#hsl_person_id_1047">Wartegg</rs>) die
+         <lb facs="#facs_2_region_1787808515873_549_tl_32" n="N030"/>Rolle mit großem Erfolge <rs type="place" ref="#hsl_place_id_28">italienisch</rs> gesungen. Die <rs type="place" ref="#hsl_place_id_55">Wien</rs>er
          <lb facs="#facs_2_region_1787808515873_549_tl_33" n="N031"/>kennen und schätzen diese virtuose Gesangskünstlerin und
          <lb facs="#facs_2_region_1787808515873_549_tl_34" n="N032"/>graziöse Darstellerin aus ihrer mehrjährigen Thätigkeit am
          <lb facs="#facs_2_region_1787808515873_549_tl_35" n="N033"/>Hofoperntheater und der weiland „Komischen Oper“. Wer
-         <lb facs="#facs_2_region_1787808515873_549_tl_36" n="N034"/>wie Minnie <rs type="person">Hauck</rs> die „<rs type="person">Carmen</rs>“ bereits an vierhundertmal
-         <lb facs="#facs_2_region_1787808515873_549_tl_37" n="N035"/><rs type="place">deutsch</rs>, <rs type="place">französisch</rs> und <rs type="place">italienisch</rs> mit stets gleichem Er
-         <lb facs="#facs_2_region_1787808515873_549_tl_38" n="N036" break="no"/>folg gesungen hat, erscheint für die Rolle der Manon
-         <lb facs="#facs_2_region_1787808515873_549_tl_39" n="N037"/><rs type="person">Lescaut</rs> prädestinirt. Thatsächlich ist sie von <rs type="person">Massenet</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_2_region_1787808515873_549_tl_36" n="N034"/>wie Minnie <rs type="person" ref="#hsl_person_id_1047">Hauck</rs> die „<rs type="person" ref="#hsl_person_id_1884">Carmen</rs>“ bereits an vierhundertmal
+         <lb facs="#facs_2_region_1787808515873_549_tl_37" n="N035"/><rs type="place" ref="#hsl_place_id_14">deutsch</rs>, <rs type="place" ref="#hsl_place_id_21">französisch</rs> und <rs type="place" ref="#hsl_place_id_28">italienisch</rs> mit stets gleichem Er
+         <lb facs="#facs_2_region_1787808515873_549_tl_38" n="N036" break="no"/>folg gesungen hat, erscheint für die Rolle der <rs type="person" ref="#hsl_person_id_3564">Manon
+         <lb facs="#facs_2_region_1787808515873_549_tl_39" n="N037"/>Lescaut</rs> prädestinirt. Thatsächlich ist sie von <rs type="person" ref="#hsl_person_id_1302">Massenet</rs><space quantity="1" unit="char"/>
          <lb facs="#facs_2_region_1787808515873_549_tl_40" n="N038"/>ausersehen, die Rolle (mit einer eigens für sie componirten
-         <lb facs="#facs_2_region_1787808515873_549_tl_41" n="N039"/>Einlage) in <rs type="place">Newyork</rs> zu „creiren“, wohin sie unmittelbar
-         <lb facs="#facs_2_region_1787808515873_549_tl_42" n="N040"/>nach ihrem Prager Gastspiele sich einschifft. Obgleich durch
-            </p>
+         <lb facs="#facs_2_region_1787808515873_549_tl_41" n="N039"/>Einlage) in <rs type="place" ref="#hsl_place_id_186">Newyork</rs> zu „creiren“, wohin sie unmittelbar
+         <lb facs="#facs_2_region_1787808515873_549_tl_42" n="N040"/>nach ihrem <rs type="place" ref="#hsl_place_id_45">Prag</rs>er Gastspiele sich einschifft. Obgleich durch<space quantity="1" unit="char"/></p>
             <cb n="6"/>
-            <p>
+            <p prev="true">
          <lb facs="#facs_2_region_1787808519082_552_tl_1" n="N001"/>ein Unwohlsein, das anfangs sogar die Vorstellung zu ver
          <lb facs="#facs_2_region_1787808519082_552_tl_2" n="N002" break="no"/>eiteln drohte, an der vollen Entfaltung ihrer Stimme ge
-         <lb facs="#facs_2_region_1787808519082_552_tl_3" n="N003" break="no"/>hindert, führte Minnie <rs type="person">Hauck</rs>, die als <rs type="person">Manon</rs> allerliebst aus
+         <lb facs="#facs_2_region_1787808519082_552_tl_3" n="N003" break="no"/>hindert, führte Minnie <rs type="person" ref="#hsl_person_id_1047">Hauck</rs>, die als <rs type="person" ref="#hsl_person_id_3564">Manon</rs> allerliebst aus
          <lb facs="#facs_2_region_1787808519082_552_tl_4" n="N004" break="no"/>sah, die anstrengende Rolle vorzüglich durch. Neben ihr ist
-         <lb facs="#facs_2_region_1787808519082_552_tl_5" n="N005"/>nur der <rs type="place">czechisch</rs>e Tenorist <rs type="person">Vavra</rs> als <rs type="person">Des Grieux</rs> hervor
+         <lb facs="#facs_2_region_1787808519082_552_tl_5" n="N005"/>nur der <rs type="place" ref="#hsl_place_id_204">czechisch</rs>e Tenorist <rs type="person" ref="#hsl_person_id_10298">Vavra</rs> als <rs type="person" ref="#hsl_person_id_5396">Des Grieux</rs> hervor
          <lb facs="#facs_2_region_1787808519082_552_tl_6" n="N006" break="no"/>zuheben, ein sympathischer Sänger von einnehmender Per
          <lb facs="#facs_2_region_1787808519082_552_tl_7" n="N007" break="no"/>sönlichkeit und warmer, ungekünstelter Empfindung.
-         <lb facs="#facs_2_region_1787808519082_552_tl_8" n="N008"/>Der folgende Abend führte mich ins <rs type="place">deutsch</rs>e Theater
-         <lb facs="#facs_2_region_1787808519082_552_tl_9" n="N009"/>zum „<hi rendition="#em"><rs type="bibl">Trompeter von Säckingen</rs></hi>“. Der beispiellose,
+            </p><p>
+         <lb facs="#facs_2_region_1787808519082_552_tl_8" n="N008"/>Der folgende Abend führte mich ins <rs type="place" ref="#hsl_place_id_14">deutsch</rs>e Theater
+         <lb facs="#facs_2_region_1787808519082_552_tl_9" n="N009"/>zum „<hi rendition="#em"><rs type="bibl" ref="#hsl_work_id_953">Trompeter von Säckingen</rs></hi>“. Der beispiellose,
          <lb facs="#facs_2_region_1787808519082_552_tl_10" n="N010"/>rein künstlerisch kaum begreifliche Erfolg dieser Oper erklärt
          <lb facs="#facs_2_region_1787808519082_552_tl_11" n="N011"/>sich wol hauptsächlich aus zwei Factoren. Der eine ist die
-         <lb facs="#facs_2_region_1787808519082_552_tl_12" n="N012"/>außerordentliche Beliebtheit von <hi rendition="#em"><rs type="person">Scheffel</rs></hi>’s poetischer Er
-         <lb facs="#facs_2_region_1787808519082_552_tl_13" n="N013" break="no"/>zählung, welche nicht blos den Stoff, sondern auch die Lieder
-         <lb facs="#facs_2_region_1787808519082_552_tl_14" n="N014" break="no"/>texte zu <rs type="person">Neßler</rs>’s Oper geliefert hat. Dieser Componist konnte
+         <lb facs="#facs_2_region_1787808519082_552_tl_12" n="N012"/>außerordentliche Beliebtheit von <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1018">Scheffel</rs></hi>’s poetischer <rs type="bibl" ref="#hsl_work_id_4674">Er
+         <lb facs="#facs_2_region_1787808519082_552_tl_13" n="N013" break="no"/>zählung</rs>, welche nicht blos den Stoff, sondern auch die Lieder
+         <lb facs="#facs_2_region_1787808519082_552_tl_14" n="N014" break="no"/>texte zu <rs type="person" ref="#hsl_person_id_1529">Neßler</rs>’s <rs type="bibl" ref="#hsl_work_id_953">Oper</rs> geliefert hat. Dieser Componist konnte
          <lb facs="#facs_2_region_1787808519082_552_tl_15" n="N015"/>nichts Gescheiteres thun, als sein bescheidenes Licht <hi rendition="#em">auf</hi><space quantity="1" unit="char"/>
-         <lb facs="#facs_2_region_1787808519082_552_tl_16" n="N016"/>den Scheffel zu stellen, wie ein Wortspiel Paul <rs type="person">Heyse</rs>’s von
+         <lb facs="#facs_2_region_1787808519082_552_tl_16" n="N016"/>den Scheffel zu stellen, wie ein Wortspiel Paul <rs type="person" ref="#hsl_person_id_1278">Heyse</rs>’s von
          <lb facs="#facs_2_region_1787808519082_552_tl_17" n="N017"/>unseren neuesten Lyrikern lautet. Allein er brauchte außer
          <lb facs="#facs_2_region_1787808519082_552_tl_18" n="N018"/>diesem poetischen Alliirten noch einen ganz exquisiten musi
          <lb facs="#facs_2_region_1787808519082_552_tl_19" n="N019" break="no"/>kalischen, und das ist der „sentimentale Trompeter“. Unter
-         <lb facs="#facs_2_region_1787808519082_552_tl_20" n="N020"/>diesem Titel schrieb einst Ferdinand <rs type="person">Hiller</rs> eine launige Jere
+         <lb facs="#facs_2_region_1787808519082_552_tl_20" n="N020"/>diesem Titel schrieb einst Ferdinand <rs type="person" ref="#hsl_person_id_124">Hiller</rs> eine launige Jere
          <lb facs="#facs_2_region_1787808519082_552_tl_21" n="N021" break="no"/>miade über die wachsende Herrschaft der Flügelhorn- und
          <lb facs="#facs_2_region_1787808519082_552_tl_22" n="N022"/>Trompeten-Solos, welche in allen Gartenconcerten die Wonne
          <lb facs="#facs_2_region_1787808519082_552_tl_23" n="N023"/>des Publicums bilden.
-         <lb facs="#facs_2_region_1787808519082_552_tl_24" n="N024"/>Durch <rs type="person">Neßler</rs>’s Oper ist der sentimentale Trompeter
-         <lb facs="#facs_2_region_1787808519082_552_tl_25" n="N025"/>auch die Wonne des <rs type="place">deutsch</rs>en Theater-Publicums geworden.
-         <lb facs="#facs_2_region_1787808519082_552_tl_26" n="N026"/><rs type="person">Neßler</rs>’s Styl biegt zur guten alten Zeit zurück und erinnert
-         <lb facs="#facs_2_region_1787808519082_552_tl_27" n="N027"/>zumeist an Lortzing’s Manier, ohne nebenbei Anklänge an
-         <lb facs="#facs_2_region_1787808519082_552_tl_28" n="N028"/><rs type="person">Flotow</rs>, <rs type="person">Weber</rs>, <rs type="person">Marschner</rs> zu verschmähen. Die gesprochene
+            </p><p>
+         <lb facs="#facs_2_region_1787808519082_552_tl_24" n="N024"/>Durch <rs type="person" ref="#hsl_person_id_1529">Neßler</rs>’s <rs type="bibl" ref="#hsl_work_id_953">Oper</rs> ist der sentimentale Trompeter
+         <lb facs="#facs_2_region_1787808519082_552_tl_25" n="N025"/>auch die Wonne des <rs type="place" ref="#hsl_place_id_14">deutsch</rs>en Theater-Publicums geworden.
+         <lb facs="#facs_2_region_1787808519082_552_tl_26" n="N026"/><rs type="person" ref="#hsl_person_id_1529">Neßler</rs>’s Styl biegt zur guten alten Zeit zurück und erinnert
+         <lb facs="#facs_2_region_1787808519082_552_tl_27" n="N027"/>zumeist an <rs type="person" ref="#hsl_person_id_165">Lortzing</rs>’s Manier, ohne nebenbei Anklänge an
+         <lb facs="#facs_2_region_1787808519082_552_tl_28" n="N028"/><rs type="person" ref="#hsl_person_id_81">Flotow</rs>, <rs type="person" ref="#hsl_person_id_321">Weber</rs>, <rs type="person" ref="#hsl_person_id_174">Marschner</rs> zu verschmähen. Die gesprochene
          <lb facs="#facs_2_line_1789993413228_336" n="N029"/>Prosa ist verbannt und hat — vielleicht das einzige Moderne
-         <lb facs="#facs_2_line_1789993417343_339" n="N030"/>im „<rs type="bibl">Trompeter</rs>“ — einer halb ariosen, halb recitativischen
+         <lb facs="#facs_2_line_1789993417343_339" n="N030"/>im „<rs type="bibl" ref="#hsl_work_id_953">Trompeter</rs>“ — einer halb ariosen, halb recitativischen
          <lb facs="#facs_2_region_1787808519082_552_tl_33" n="N031"/>Conversation Platz gemacht, in welcher wir manche Wendung
-         <lb facs="#facs_2_region_1787808519082_552_tl_34" n="N032"/>aus den „<rs type="bibl">Meistersingern</rs>“ wiedererkennen. Die Strophen
+         <lb facs="#facs_2_region_1787808519082_552_tl_34" n="N032"/>aus den „<rs type="bibl" ref="#hsl_work_id_217">Meistersingern</rs>“ wiedererkennen. Die Strophen
          <lb facs="#facs_2_region_1787808519082_552_tl_35" n="N033" break="no"/>lieder, neben den Trompeten-Solos die stärkste Anziehungskraft
          <lb facs="#facs_2_region_1787808519082_552_tl_36" n="N034"/>der neuen Oper, halten sich in dem bequem ausgefahrenen
-         <lb facs="#facs_2_region_1787808519082_552_tl_37" n="N035"/>Geleise der <rs type="person">Gumbert</rs>-<rs type="person">Abt</rs>’schen Empfindsamkeit, die Männer
+         <lb facs="#facs_2_region_1787808519082_552_tl_37" n="N035"/>Geleise der <rs type="person" ref="#hsl_person_id_1066">Gumbert</rs>-<rs type="person" ref="#hsl_person_id_201">Abt</rs>’schen Empfindsamkeit, die Männer
          <lb facs="#facs_2_region_1787808519082_552_tl_38" n="N036" break="no"/>chöre schwimmen in Bier und Liedertafelfreuden. Damit
-         <lb facs="#facs_2_region_1787808519082_552_tl_39" n="N037"/>sollen dem „<rs type="bibl">Trompeter</rs>“ keineswegs alle Vorzüge abgesprochen
+         <lb facs="#facs_2_region_1787808519082_552_tl_39" n="N037"/>sollen dem „<rs type="bibl" ref="#hsl_work_id_953">Trompeter</rs>“ keineswegs alle Vorzüge abgesprochen
          <lb facs="#facs_2_region_1787808519082_552_tl_40" n="N038"/>sein. Etwas Gutes muß in jedem Werke stecken und steckt
          <lb facs="#facs_2_region_1787808519082_552_tl_41" n="N039"/>in jedem Werke, das in den verschiedensten Städten einen
-         <lb facs="#facs_2_region_1787808519082_552_tl_42" n="N040"/>allgemeinen aufrichtigen und andauernden Beifall erringt.
-            </p>
+         <lb facs="#facs_2_region_1787808519082_552_tl_42" n="N040"/>allgemeinen aufrichtigen und andauernden Beifall erringt.<space quantity="1" unit="char"/></p>
             <pb facs="#facs_3" n="3" xml:id="img_0003"/>
             <cb n="7"/>
-            <p>
+            <p prev="true">
          <lb facs="#facs_3_region_1787808535925_558_tl_1" n="N001"/>Eine große populäre Wirkung hat stets ihren zureichenden
          <lb facs="#facs_3_region_1787808535925_558_tl_2" n="N002"/>Grund und deutet auf irgend einen reellen, wenngleich mit
          <lb facs="#facs_3_region_1787808535925_558_tl_3" n="N003"/>schlechten Elementen verquickten Vorzug. Dieser Vorzug
-         <lb facs="#facs_3_region_1787808535925_558_tl_4" n="N004"/><rs type="person">Neßler</rs>’s ist die Rückkehr zu einfacher übersichtlicher Form,
+         <lb facs="#facs_3_region_1787808535925_558_tl_4" n="N004"/><rs type="person" ref="#hsl_person_id_1529">Neßler</rs>’s ist die Rückkehr zu einfacher übersichtlicher Form,
          <lb facs="#facs_3_region_1787808535925_558_tl_5" n="N005"/>zu vorherrschender Gesangsmelodie, zu natürlichem, gemüth
          <lb facs="#facs_3_region_1787808535925_558_tl_6" n="N006" break="no"/>lichem Ausdruck. Der Componist hat mit dieser musikalisch
          <lb facs="#facs_3_region_1787808535925_558_tl_7" n="N007"/>reactionären Idee sein Glück gemacht; sie könnte auch zum
-         <lb facs="#facs_3_region_1787808535925_558_tl_9" n="N008"/>Glück für die <rs type="place">deutsch</rs>e Oper werden, wäre sie von einem
+         <lb facs="#facs_3_region_1787808535925_558_tl_9" n="N008"/>Glück für die <rs type="place" ref="#hsl_place_id_14">deutsch</rs>e Oper werden, wäre sie von einem
          <lb facs="#facs_3_line_1789994237893_377" n="N009"/>reicherem Talent, einem größeren Künstler ausgeführt. Ihre
-         <lb facs="#facs_3_region_1787808535925_558_tl_10" n="N010"/>stärkste Wirkung übt die Oper in dem Abschiede <rs type="person">Werner</rs>’s
-         <lb facs="#facs_3_region_1787808535925_558_tl_11" n="N011"/>von seiner trostlosen Geliebten. Das Lied selbst ist von
+         <lb facs="#facs_3_region_1787808535925_558_tl_10" n="N010"/>stärkste Wirkung übt die Oper in dem Abschiede <rs type="person" ref="#hsl_person_id_2471">Werner</rs>’s
+         <lb facs="#facs_3_region_1787808535925_558_tl_11" n="N011"/>von seiner trostlosen <rs type="person" ref="#hsl_person_id_10078">Geliebten</rs>. Das Lied selbst ist von
          <lb facs="#facs_3_region_1787808535925_558_tl_12" n="N012"/>ziemlich alltäglicher Erfindung, aber es trifft — vereint mit
-         <lb facs="#facs_3_region_1787808535925_558_tl_13" n="N013"/>der rührenden Situation und den herzlichen Worten <rs type="person">Scheffel</rs>’s
-         <lb facs="#facs_3_region_1787808535925_558_tl_14" n="N014"/>— das <rs type="place">deutsch</rs>e Gemüth an seiner zugänglichsten Stelle. Wenn
-         <lb facs="#facs_3_region_1787808535925_558_tl_15" n="N015"/><rs type="person">Werner</rs> mit schmelzender Baritonstimme den Refrain singt:
+         <lb facs="#facs_3_region_1787808535925_558_tl_13" n="N013"/>der rührenden Situation und den herzlichen Worten <rs type="person" ref="#hsl_person_id_1018">Scheffel</rs>’s
+         <lb facs="#facs_3_region_1787808535925_558_tl_14" n="N014"/>— das <rs type="place" ref="#hsl_place_id_14">deutsch</rs>e Gemüth an seiner zugänglichsten Stelle. Wenn
+         <lb facs="#facs_3_region_1787808535925_558_tl_15" n="N015"/><rs type="person" ref="#hsl_person_id_2471">Werner</rs> mit schmelzender Baritonstimme den Refrain singt:
+            </p><p>
          <lb facs="#facs_3_line_1789994430276_402" n="N016"/>Behüt’ dich Gott! es wär’ zu schön gewesen,
          <lb facs="#facs_3_line_1789994434261_405" n="N017"/>Behüt’ dich Gott! es hat nicht sollen sein!
+            </p><p>
          <lb facs="#facs_3_region_1787808535925_558_tl_20" n="N018"/>so gerathen die Schnupftücher der Frauen in verdächtige Be
          <lb facs="#facs_3_region_1787808535925_558_tl_21" n="N019" break="no"/>wegung, und selbst Männer von musikalisch exclusivem Ge
          <lb facs="#facs_3_region_1787808535925_558_tl_22" n="N020" break="no"/>schmacke thun, als wenn ihnen etwas ins Auge gefallen
          <lb facs="#facs_3_region_1787808535925_558_tl_23" n="N021"/>wäre. Woher diese Wirkung? Ich erinnere mich aus einem
-         <lb facs="#facs_3_region_1787808535925_558_tl_24" n="N022"/>Reisebriefe des Dichters <rs type="person">Immermann</rs> (im zweiten Bande der
-         <lb facs="#facs_3_region_1787808535925_558_tl_25" n="N023"/>Putlitz’schen Ausgabe) einer charakteristischen Stelle, die un
-         <lb facs="#facs_3_region_1787808535925_558_tl_26" n="N024" break="no"/>gefähr Antwort gibt auf obige Frage. <rs type="person">Immermann</rs> sieht in
-         <lb facs="#facs_3_region_1787808535925_558_tl_27" n="N025"/><rs type="place">Linz</rs> im Theater <rs type="person">Kotzebue</rs>’s Schauspiel „<rs type="bibl">Die Unvermälte</rs>“;
-         <lb facs="#facs_3_region_1787808535925_558_tl_28" n="N026"/>die Leute weinen dabei und er auch. „Diese Unvermälte,“
-         <lb facs="#facs_3_region_1787808535925_558_tl_29" n="N027"/>schreibt <rs type="person">Immermann</rs>, „ist eine Art <rs type="person">Iphigenie</rs> im schwarz
+         <lb facs="#facs_3_region_1787808535925_558_tl_24" n="N022"/>Reisebriefe des Dichters <rs type="person" ref="#hsl_person_id_2365">Immermann</rs> (im zweiten Bande der
+         <lb facs="#facs_3_region_1787808535925_558_tl_25" n="N023"/><rs type="person" ref="#hsl_person_id_221">Putlitz</rs>’schen <rs type="bibl" ref="#hsl_work_id_7889">Ausgabe</rs>) einer charakteristischen Stelle, die un
+         <lb facs="#facs_3_region_1787808535925_558_tl_26" n="N024" break="no"/>gefähr Antwort gibt auf obige Frage. <rs type="person" ref="#hsl_person_id_2365">Immermann</rs> sieht in
+         <lb facs="#facs_3_region_1787808535925_558_tl_27" n="N025"/><rs type="place" ref="#hsl_place_id_143">Linz</rs> im Theater <rs type="person" ref="#hsl_person_id_925">Kotzebue</rs>’s Schauspiel „<rs type="bibl" ref="#hsl_work_id_7890">Die Unvermälte</rs>“;
+         <lb facs="#facs_3_region_1787808535925_558_tl_28" n="N026"/>die Leute weinen dabei und er auch. „Diese <rs type="person" ref="#hsl_person_id_10299">Unvermälte</rs>,“
+         <lb facs="#facs_3_region_1787808535925_558_tl_29" n="N027"/>schreibt <rs type="person" ref="#hsl_person_id_2365">Immermann</rs>, „ist eine Art <rs type="person" ref="#hsl_work_id_3315">Iphigenie</rs> im schwarz
          <lb facs="#facs_3_region_1787808535925_558_tl_30" n="N028" break="no"/>seidenen Ueberrock, und ein recht gutes Stück, trotzdem daß
-         <lb facs="#facs_3_region_1787808535925_558_tl_31" n="N029"/>es <rs type="person">Kotzebue</rs> geschrieben. Uebrigens brauche ich nicht einmal
-         <lb facs="#facs_3_region_1787808535925_558_tl_32" n="N030"/>ein so gutes Stück, um bei <rs type="person">Kotzebue</rs> zu weinen. Ich weine
-         <lb facs="#facs_3_region_1787808535925_558_tl_33" n="N031"/>in den „<rs type="bibl">Stricknadeln</rs>“, in „<rs type="bibl">Menschenhaß und Reue</rs>“, worin
+         <lb facs="#facs_3_region_1787808535925_558_tl_31" n="N029"/>es <rs type="person" ref="#hsl_person_id_925">Kotzebue</rs> geschrieben. Uebrigens brauche ich nicht einmal
+         <lb facs="#facs_3_region_1787808535925_558_tl_32" n="N030"/>ein so gutes Stück, um bei <rs type="person" ref="#hsl_person_id_925">Kotzebue</rs> zu weinen. Ich weine
+         <lb facs="#facs_3_region_1787808535925_558_tl_33" n="N031"/>in den „<rs type="bibl" ref="#hsl_work_id_1733">Stricknadeln</rs>“, in „<rs type="bibl" ref="#hsl_work_id_1734">Menschenhaß und Reue</rs>“, worin
          <lb facs="#facs_3_region_1787808535925_558_tl_34" n="N032"/>habe ich nicht schon sonst geweint? Es gibt in jedem Menschen
          <lb facs="#facs_3_region_1787808535925_558_tl_35" n="N033"/>einen Punkt, der zum Pöbel gehört, diesen Punkt in mir
-         <lb facs="#facs_3_region_1787808535925_558_tl_36" n="N034"/>trifft <rs type="person">Kotzebue</rs> jederzeit mit Sicherheit. Der Aristokrat in
+         <lb facs="#facs_3_region_1787808535925_558_tl_36" n="N034"/>trifft <rs type="person" ref="#hsl_person_id_925">Kotzebue</rs> jederzeit mit Sicherheit. Der Aristokrat in
          <lb facs="#facs_3_region_1787808535925_558_tl_37" n="N035"/>mir detestirt den Mann, aber der Plebejer läßt sich von ihm
          <lb facs="#facs_3_region_1787808535925_558_tl_38" n="N036"/>rühren.“
-         <lb facs="#facs_3_region_1787808535925_558_tl_39" n="N037"/>Zu <hi rendition="#em"><rs type="person">Massenet</rs>’s</hi> Oper bildet die <hi rendition="#em"><rs type="person">Neßler</rs></hi>’sche den
-         <lb facs="#facs_3_region_1787808535925_558_tl_40" n="N038"/>entschiedensten Gegensatz. Während dort ein ganzer Roman
+            </p><p>
+         <lb facs="#facs_3_region_1787808535925_558_tl_39" n="N037"/>Zu <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1302">Massenet</rs>’s</hi><space quantity="1" unit="char"/><rs type="bibl" ref="#hsl_work_id_822">Oper</rs> bildet die <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1529">Neßler</rs></hi>’sche den
+         <lb facs="#facs_3_region_1787808535925_558_tl_40" n="N038"/>entschiedensten Gegensatz. Während dort ein ganzer <rs type="bibl" ref="#hsl_work_id_3640">Roman</rs><space quantity="1" unit="char"/>
          <lb facs="#facs_3_region_1787808535925_558_tl_41" n="N039"/>sich in den schmalen Rahmen eines Theaterabends zusam
-         <lb facs="#facs_3_region_1787808535925_558_tl_42" n="N040" break="no"/>mendrängt, muß der „<rs type="bibl">Trompeter</rs>“ an der überaus einfachen
-            </p>
+         <lb facs="#facs_3_region_1787808535925_558_tl_42" n="N040" break="no"/>mendrängt, muß der „<rs type="bibl" ref="#hsl_work_id_953">Trompeter</rs>“ an der überaus einfachen<space quantity="1" unit="char"/></p>
             <cb n="8"/>
-            <p>
-         <lb facs="#facs_3_region_1787808541878_561_tl_1" n="N001"/>Handlung des <rs type="person">Scheffel</rs>’schen Gedichtes ziehen und zerren,
+            <p prev="true">
+         <lb facs="#facs_3_region_1787808541878_561_tl_1" n="N001"/>Handlung des <rs type="person" ref="#hsl_person_id_1018">Scheffel</rs>’schen <rs type="bibl" ref="#hsl_work_id_4674">Gedicht</rs>es ziehen und zerren,
          <lb facs="#facs_3_region_1787808541878_561_tl_2" n="N002"/>damit sie nur die erforderliche Ausdehnung erreiche. Was
          <lb facs="#facs_3_region_1787808541878_561_tl_3" n="N003"/>für eine langwierige Arie des alten Freiherrn müssen wir
          <lb facs="#facs_3_region_1787808541878_561_tl_4" n="N004"/>erdulden, nur um zu erfahren, daß er — die Gicht hat!
          <lb facs="#facs_3_region_1787808541878_561_tl_5" n="N005"/>Ja, an der unpassendsten Stelle der Oper, knapp vor dem Abschied
-         <lb facs="#facs_3_region_1787808541878_561_tl_6" n="N006"/>des Trompeters, wird eine selbstständige Ballet-Pantomimie,
-         <lb facs="#facs_3_region_1787808541878_561_tl_7" n="N007"/>„<rs type="bibl">Prinz Waldmeister und Prinzessin Maiblume</rs>“ (mit einer gar nicht
-         <lb facs="#facs_3_region_1787808541878_561_tl_8" n="N008"/>berauschenden Musik von <rs type="person">Neßler</rs>), eingeschoben, damit nur die
+         <lb facs="#facs_3_region_1787808541878_561_tl_6" n="N006"/>des <rs type="person" ref="#hsl_person_id_2471">Trompeter</rs>s, wird eine selbstständige Ballet-Pantomimie,
+         <lb facs="#facs_3_region_1787808541878_561_tl_7" n="N007"/>„Prinz Waldmeister und Prinzessin Maiblume“ (mit einer gar nicht
+         <lb facs="#facs_3_region_1787808541878_561_tl_8" n="N008"/>berauschenden Musik von <rs type="person" ref="#hsl_person_id_1529">Neßler</rs>), eingeschoben, damit nur die
          <lb facs="#facs_3_region_1787808541878_561_tl_9" n="N009"/>Geschichte nicht vor 10 Uhr zu Ende sei. Es braucht nicht
-         <lb facs="#facs_3_region_1787808541878_561_tl_10" n="N010"/>ausdrücklich gesagt zu werden, daß <hi rendition="#em"><rs type="person">Massenet</rs></hi> den <rs type="place">deutsch</rs>en
+         <lb facs="#facs_3_region_1787808541878_561_tl_10" n="N010"/>ausdrücklich gesagt zu werden, daß <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1302">Massenet</rs></hi> den <rs type="place" ref="#hsl_place_id_14">deutsch</rs>en
          <lb facs="#facs_3_region_1787808541878_561_tl_11" n="N011"/>Componisten an Talent und künstlerischer Bildung weit über
-         <lb facs="#facs_3_region_1787808541878_561_tl_12" n="N012" break="no"/>ragt, <rs type="person">Massenet</rs>’s „<rs type="bibl">Manon</rs>“, fein und charakteristisch, ver
-         <lb facs="#facs_3_region_1787808541878_561_tl_13" n="N013" break="no"/>kümmert leider in lauter kleinen Strichen; <hi rendition="#em"><rs type="person">Neßler</rs>’s</hi> Musik
+         <lb facs="#facs_3_region_1787808541878_561_tl_12" n="N012" break="no"/>ragt, <rs type="person" ref="#hsl_person_id_1302">Massenet</rs>’s „<rs type="bibl" ref="#hsl_work_id_822">Manon</rs>“, fein und charakteristisch, ver
+         <lb facs="#facs_3_region_1787808541878_561_tl_13" n="N013" break="no"/>kümmert leider in lauter kleinen Strichen; <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1529">Neßler</rs>’s</hi> Musik
          <lb facs="#facs_3_region_1787808541878_561_tl_14" n="N014"/>ist natürlicher, volksthümlicher, musikalisch gesünder, aber sie
          <lb facs="#facs_3_region_1787808541878_561_tl_15" n="N015"/>ist geistlos und technisch unbeholfen. Wenn sie trotzdem Tau
          <lb facs="#facs_3_region_1787808541878_561_tl_16" n="N016" break="no"/>senden von Opernfreunden als ein wilkommener Labetrunk
          <lb facs="#facs_3_region_1787808541878_561_tl_17" n="N017"/>erscheint, so mag sich der Componist dafür zumeist bei
-         <lb facs="#facs_3_region_1787808541878_561_tl_18" n="N018"/>Richard <rs type="person">Wagner</rs> bedanken, denn der Erfolg der „<rs type="bibl">Trompeter</rs>“-
-         <lb facs="#facs_3_region_1787808541878_561_tl_19" n="N019"/>Lieder ist ohne Frage ein Rückschlag des maßlosen <rs type="person">Wagner</rs>-
+         <lb facs="#facs_3_region_1787808541878_561_tl_18" n="N018"/>Richard <rs type="person" ref="#hsl_person_id_319">Wagner</rs> bedanken, denn der Erfolg der „<rs type="bibl" ref="#hsl_work_id_953">Trompeter</rs>“-
+         <lb facs="#facs_3_region_1787808541878_561_tl_19" n="N019"/>Lieder ist ohne Frage ein Rückschlag des maßlosen <rs type="person" ref="#hsl_person_id_319">Wagner</rs>-
          <lb facs="#facs_3_region_1787808541878_561_tl_20" n="N020"/>Cultus. Daß übrigens die Oper nicht blos „im Reiche“ ge
-         <lb facs="#facs_3_region_1787808541878_561_tl_21" n="N021" break="no"/>fällt, wo jedes Schulmädchen <rs type="person">Scheffel</rs>’s Gedicht kennt, be
-         <lb facs="#facs_3_region_1787808541878_561_tl_22" n="N022" break="no"/>weist ihre glänzende Aufnahme in <rs type="place">Prag</rs>. Director Angelo
-         <lb facs="#facs_3_region_1787808541878_561_tl_23" n="N023"/><hi rendition="#em"><rs type="person">Neumann</rs></hi> hat den „<rs type="bibl">Trompeter</rs>“ sehr hübsch ausgestattet,
-         <lb facs="#facs_3_region_1787808541878_561_tl_24" n="N024"/>und Joseph <hi rendition="#em"><rs type="person">Beck</rs></hi> (der Sohn Meister <rs type="person">Beck</rs>’s in <rs type="place">Wien</rs>)
-         <lb facs="#facs_3_region_1787808541878_561_tl_25" n="N025"/>macht in der Titelrolle allabendlich Furore. Auch in <rs type="place">Wien</rs><space quantity="1" unit="char"/>
-         <lb facs="#facs_3_region_1787808541878_561_tl_26" n="N026"/>dürfte die Oper ihr Publicum finden; sowol <hi rendition="#em"><rs type="person">Sommer</rs></hi><space quantity="1" unit="char"/>
-         <lb facs="#facs_3_region_1787808541878_561_tl_27" n="N027"/>wie <hi rendition="#em"><rs type="person">Reichmann</rs></hi> werden den <rs type="person">Trompeter</rs> vortrefflich singen
-         <lb facs="#facs_3_region_1787808541878_561_tl_28" n="N028"/>und Herr <hi rendition="#em"><rs type="person">Toms</rs></hi> ihn meisterhaft blasen. Alles Uebrige ist
-         <lb facs="#facs_3_region_1787808541878_561_tl_29" n="N029"/>Nebensache. Die Prager Aufführung hat mir nebenbei die
+         <lb facs="#facs_3_region_1787808541878_561_tl_21" n="N021" break="no"/>fällt, wo jedes Schulmädchen <rs type="person" ref="#hsl_person_id_1018">Scheffel</rs>’s <rs type="bibl" ref="#hsl_work_id_4674">Gedicht</rs> kennt, be
+         <lb facs="#facs_3_region_1787808541878_561_tl_22" n="N022" break="no"/>weist ihre glänzende Aufnahme in <rs type="place" ref="#hsl_place_id_45">Prag</rs>. Director Angelo
+         <lb facs="#facs_3_region_1787808541878_561_tl_23" n="N023"/><hi rendition="#em"><rs type="person" ref="#hsl_person_id_2955">Neumann</rs></hi> hat den „<rs type="bibl" ref="#hsl_work_id_953">Trompeter</rs>“ sehr hübsch ausgestattet,
+         <lb facs="#facs_3_region_1787808541878_561_tl_24" n="N024"/>und Joseph <hi rendition="#em"><rs type="person" ref="#hsl_person_id_7525">Beck</rs></hi> (der Sohn Meister <rs type="person" ref="#hsl_person_id_24">Beck</rs>’s in <rs type="place" ref="#hsl_place_id_55">Wien</rs>)
+         <lb facs="#facs_3_region_1787808541878_561_tl_25" n="N025"/>macht in der <rs type="person" ref="#hsl_person_id_2471">Titelrolle</rs> allabendlich Furore. Auch in <rs type="place" ref="#hsl_place_id_55">Wien</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_3_region_1787808541878_561_tl_26" n="N026"/>dürfte die Oper ihr Publicum finden; sowol <hi rendition="#em"><rs type="person" ref="#hsl_person_id_4587">Sommer</rs></hi><space quantity="1" unit="char"/>
+         <lb facs="#facs_3_region_1787808541878_561_tl_27" n="N027"/>wie <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1049">Reichmann</rs></hi> werden den <rs type="person" ref="#hsl_person_id_2471">Trompeter</rs> vortrefflich singen
+         <lb facs="#facs_3_region_1787808541878_561_tl_28" n="N028"/>und Herr <hi rendition="#em"><rs type="person" ref="#hsl_person_id_10300">Toms</rs></hi> ihn meisterhaft blasen. Alles Uebrige ist
+         <lb facs="#facs_3_region_1787808541878_561_tl_29" n="N029"/>Nebensache. Die <rs type="place" ref="#hsl_place_id_45">Prag</rs>er Aufführung hat mir nebenbei die
          <lb facs="#facs_3_region_1787808541878_561_tl_30" n="N030"/>angenehme Ueberzeugung verschafft, daß das allenthalben er
          <lb facs="#facs_3_region_1787808541878_561_tl_31" n="N031" break="no"/>tönende Lob der neuen Direction ein wohlverdientes ist. Der
-         <lb facs="#facs_3_region_1787808541878_561_tl_32" n="N032"/>Aufschwung, welchen Director <rs type="person">Neumann</rs> in der kurzen Zeit
+         <lb facs="#facs_3_region_1787808541878_561_tl_32" n="N032"/>Aufschwung, welchen Director <rs type="person" ref="#hsl_person_id_2955">Neumann</rs> in der kurzen Zeit
          <lb facs="#facs_3_region_1787808541878_561_tl_33" n="N033"/>seiner Amtsführung, nach einer wahrhaft trostlosen Miß
          <lb facs="#facs_3_region_1787808541878_561_tl_34" n="N034" break="no"/>wirthschaft, jetzt schon herbeigeführt hat, ist unverkennbar.
-         <lb facs="#facs_3_region_1787808541878_561_tl_35" n="N035"/>Was wir ihm und unseren <rs type="place">deutsch</rs>en Landsleuten in <rs type="place">Prag</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_3_region_1787808541878_561_tl_35" n="N035"/>Was wir ihm und unseren <rs type="place" ref="#hsl_place_id_14">deutsch</rs>en Landsleuten in <rs type="place" ref="#hsl_place_id_45">Prag</rs><space quantity="1" unit="char"/>
          <lb facs="#facs_3_region_1787808541878_561_tl_36" n="N036"/>vor Allem wünschen, das ist ein neues größeres Theater.
          <lb facs="#facs_3_region_1787808541878_561_tl_37" n="N037"/>Keine Kleinigkeit, in der That. Aber vielleicht findet sich doch
-         <lb facs="#facs_3_region_1787808541878_561_tl_38" n="N038"/>irgend ein steinreicher Patriot, ein <rs type="place">deutsch</rs>er <rs type="person">Peabody</rs> in
-         <lb facs="#facs_3_region_1787808541878_561_tl_39" n="N039"/><rs type="place">Böhmen</rs>, den es reizt, sich mit ein paar Millionen in die
+         <lb facs="#facs_3_region_1787808541878_561_tl_38" n="N038"/>irgend ein steinreicher Patriot, ein <rs type="place" ref="#hsl_place_id_14">deutsch</rs>er <rs type="person" ref="#hsl_person_id_10301">Peabody</rs> in
+         <lb facs="#facs_3_region_1787808541878_561_tl_39" n="N039"/><rs type="place" ref="#hsl_place_id_1">Böhmen</rs>, den es reizt, sich mit ein paar Millionen in die
          <lb facs="#facs_3_region_1787808541878_561_tl_40" n="N040"/>Weltgeschichte einzukaufen.
             </p>
          </div>

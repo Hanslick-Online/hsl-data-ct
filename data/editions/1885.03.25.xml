@@ -108,7 +108,7 @@
       <revisionDesc status="final">
          <change who="athell" when="2026-09-29">Transkribus OCR und Lektorat.</change>
          <change who="fsanzlazaro" when="2026-10-18">Transformierung der Daten des Transkribus TEI-Export mit "editions.xsl".</change>
-         <change who="awilfing" when="">Formatierung und Referenzen eingefügt.</change>
+         <change who="awilfing" when="2026-12-05">Formatierung und Referenzen eingefügt.</change>
          <change who="awilfing" when="">Letztkorrektur für Zwischenrelease.</change>
       </revisionDesc>
    </teiHeader>
@@ -1029,182 +1029,185 @@
          <div>
             <pb facs="#facs_1" n="1" xml:id="img_0001"/>
             <cb n="1"/>
-            <lb facs="#facs_1_region_1787807866359_156_tl_1" n="N001"/><head type="h1">Zur Einführung in <rs type="person">Bach</rs>’s <rs type="bibl">H-moll-Messe</rs>.</head>
+            <lb facs="#facs_1_region_1787807866359_156_tl_1" n="N001"/><head type="h1">Zur Einführung in <rs type="person" ref="#hsl_person_id_18">Bach</rs>’s <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs>.</head>
             <p>
-         <lb facs="#facs_1_region_1787807866359_156_tl_2" n="N002"/>Ed. H. Die Gesellschaft der Musikfreunde hat bekannt
-         <lb facs="#facs_1_region_1787807866359_156_tl_3" n="N003" break="no"/>lich den Dienstag der Charwoche (<date>31. März</date>) zur Aufführung
-         <lb facs="#facs_1_region_1787807866359_156_tl_4" n="N004"/>von <rs type="person">Bach</rs>’s großer <rs type="bibl">H-moll-Messe</rs> ausersehen. Es wird für
-         <lb facs="#facs_1_region_1787807866359_156_tl_5" n="N005"/><rs type="place">Wien</rs> die erste vollständige Aufführung dieses gigantischen
+         <lb facs="#facs_1_region_1787807866359_156_tl_2" n="N002"/><rs type="person" ref="#hsl_person_id_1">Ed. H.</rs> Die Gesellschaft der Musikfreunde hat bekannt
+         <lb facs="#facs_1_region_1787807866359_156_tl_3" n="N003" break="no"/>lich den Dienstag der Charwoche (31. März) zur Aufführung
+         <lb facs="#facs_1_region_1787807866359_156_tl_4" n="N004"/>von <rs type="person" ref="#hsl_person_id_18">Bach</rs>’s großer <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs> ausersehen. Es wird für
+         <lb facs="#facs_1_region_1787807866359_156_tl_5" n="N005"/><rs type="place" ref="#hsl_place_id_55">Wien</rs> die erste vollständige Aufführung dieses gigantischen
          <lb facs="#facs_1_region_1787807866359_156_tl_6" n="N006"/>Tonwerkes sein. Nur einzelne Stücke daraus haben wir in
-         <lb facs="#facs_1_region_1787807866359_156_tl_7" n="N007"/>den Jahren 1867 und 1868 unter <rs type="person">Herbeck</rs>’s Leitung zu
+         <lb facs="#facs_1_region_1787807866359_156_tl_7" n="N007"/>den Jahren <date>1867</date> und <date>1868</date> unter <rs type="person" ref="#hsl_person_id_121">Herbeck</rs>’s Leitung zu
          <lb facs="#facs_1_region_1787807866359_156_tl_8" n="N008"/>hören bekommen. Für diese Feier des zweihundertjährigen
-         <lb facs="#facs_1_region_1787807866359_156_tl_9" n="N009"/>Jubiläums von <rs type="person">Bach</rs>’s Geburt (<date>21. März 1685</date>) zeigen
+         <lb facs="#facs_1_region_1787807866359_156_tl_9" n="N009"/>Jubiläums von <rs type="person" ref="#hsl_person_id_18">Bach</rs>’s Geburt (21. März <date>1685</date>) zeigen
          <lb facs="#facs_1_region_1787807866359_156_tl_10" n="N010"/>unsere musikalischen Kreise das lebhafteste Interesse; nicht
          <lb facs="#facs_1_region_1787807866359_156_tl_11" n="N011"/>blos durch das Vorhaben jedes Einzelnen, dabei zu sein,
          <lb facs="#facs_1_region_1787807866359_156_tl_12" n="N012"/>sondern gleichzeitig durch das Verlangen, sich nach jeder
-         <lb facs="#facs_1_region_1787807866359_156_tl_13" n="N013"/>Nichtung über das Werk selbst zu informiren. Nicht jeder
+         <lb facs="#facs_1_region_1787807866359_156_tl_13" n="N013"/>Richtung über das Werk selbst zu informiren. Nicht jeder
          <lb facs="#facs_1_region_1787807866359_156_tl_14" n="N014"/>Musikfreund hat die Muße und den Beruf, sich durch die
-         <lb facs="#facs_1_region_1787807866359_156_tl_15" n="N015"/><rs type="person">Bach</rs>-Biographien von <rs type="person">Spitta</rs>, <rs type="person">Bitter</rs>, <rs type="person">Hilgenfeldt</rs>, <rs type="person">Forkel</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_1_region_1787807866359_156_tl_15" n="N015"/><rs type="bibl" ref="#hsl_work_id_2376 #hsl_work_id_4632 #hsl_work_id_7909 #hsl_work_id_1185">Bach-Biographien</rs> von <rs type="person" ref="#hsl_person_id_825">Spitta</rs>, <rs type="person" ref="#hsl_person_id_3318">Bitter</rs>, <rs type="person" ref="#hsl_person_id_10344">Hilgenfeldt</rs>, <rs type="person" ref="#hsl_person_id_385">Forkel</rs><space quantity="1" unit="char"/>
          <lb facs="#facs_1_region_1787807866359_156_tl_16" n="N016"/>u. A. durchzuarbeiten, und so schwirren denn in diesen
-         <lb facs="#facs_1_region_1787807866359_156_tl_17" n="N017"/>Tagen allerlei Fragen über die angekündigte „<rs type="bibl">Hohe Messe</rs>“
+         <lb facs="#facs_1_region_1787807866359_156_tl_17" n="N017"/>Tagen allerlei Fragen über die angekündigte „<rs type="bibl" ref="#hsl_work_id_723">Hohe Messe</rs>“
          <lb facs="#facs_1_region_1787807866359_156_tl_18" n="N018"/>hin und wider, die uns vermuthen lassen, es möchten einige
          <lb facs="#facs_1_region_1787807866359_156_tl_19" n="N019"/>vorbereitende Winke <hi rendition="#em">vor</hi> der Aufführung den Besuchern
          <lb facs="#facs_1_region_1787807866359_156_tl_20" n="N020"/>nicht unwillkommen sein.
-         <lb facs="#facs_1_region_1787807866359_156_tl_21" n="N021"/><rs type="person">Bach</rs>’s „<rs type="bibl">Hohe Messe</rs>“! Für manche Gemüther hat schon
+            </p><p>
+         <lb facs="#facs_1_region_1787807866359_156_tl_21" n="N021"/><rs type="person" ref="#hsl_person_id_18">Bach</rs>’s „<rs type="bibl" ref="#hsl_work_id_723">Hohe Messe</rs>“! Für manche Gemüther hat schon
          <lb facs="#facs_1_region_1787807866359_156_tl_22" n="N022"/>der weihevoll mystische Klang dieser Bezeichnung eine wunder
-         <lb facs="#facs_1_region_1787807866359_156_tl_23" n="N023" break="no"/>bare Anziehungskraft, etwa wie das „Hohe Lied“. Dennoch
-         <lb facs="#facs_1_region_1787807866359_156_tl_24" n="N024"/>ist sie durchaus nicht authentisch. Sebastian <rs type="person">Bach</rs> selbst bezeichnete
-         <lb facs="#facs_1_region_1787807866359_156_tl_26" n="N025"/>seine <rs type="bibl">H-moll-Messe</rs> niemals als „hohe“ Messe; sein Sohn
-         <lb facs="#facs_1_region_1787807866359_156_tl_28" n="N026"/>Emanuel <rs type="person">Bach</rs>, der das Manuscript besaß, führt sie in
+         <lb facs="#facs_1_region_1787807866359_156_tl_23" n="N023" break="no"/>bare Anziehungskraft, etwa wie das „<rs type="bibl" ref="#hsl_work_id_2346">Hohe Lied</rs>“. Dennoch
+         <lb facs="#facs_1_region_1787807866359_156_tl_24" n="N024"/>ist sie durchaus nicht authentisch. Sebastian <rs type="person" ref="#hsl_person_id_18">Bach</rs> selbst bezeichnete
+         <lb facs="#facs_1_region_1787807866359_156_tl_26" n="N025"/>seine <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs> niemals als „hohe“ Messe; sein Sohn
+         <lb facs="#facs_1_region_1787807866359_156_tl_28" n="N026"/>Emanuel <rs type="person" ref="#hsl_person_id_17">Bach</rs>, der das Manuscript besaß, führt sie in
          <lb facs="#facs_1_region_1787807866359_156_tl_29" n="N027"/>seinem Verzeichnisse einfach als „große katholische Messe“ auf.
-         <lb facs="#facs_1_region_1787807866359_156_tl_30" n="N028"/>Durch wen für dieses Werk die jetzt gebräucliche Bezeichnung
-         <lb facs="#facs_1_region_1787807866359_156_tl_32" n="N029"/>„<rs type="bibl">Hohe Messe</rs>“ zuerst in Schwang gekommen, weiß ich im
+         <lb facs="#facs_1_region_1787807866359_156_tl_30" n="N028"/>Durch wen für dieses Werk die jetzt gebräuchliche Bezeichnung
+         <lb facs="#facs_1_region_1787807866359_156_tl_32" n="N029"/>„<rs type="bibl" ref="#hsl_work_id_723">Hohe Messe</rs>“ zuerst in Schwang gekommen, weiß ich im
          <lb facs="#facs_1_region_1787807866359_156_tl_33" n="N030"/>Augenblick nicht anzugeben; strenge Musik-Historiker wie
-         <lb facs="#facs_1_region_1787807866359_156_tl_34" n="N031"/><hi rendition="#em"><rs type="person">Spitta</rs></hi> gebrauchen sie niemals und sprechen stets nur von der
-         <lb facs="#facs_1_region_1787807866359_156_tl_35" n="N032"/>„<rs type="bibl">H-moll-Messe</rs>“. Das Wort „Hohe Messe“ — eine Analogie
+         <lb facs="#facs_1_region_1787807866359_156_tl_34" n="N031"/><hi rendition="#em"><rs type="person" ref="#hsl_person_id_825">Spitta</rs></hi> gebrauchen sie niemals und sprechen stets nur von der
+         <lb facs="#facs_1_region_1787807866359_156_tl_35" n="N032"/>„<rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs>“. Das Wort „Hohe Messe“ — eine Analogie
          <lb facs="#facs_1_region_1787807866359_156_tl_36" n="N033"/>von Hochamt, Festmesse, Missa solennis — ist hier über
-         <lb facs="#facs_1_region_1787807866359_156_tl_37" n="N034" break="no"/>einstimmend mit Emanuel <rs type="person">Bach</rs> als „Große katholische
+         <lb facs="#facs_1_region_1787807866359_156_tl_37" n="N034" break="no"/>einstimmend mit Emanuel <rs type="person" ref="#hsl_person_id_17">Bach</rs> als „Große katholische
          <lb facs="#facs_1_region_1787807866359_156_tl_38" n="N035"/>Messe“ aufzufassen, zur Unterscheidung von mehreren blos
-         <lb facs="#facs_1_region_1787807866359_156_tl_39" n="N036"/>Kyrie und Gloria umfassenden „kleinen Messen“ Sebastian
-            </p>
+         <lb facs="#facs_1_region_1787807866359_156_tl_39" n="N036"/>Kyrie und Gloria umfassenden „kleinen Messen“ Sebastian<space quantity="1" unit="char"/></p>
             <cb n="2"/>
-            <p>
-         <lb facs="#facs_1_region_1787807873822_159_tl_1" n="N001"/><rs type="person">Bach</rs>’s. Die <rs type="bibl">H-moll-Messe</rs> ist die einzige <hi rendition="#em">vollständige</hi>,
-         <lb facs="#facs_1_region_1787807873822_159_tl_2" n="N002"/>welche <rs type="person">Bach</rs> componirt hat.
-         <lb facs="#facs_1_region_1787807873822_159_tl_3" n="N003"/>Wie kam <rs type="person">Bach</rs>, der strenge Protestant, der zeitlebens
+            <p prev="true">
+         <lb facs="#facs_1_region_1787807873822_159_tl_1" n="N001"/><rs type="person" ref="#hsl_person_id_18">Bach</rs>’s. Die <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs> ist die einzige <hi rendition="#em">vollständige</hi>,
+         <lb facs="#facs_1_region_1787807873822_159_tl_2" n="N002"/>welche <rs type="person" ref="#hsl_person_id_18">Bach</rs> componirt hat.
+            </p><p>
+         <lb facs="#facs_1_region_1787807873822_159_tl_3" n="N003"/>Wie kam <rs type="person" ref="#hsl_person_id_18">Bach</rs>, der strenge Protestant, der zeitlebens
          <lb facs="#facs_1_region_1787807873822_159_tl_4" n="N004"/>seine höchste Kunst der Verherrlichung des evangelischen
          <lb facs="#facs_1_region_1787807873822_159_tl_5" n="N005"/>Glaubens und Gottesdienstes gewidmet hat, dazu, eine große
          <lb facs="#facs_1_region_1787807873822_159_tl_6" n="N006"/>katholische Messe zu componiren? Manche Biographen stellen
          <lb facs="#facs_1_region_1787807873822_159_tl_7" n="N007"/>äußere Beweggründe, andere wieder tiefer wurzelnde religiöse
          <lb facs="#facs_1_region_1787807873822_159_tl_8" n="N008"/>Motive in den Vordergrund; die Wahrheit dürfte wol mehr
          <lb facs="#facs_1_region_1787807873822_159_tl_9" n="N009"/>nach ersterer Richtung hin liegen. Die Veranlassung steht ja
-         <lb facs="#facs_1_region_1787807873822_159_tl_10" n="N010"/>historisch vollständig fest. Als der Kurfürst von <rs type="place">Sachsen</rs><space quantity="1" unit="char"/>
-         <lb facs="#facs_1_region_1787807873822_159_tl_11" n="N011"/><rs type="person">Friedrich August II.</rs> im <date>Februar 1733</date> gestorben war, com
-         <lb facs="#facs_1_region_1787807873822_159_tl_12" n="N012" break="no"/>ponirte <rs type="person">Bach</rs> das Kyrie und Gloria der <rs type="bibl">H-moll-Messe</rs> für
-         <lb facs="#facs_1_region_1787807873822_159_tl_13" n="N013"/>dessen Nachfolger, dem er sie selbst in <rs type="place">Dresden</rs> überreichte.
-         <lb facs="#facs_1_region_1787807873822_159_tl_14" n="N014"/>Es schien <rs type="person">Bach</rs> wünschenswerth, sich dem (katholischen) Hofe
-         <lb facs="#facs_1_region_1787807873822_159_tl_15" n="N015"/>in <rs type="place">Dresden</rs> ergeben zu zeigen und womöglich eine Auszeich
-         <lb facs="#facs_1_region_1787807873822_159_tl_16" n="N016" break="no"/>nung zu erlangen, welche sein Ansehen bei den Leipziger
-         <lb facs="#facs_1_region_1787807873822_159_tl_17" n="N017"/>Behörden erhöhen konnte. Das Schreiben, womit <rs type="person">Bach</rs> das
-         <lb facs="#facs_1_region_1787807873822_159_tl_18" n="N018"/>Manuscript seiner „<rs type="bibl">Messe</rs>“ (als solche bezeichnet er das
-         <lb facs="#facs_1_region_1787807873822_159_tl_19" n="N019"/>Kyrie und Gloria) dem <rs type="person">Kurfürsten</rs> von <rs type="place">Sachsen</rs> überreichte
+         <lb facs="#facs_1_region_1787807873822_159_tl_10" n="N010"/>historisch vollständig fest. Als der Kurfürst von <rs type="place" ref="#hsl_place_id_165">Sachsen</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_1_region_1787807873822_159_tl_11" n="N011"/><rs type="person" ref="#hsl_person_id_10345">Friedrich August II.</rs> im Februar <date>1733</date> gestorben war, com
+         <lb facs="#facs_1_region_1787807873822_159_tl_12" n="N012" break="no"/>ponirte <rs type="person" ref="#hsl_person_id_18">Bach</rs> das Kyrie und Gloria der <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs> für
+         <lb facs="#facs_1_region_1787807873822_159_tl_13" n="N013"/>dessen <rs type="person" ref="#hsl_person_id_10346">Nachfolger</rs>, dem er sie selbst in <rs type="place" ref="#hsl_place_id_15">Dresden</rs> überreichte.
+         <lb facs="#facs_1_region_1787807873822_159_tl_14" n="N014"/>Es schien <rs type="person" ref="#hsl_person_id_18">Bach</rs> wünschenswerth, sich dem (katholischen) Hofe
+         <lb facs="#facs_1_region_1787807873822_159_tl_15" n="N015"/>in <rs type="place" ref="#hsl_place_id_15">Dresden</rs> ergeben zu zeigen und womöglich eine Auszeich
+         <lb facs="#facs_1_region_1787807873822_159_tl_16" n="N016" break="no"/>nung zu erlangen, welche sein Ansehen bei den <rs type="place" ref="#hsl_place_id_32">Leipzig</rs>er
+         <lb facs="#facs_1_region_1787807873822_159_tl_17" n="N017"/>Behörden erhöhen konnte. Das Schreiben, womit <rs type="person" ref="#hsl_person_id_18">Bach</rs> das
+         <lb facs="#facs_1_region_1787807873822_159_tl_18" n="N018"/>Manuscript seiner „<rs type="bibl" ref="#hsl_work_id_723">Messe</rs>“ (als solche bezeichnet er das
+         <lb facs="#facs_1_region_1787807873822_159_tl_19" n="N019"/>Kyrie und Gloria) dem <rs type="person" ref="#hsl_person_id_10346">Kurfürsten</rs> von <rs type="place" ref="#hsl_place_id_165">Sachsen</rs> überreichte
          <lb facs="#facs_1_region_1787807873822_159_tl_20" n="N020"/>ist culturhistorisch merkwürdig. Es lautet wörtlich:
+            </p><p>
          <lb facs="#facs_1_line_1790678769721_236" n="N021"/>Ew. Königlichen Hoheit überreiche in tiefster Devotion
-         <lb facs="#facs_1_line_1790678772575_239" n="N022"/>gegenwärtige geringe Arbeit von denjenigen Wissenschaft, welche
+         <lb facs="#facs_1_line_1790678772575_239" n="N022"/>gegenwärtige geringe Arbeit von derjenigen Wissenschaft, welche
          <lb facs="#facs_1_line_1790678775676_242" n="N023"/>ich in der Musique erlanget, mit ganz unterthänigster Bitte, Sie
          <lb facs="#facs_1_line_1790678778842_245" n="N024"/>wollen dieselbe nicht nach der schlechten Composition, sondern
          <lb facs="#facs_1_line_1790678782358_248" n="N025"/>nach Dero Welt berühmten Clemenz mit gnädigsten Augen an
          <lb facs="#facs_1_line_1790678785491_251" n="N026" break="no"/>zusehen und mich darbey in Dero mächstigste Protection zu
          <lb facs="#facs_1_line_1790678788774_254" n="N027"/>nehmen geruhen. Ich habe einige Jahre und bis daher bey den
-         <lb facs="#facs_1_line_1790678791791_257" n="N028"/>beyden Hauptkirchen in <rs type="place">Leipzig</rs> das Directorium in der Music
+         <lb facs="#facs_1_line_1790678791791_257" n="N028"/>beyden Hauptkirchen in <rs type="place" ref="#hsl_place_id_32">Leipzig</rs> das Directorium in der Music
          <lb facs="#facs_1_line_1790678794859_260" n="N029"/>gehabt, darbey aber ein und andere Bekränckung unverschuldeter
          <lb facs="#facs_1_line_1790678798107_263" n="N030" break="no"/>weise auch jezuweilen eine Verminderung derer mit dieser Function
-         <lb facs="#facs_1_line_1790678801407_266" n="N031"/>verknüpften Accidentien empfinden müssen, welches aber gänzlich
+         <lb facs="#facs_1_line_1790678801407_266" n="N031"/>verknüpfften Accidentien empfinden müssen, welches aber gänzlich
          <lb facs="#facs_1_line_1790678804690_269" n="N032"/>nachbleiben möchte, daferne Ew. Königliche Hoheit mir die Gnade
-         <lb facs="#facs_1_line_1790678807893_272" n="N033"/>erweisen und ein Praedicat von Dero Hofs-Capelle conferiren,
+         <lb facs="#facs_1_line_1790678807893_272" n="N033"/>erweisen und ein Praedicat von Dero Hoff-Capelle conferiren,
          <lb facs="#facs_1_line_1790678811708_275" n="N034"/>und deswegen zur Ertheilung eines Decrets, gehörigen Orts hohen
-         <lb facs="#facs_1_line_1790678814908_278" n="N035"/>Befehl ergehen lassen würden; Solche gnädigste Bewehrung meines
+         <lb facs="#facs_1_line_1790678814908_278" n="N035"/>Befehl ergehen lassen würden; Solche gnädigste Gewehrung meines
          <lb facs="#facs_1_line_1790678818824_281" n="N036"/>demüthigen Bittens wird mich zu unendlicher Verehrung ver
          <lb facs="#facs_1_line_1790678823344_284" n="N037" break="no"/>binden und ich offerire mich in schuldigsten Gehorsam, jedesmal
          <lb facs="#facs_1_line_1790678831758_287" n="N038"/>auf Ew. Königlichen Hoheit gnädigstes Verlangen, in Componirung
-         <lb facs="#facs_1_line_1790678834774_290" n="N039"/>der Kirchen-Musique sowol als zum Orchetsro meinen unermü
-         <lb facs="#facs_1_line_1790678838075_293" n="N040" break="no"/>deten Fleiß zu erweisen, und meine ganzen Kräfte zu Dero
+         <lb facs="#facs_1_line_1790678834774_290" n="N039"/>der Kirchen-Musique sowol als zum Orchetsre meinen unermü
+         <lb facs="#facs_1_line_1790678838075_293" n="N040" break="no"/>deten Fleiß zu erweisen, und meine ganzen Kräffte zu Dero
          <lb facs="#facs_1_line_1790678841775_296" n="N041"/>Dienste zu widmen, in unaufhörlicher Treue verharrend Ew. König
          <lb facs="#facs_1_line_1790678844908_299" n="N042" break="no"/>lichen Hoheit unterthänigst-gehorsamster Knecht
-         <lb facs="#facs_1_line_1790678849059_302" n="N043"/><hi rendition="#em">Johann Sebastian <rs type="person">Bach</rs></hi>.
-         <lb facs="#facs_1_line_1790678852508_305" n="N044"/><hi rendition="#em"><rs type="place">Dressden</rs></hi>, den <date>27. July 1733</date><space quantity="1" unit="char"/></p>
+            </p><p>
+         <lb facs="#facs_1_line_1790678849059_302" n="N043"/><hi rendition="#em">Johann Sebastian <rs type="person" ref="#hsl_person_id_18">Bach</rs></hi>.
+            </p><p>
+         <lb facs="#facs_1_line_1790678852508_305" n="N044"/><hi rendition="#em"><rs type="place" ref="#hsl_place_id_15">Dressden</rs></hi>, den 27. July <date>1733</date></p>
             <cb n="3"/>
             <p>
          <lb facs="#facs_1_region_1787807878814_162_tl_1" n="N001"/>Diese Bittschrift macht nicht blos durch ihren unter
          <lb facs="#facs_1_region_1787807878814_162_tl_2" n="N002" break="no"/>würfigen Ton, sondern mehr noch durch die sie veranlassen
-         <lb facs="#facs_1_region_1787807878814_162_tl_3" n="N003" break="no"/>den Umstände einen traurigen Eindruck. <rs type="person">Bach</rs>, der Große,
+         <lb facs="#facs_1_region_1787807878814_162_tl_3" n="N003" break="no"/>den Umstände einen traurigen Eindruck. <rs type="person" ref="#hsl_person_id_18">Bach</rs>, der Große,
          <lb facs="#facs_1_region_1787807878814_162_tl_4" n="N004"/>Unsterbliche, bittet um einen Hoftitel, um den Leipziger
          <lb facs="#facs_1_region_1787807878814_162_tl_5" n="N005"/>Stadtvätern, die ihm allerhand „Bekränckungen“ zufügten,
          <lb facs="#facs_1_region_1787807878814_162_tl_6" n="N006"/>imponiren zu können! Man hat sich mit der Erfüllung die
-         <lb facs="#facs_1_region_1787807878814_162_tl_7" n="N007" break="no"/>ses Wunsches in <rs type="place">Dresden</rs> keineswegs beeilt: erst drei Jahre
-         <lb facs="#facs_1_region_1787807878814_162_tl_8" n="N008"/>später (1736) erhielt <rs type="person">Bach</rs> den Titel eines königlich <rs type="place">polni
-         <lb facs="#facs_1_region_1787807878814_162_tl_9" n="N009" break="no"/>sch</rs>en und kurfürstlich <rs type="place">sächsisch</rs>en Hof-Compositeurs. Die
-         <lb facs="#facs_1_region_1787807878814_162_tl_10" n="N010"/><rs type="bibl">Messe</rs> selbst ist in <rs type="place">Dresden</rs> niemals aufgeführt worden; für
+         <lb facs="#facs_1_region_1787807878814_162_tl_7" n="N007" break="no"/>ses Wunsches in <rs type="place" ref="#hsl_place_id_15">Dresden</rs> keineswegs beeilt: erst drei Jahre
+         <lb facs="#facs_1_region_1787807878814_162_tl_8" n="N008"/>später (<date>1736</date>) erhielt <rs type="person" ref="#hsl_person_id_18">Bach</rs> den Titel eines königlich <rs type="place" ref="#hsl_place_id_231">polni
+         <lb facs="#facs_1_region_1787807878814_162_tl_9" n="N009" break="no"/>sch</rs>en und kurfürstlich <rs type="place" ref="#hsl_place_id_165">sächsisch</rs>en Hof-Compositeurs. Die
+         <lb facs="#facs_1_region_1787807878814_162_tl_10" n="N010"/><rs type="bibl" ref="#hsl_work_id_723">Messe</rs> selbst ist in <rs type="place" ref="#hsl_place_id_15">Dresden</rs> niemals aufgeführt worden; für
          <lb facs="#facs_1_region_1787807878814_162_tl_11" n="N011"/>die Ausführung beim Hochamte war sie jedenfalls viel zu
          <lb facs="#facs_1_region_1787807878814_162_tl_12" n="N012"/>ausgedehnt und zu schwierig.
+            </p><p>
          <lb facs="#facs_1_region_1787807878814_162_tl_13" n="N013"/>Der Wunsch, sich dem Hofe dienstwillig zu zeigen, ist
-         <lb facs="#facs_1_region_1787807878814_162_tl_14" n="N014"/>nach <rs type="person">Spitta</rs>’s Worten für <rs type="person">Bach</rs> die äußere Veranlassung
+         <lb facs="#facs_1_region_1787807878814_162_tl_14" n="N014"/>nach <rs type="person" ref="#hsl_person_id_825">Spitta</rs>’s Worten für <rs type="person" ref="#hsl_person_id_18">Bach</rs> die äußere Veranlassung
          <lb facs="#facs_1_region_1787807878814_162_tl_15" n="N015"/>geworden, sich mit dem Gedanken an die Schaffung einer
          <lb facs="#facs_1_region_1787807878814_162_tl_16" n="N016"/><hi rendition="#em">vollständigen</hi> Messe zu befassen, was er ursprünglich
          <lb facs="#facs_1_region_1787807878814_162_tl_17" n="N017"/>bei der Composition des Kyrie und Gloria nicht beabsichtigt
          <lb facs="#facs_1_region_1787807878814_162_tl_18" n="N018"/>hatte. Diese beiden Stücke sind augenscheinlich aus Einem
-         <lb facs="#facs_1_region_1787807878814_162_tl_19" n="N019"/>Guß; die anderen Meßtheile hat <rs type="person">Bach</rs> erst nach und nach
+         <lb facs="#facs_1_region_1787807878814_162_tl_19" n="N019"/>Guß; die anderen Meßtheile hat <rs type="person" ref="#hsl_person_id_18">Bach</rs> erst nach und nach
          <lb facs="#facs_1_region_1787807878814_162_tl_20" n="N020"/>hinzugefügt und dafür benützt, was ihm aus früheren Wer
-         <lb facs="#facs_1_region_1787807878814_162_tl_21" n="N021" break="no"/>ken brauchbar erschien; ähnlich wie bei seinem „<rs type="bibl">Weihnachts-
+         <lb facs="#facs_1_region_1787807878814_162_tl_21" n="N021" break="no"/>ken brauchbar erschien; ähnlich wie bei seinem „<rs type="bibl" ref="#hsl_work_id_483">Weihnachts-
          <lb facs="#facs_1_region_1787807878814_162_tl_22" n="N022"/>Oratorium</rs>“. Vollständig entlehnt und unverändert aufge
-         <lb facs="#facs_1_region_1787807878814_162_tl_23" n="N023" break="no"/>nommen ist das <hi rendition="#em">Gratias</hi> der <rs type="bibl">H-moll-Messe</rs> aus der
-         <lb facs="#facs_1_region_1787807878814_162_tl_24" n="N024"/><rs type="bibl">Cantate</rs> zur Leipziger Rathswahl. Mehr oder weniger um
-         <lb facs="#facs_1_region_1787807878814_162_tl_25" n="N025" break="no"/>gearbeitet sind das <hi rendition="#em">Crucifixus</hi> (aus der Cantate „<rs type="bibl">Wei
-         <lb facs="#facs_1_region_1787807878814_162_tl_26" n="N026"/>nen und Lachen</rs>“), das <hi rendition="#em">Osanna</hi> (aus der <rs type="bibl">Gratulations-
-         <lb facs="#facs_1_region_1787807878814_162_tl_27" n="N027"/>Cantate</rs> zur Ankunft des Königs), endlich das <hi rendition="#em">Agnus</hi>
-         <lb facs="#facs_1_region_1787807878814_162_tl_28" n="N028"/><hi rendition="#em">Dei</hi> (aus der Cantate „<rs type="bibl">Lobet Gott in seinen Reichen</rs>“).
+         <lb facs="#facs_1_region_1787807878814_162_tl_23" n="N023" break="no"/>nommen ist das <hi rendition="#em">Gratias</hi> der <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs> aus der
+         <lb facs="#facs_1_region_1787807878814_162_tl_24" n="N024"/><rs type="bibl" ref="#hsl_work_id_5626">Cantate</rs> zur <rs type="place" ref="#hsl_place_id_32">Leipzig</rs>er Rathswahl. Mehr oder weniger um
+         <lb facs="#facs_1_region_1787807878814_162_tl_25" n="N025" break="no"/>gearbeitet sind das <hi rendition="#em">Crucifixus</hi> (aus der Cantate „<rs type="bibl" ref="#hsl_work_id_7911">Wei
+         <lb facs="#facs_1_region_1787807878814_162_tl_26" n="N026" break="no"/>nen und Lachen</rs>“), das <hi rendition="#em">Osanna</hi> (aus der <rs type="bibl" ref="#hsl_work_id_6848">Gratulations-
+         <lb facs="#facs_1_region_1787807878814_162_tl_27" n="N027"/>Cantate</rs> zur Ankunft des <rs type="person" ref="#hsl_person_id_10346">König</rs>s), endlich das <hi rendition="#em">Agnus
+         <lb facs="#facs_1_region_1787807878814_162_tl_28" n="N028"/>Dei</hi> (aus der Cantate „<rs type="bibl" ref="#hsl_work_id_7912">Lobet Gott in seinen Reichen</rs>“).
          <lb facs="#facs_1_region_1787807878814_162_tl_29" n="N029"/>Der letzte Satz „<hi rendition="#em">Dona nobis pacem</hi>“ ist eine Wieder
-         <lb facs="#facs_1_region_1787807878814_162_tl_30" n="N030" break="no"/>holung des „Gratias“ in der <rs type="bibl">H-moll-Messe</rs> und des Chors
-         <lb facs="#facs_1_region_1787807878814_162_tl_31" n="N031"/>aus der <rs type="bibl">Rathswahl-Cantate</rs>. Gegenüber gekünstelt ideali
+         <lb facs="#facs_1_region_1787807878814_162_tl_30" n="N030" break="no"/>holung des „Gratias“ in der <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs> und des Chors
+         <lb facs="#facs_1_region_1787807878814_162_tl_31" n="N031"/>aus der <rs type="bibl" ref="#hsl_work_id_5626">Rathswahl-Cantate</rs>. Gegenüber gekünstelt ideali
          <lb facs="#facs_1_region_1787807878814_162_tl_32" n="N032" break="no"/>sirenden Auffassungen dieses Vorganges stimmen wir mit
-         <lb facs="#facs_1_region_1787807878814_162_tl_33" n="N033"/>Julius <hi rendition="#em"><rs type="person">Rietz</rs></hi> überein, der im Vorwort zu der von ihm
-         <lb facs="#facs_1_region_1787807878814_162_tl_34" n="N034"/>redigirten Ausgabe sagt: „Daß <rs type="person">Bach</rs> ein bereits entlehntes
-         <lb facs="#facs_1_region_1787807878814_162_tl_35" n="N035"/>Stück <hi rendition="#em">zweimal</hi> in der <rs type="bibl">H-moll-Messe</rs> verwendete, und zwar
+         <lb facs="#facs_1_region_1787807878814_162_tl_33" n="N033"/>Julius <hi rendition="#em"><rs type="person" ref="#hsl_person_id_237">Rietz</rs></hi> überein, der im Vorwort zu der von ihm
+         <lb facs="#facs_1_region_1787807878814_162_tl_34" n="N034"/>redigirten Ausgabe sagt: „Daß <rs type="person" ref="#hsl_person_id_18">Bach</rs> ein bereits entlehntes
+         <lb facs="#facs_1_region_1787807878814_162_tl_35" n="N035"/>Stück <hi rendition="#em">zweimal</hi> in der <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs> verwendete, und zwar
          <lb facs="#facs_1_region_1787807878814_162_tl_36" n="N036"/>zu Worten, die durchaus <hi rendition="#em">in keiner inneren Beziehung</hi><space quantity="1" unit="char"/>
          <lb facs="#facs_1_region_1787807878814_162_tl_37" n="N037"/>zu einander stehen, das läßt kaum bezweifeln, daß er nur
          <lb facs="#facs_1_region_1787807878814_162_tl_38" n="N038"/>danach trachtete, die Messe durch dieses Verfahren auf die
-         <lb facs="#facs_1_region_1787807878814_162_tl_39" n="N039"/>ihm bequemste Weise zu Erde zu führen.“ <rs type="person">Bach</rs>’s <rs type="bibl">H-moll-Messe</rs><space quantity="1" unit="char"/>
-         <lb facs="#facs_1_region_1787807878814_162_tl_40" n="N040"/>ist somit kein aus Einen Guß und nach Einem vorbestimmten
+         <lb facs="#facs_1_region_1787807878814_162_tl_39" n="N039"/>ihm bequemste Weise zu Erde zu führen.“ <rs type="person" ref="#hsl_person_id_18">Bach</rs>’s <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_1_region_1787807878814_162_tl_40" n="N040"/>ist somit kein aus Einem Guß und nach Einem vorbestimmten
          <lb facs="#facs_1_region_1787807878814_162_tl_42" n="N041"/>Plane entstandenes Ganzes, sondern ein zu verschiedenen Zeiten und
-         <lb facs="#facs_1_region_1787807878814_162_tl_44" n="N042"/>mit Benützung älterer Compaktionen geschaffenes Collectiwerk.
-            </p>
+         <lb facs="#facs_1_region_1787807878814_162_tl_44" n="N042"/>mit Benützung älterer Compositionen geschaffenes Collectivwerk.<space quantity="1" unit="char"/></p>
             <pb facs="#facs_2" n="2" xml:id="img_0002"/>
             <cb n="4"/>
-            <p>
+            <p prev="true">
          <lb facs="#facs_2_region_1787807888278_168_tl_1" n="N001"/>Darauf dürfen wir auch wol unsere Ansicht stützen, daß für
          <lb facs="#facs_2_region_1787807888278_168_tl_2" n="N002"/>eine <hi rendition="#em">vollständige</hi> Aufführung dieses Werkes keine
          <lb facs="#facs_2_region_1787807888278_168_tl_3" n="N003"/>ästhetische Nothwendigkeit spricht. Diese für die Künstler wie
          <lb facs="#facs_2_region_1787807888278_168_tl_4" n="N004"/>für die Hörer gleich anstrengende Vollständigkeit zeigt sich
          <lb facs="#facs_2_region_1787807888278_168_tl_5" n="N005"/>zwar in einem besonderen Ausnahmsfalle, wie das gegen
          <lb facs="#facs_2_region_1787807888278_168_tl_6" n="N006" break="no"/>wärtige Jubiläum, erwünscht — man will doch die berühmte
-         <lb facs="#facs_2_region_1787807888278_168_tl_7" n="N007"/>„<rs type="bibl">Hohe Messe</rs>“ einmal ganz gegeben, ganz gehört haben —
+         <lb facs="#facs_2_region_1787807888278_168_tl_7" n="N007"/>„<rs type="bibl" ref="#hsl_work_id_723">Hohe Messe</rs>“ einmal ganz gegeben, ganz gehört haben —
          <lb facs="#facs_2_region_1787807888278_168_tl_8" n="N008"/>in Hinkunft jedoch wird man für den verständnißvollen
          <lb facs="#facs_2_region_1787807888278_168_tl_9" n="N009"/>Genuß der Hörer besser sorgen durch Aufführung einzelner
          <lb facs="#facs_2_region_1787807888278_168_tl_10" n="N010"/>Sätze, vor Allem der unvergleichlichen Chöre. Dauert doch
          <lb facs="#facs_2_region_1787807888278_168_tl_11" n="N011"/>das <hi rendition="#em">Kyrie</hi> allein so lange, wie eine mäßig große Kirchen
-         <lb facs="#facs_2_region_1787807888278_168_tl_12" n="N012" break="no"/>cantate. <rs type="person">Bach</rs> selbst hat auch in <rs type="place">Leipzig</rs> niemals die <rs type="bibl">H-moll-
+         <lb facs="#facs_2_region_1787807888278_168_tl_12" n="N012" break="no"/>cantate. <rs type="person" ref="#hsl_person_id_18">Bach</rs> selbst hat auch in <rs type="place" ref="#hsl_place_id_32">Leipzig</rs> niemals die <rs type="bibl" ref="#hsl_work_id_723">H-moll-
          <lb facs="#facs_2_region_1787807888278_168_tl_13" n="N013"/>Messe</rs> als Ganzes aufgeführt, sondern nur stückweise in der
          <lb facs="#facs_2_region_1787807888278_168_tl_15" n="N014"/>Thomas- und Nicolai-Kirche. Wie? wird mancher Leser
          <lb facs="#facs_2_region_1787807888278_168_tl_16" n="N015"/>fragen, katholische Messen oder Messentheile mit lateinischem
          <lb facs="#facs_2_region_1787807888278_168_tl_18" n="N016"/>Text in protestantischen Kirchen? Gehört denn nicht zu den
-         <lb facs="#facs_2_region_1787807888278_168_tl_19" n="N017"/>einschneidendsten Grundsätzen von <rs type="person">Luther</rs>’s Reformation die
+         <lb facs="#facs_2_region_1787807888278_168_tl_19" n="N017"/>einschneidendsten Grundsätzen von <rs type="person" ref="#hsl_person_id_169">Luther</rs>’s Reformation die
          <lb facs="#facs_2_region_1787807888278_168_tl_20" n="N018"/>Abschaffung der Messe und des Lateinischen zu Gunsten der
-         <lb facs="#facs_2_region_1787807888278_168_tl_21" n="N019"/><rs type="place">deutsch</rs>en Muttersprache? Dennoch bestand noch zu <rs type="person">Bach</rs>’s
-         <lb facs="#facs_2_region_1787807888278_168_tl_22" n="N020"/>Zeit in dem Leipziger protestantischen Gottesdienste jene
+         <lb facs="#facs_2_region_1787807888278_168_tl_21" n="N019"/><rs type="place" ref="#hsl_place_id_14">deutsch</rs>en Muttersprache? Dennoch bestand noch zu <rs type="person" ref="#hsl_person_id_18">Bach</rs>’s
+         <lb facs="#facs_2_region_1787807888278_168_tl_22" n="N020"/>Zeit in dem <rs type="place" ref="#hsl_place_id_32">Leipzig</rs>er protestantischen Gottesdienste jene
          <lb facs="#facs_2_region_1787807888278_168_tl_23" n="N021"/>Praxis und zwar übereinstimmend mit einem Ausspruche
-         <lb facs="#facs_2_region_1787807888278_168_tl_24" n="N022"/>von <rs type="person">Luther</rs> selbst. In seiner Schrift über „Die Weyhe der
-         <lb facs="#facs_2_region_1787807888278_168_tl_25" n="N023"/>Meß und die genyssung des hochwürdigen Sacraments“
-         <lb facs="#facs_2_region_1787807888278_168_tl_26" n="N024"/>(1524 zu <rs type="place">Wittenberg</rs> gedruckt) hatte <rs type="person">Luther</rs> ausgesprochen,
-         <lb facs="#facs_2_region_1787807888278_168_tl_27" n="N025"/>daß die gereinigte Kirche sich im Kyrie und in dem <rs type="place">Engli
+         <lb facs="#facs_2_region_1787807888278_168_tl_24" n="N022"/>von <rs type="person" ref="#hsl_person_id_169">Luther</rs> selbst. In seiner Schrift über „<rs type="bibl" ref="#hsl_work_id_7910">Die Weyhe der
+         <lb facs="#facs_2_region_1787807888278_168_tl_25" n="N023"/>Meß und die genyssung des hochwürdigen Sacraments</rs>“
+         <lb facs="#facs_2_region_1787807888278_168_tl_26" n="N024"/>(<date>1524</date> zu <rs type="place" ref="#hsl_place_id_725">Wittenberg</rs> gedruckt) hatte <rs type="person" ref="#hsl_person_id_169">Luther</rs> ausgesprochen,
+         <lb facs="#facs_2_region_1787807888278_168_tl_27" n="N025"/>daß die gereinigte Kirche sich im Kyrie und in dem <rs type="place" ref="#hsl_place_id_17">Engli
          <lb facs="#facs_2_region_1787807888278_168_tl_28" n="N026" break="no"/>sch</rs>en Psalm (dem Gloria) dem Gebrauche der alten Kirche
          <lb facs="#facs_2_region_1787807888278_168_tl_29" n="N027"/>anschließen solle, während er die Idee des Opfers und den
          <lb facs="#facs_2_region_1787807888278_168_tl_30" n="N028"/>Meß-Canon als schriftwidrig verbannte. Demgemäß finden
          <lb facs="#facs_2_region_1787807888278_168_tl_31" n="N029"/>wir auch in der liturgischen Einrichtung der St. Nicolai-
-         <lb facs="#facs_2_region_1787807888278_168_tl_32" n="N030"/>und der St. Thomas-Kirche in <rs type="place">Leipzig</rs> das <hi rendition="#em">Kyrie</hi> und
+         <lb facs="#facs_2_region_1787807888278_168_tl_32" n="N030"/>und der St. Thomas-Kirche in <rs type="place" ref="#hsl_place_id_32">Leipzig</rs> das <hi rendition="#em">Kyrie</hi> und
          <lb facs="#facs_2_region_1787807888278_168_tl_33" n="N031"/><hi rendition="#em">Gloria</hi> mit der Bemerkung aufgeführt: „Wenn Musik
-         <lb facs="#facs_2_region_1787807888278_168_tl_34" n="N032"/>ist, wird musicirt.“ Für den Leipziger protestantischen
-         <lb facs="#facs_2_region_1787807888278_168_tl_35" n="N033"/>Gottesdienst waren die „kurzen Messen“ <rs type="person">Bach</rs>’s be
+         <lb facs="#facs_2_region_1787807888278_168_tl_34" n="N032"/>ist, wird musicirt.“ Für den <rs type="place" ref="#hsl_place_id_32">Leipzig</rs>er protestantischen
+         <lb facs="#facs_2_region_1787807888278_168_tl_35" n="N033"/>Gottesdienst waren die „kurzen Messen“ <rs type="person" ref="#hsl_person_id_18">Bach</rs>’s be
          <lb facs="#facs_2_region_1787807888278_168_tl_36" n="N034" break="no"/>stimmt, die blos aus Kyrie und Gloria bestehen und
          <lb facs="#facs_2_region_1787807888278_168_tl_37" n="N035"/>zum großen Theile gleichfalls aus älteren Kirchen
-         <lb facs="#facs_2_region_1787807888278_168_tl_38" n="N036" break="no"/>cantaten <rs type="person">Bach</rs>’s zusammengestellt sind. Dergleichen Wieder
+         <lb facs="#facs_2_region_1787807888278_168_tl_38" n="N036" break="no"/>cantaten <rs type="person" ref="#hsl_person_id_18">Bach</rs>’s zusammengestellt sind. Dergleichen Wieder
          <lb facs="#facs_2_region_1787807888278_168_tl_39" n="N037" break="no"/>benützung ein und desselben Tonstückes für verschiedene oft
          <lb facs="#facs_2_region_1787807888278_168_tl_40" n="N038"/>recht heterogene Gelegenheiten war zu jener Zeit, deren
          <lb facs="#facs_2_region_1787807888278_168_tl_41" n="N039"/>Kunstübung noch mehr vom Handwerk an sich hatte, als die
-         <lb facs="#facs_2_region_1787807888278_168_tl_42" n="N040"/>unsere gang und gäbe. Selbst Meister wie <rs type="person">Händel</rs>, <rs type="person">Bach</rs>,
-            </p>
+         <lb facs="#facs_2_region_1787807888278_168_tl_42" n="N040"/>unsere, gang und gäbe. Selbst Meister wie <rs type="person" ref="#hsl_person_id_108">Händel</rs>, <rs type="person" ref="#hsl_person_id_18">Bach</rs>,<space quantity="1" unit="char"/></p>
             <cb n="5"/>
-            <p>
-         <lb facs="#facs_2_region_1787807893727_171_tl_1" n="N001"/><rs type="person">Gluck</rs> hielten sich ihren Reichthum gleichsam jederzeit dis
+            <p prev="true">
+         <lb facs="#facs_2_region_1787807893727_171_tl_1" n="N001"/><rs type="person" ref="#hsl_person_id_99">Gluck</rs> hielten sich ihren Reichthum gleichsam jederzeit dis
          <lb facs="#facs_2_region_1787807893727_171_tl_2" n="N002" break="no"/>ponibel und nahmen aus älteren Werken, was ihnen für ein
          <lb facs="#facs_2_region_1787807893727_171_tl_3" n="N003"/>neues gut verwendbar erschien. Ohne diese liberale Praxis
          <lb facs="#facs_2_region_1787807893727_171_tl_4" n="N004"/>wäre übrigens die ungeheuere Fruchtbarkeit unserer älteren
@@ -1217,14 +1220,14 @@
          <lb facs="#facs_2_region_1787807893727_171_tl_11" n="N011"/>charakterisirenden Tonsprache der neueren Meister, welche ein
          <lb facs="#facs_2_region_1787807893727_171_tl_12" n="N012"/>beliebiges Vertauschen von Text und Musik viel seltener er
          <lb facs="#facs_2_region_1787807893727_171_tl_13" n="N013" break="no"/>möglicht, geht Hand in Hand eine gesteigerte Empfindlichkeit
-         <lb facs="#facs_2_region_1787807893727_171_tl_14" n="N014"/>des musikkundigen Publicums in <rs type="place">Deutschland</rs>. Es würde sich
+         <lb facs="#facs_2_region_1787807893727_171_tl_14" n="N014"/>des musikkundigen Publicums in <rs type="place" ref="#hsl_place_id_14">Deutschland</rs>. Es würde sich
          <lb facs="#facs_2_region_1787807893727_171_tl_15" n="N015"/>heute schwerlich gefallen lassen, daß ein Tondichter denselben
          <lb facs="#facs_2_region_1787807893727_171_tl_16" n="N016"/>Symphoniensatz, dasselbe Duett oder Terzett in zwei bis
-         <lb facs="#facs_2_region_1787807893727_171_tl_17" n="N017"/>drei verschiedenen Werken nochmals anbringe. L. <hi rendition="#em"><rs type="person">Ehlert</rs></hi><space quantity="1" unit="char"/>
-         <lb facs="#facs_2_region_1787807893727_171_tl_18" n="N018"/>macht über diesen „dunklen Punkt“ bei <rs type="person">Bach</rs> und <rs type="person">Händel</rs><space quantity="1" unit="char"/>
-         <lb facs="#facs_2_region_1787807893727_171_tl_19" n="N019"/>gegen die „geistreichen Ausflüchte“ <rs type="person">Spitta</rs>’s und <rs type="person">Chrysander</rs>’s
+         <lb facs="#facs_2_region_1787807893727_171_tl_17" n="N017"/>drei verschiedenen Werken nochmals anbringe. L. <hi rendition="#em"><rs type="person" ref="#hsl_person_id_1846">Ehlert</rs></hi><space quantity="1" unit="char"/>
+         <lb facs="#facs_2_region_1787807893727_171_tl_18" n="N018"/>macht über diesen „dunklen Punkt“ bei <rs type="person" ref="#hsl_person_id_18">Bach</rs> und <rs type="person" ref="#hsl_person_id_108">Händel</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_2_region_1787807893727_171_tl_19" n="N019"/>gegen die „geistreichen Ausflüchte“ <rs type="person" ref="#hsl_person_id_825">Spitta</rs>’s und <rs type="person" ref="#hsl_person_id_1444">Chrysander</rs>’s
          <lb facs="#facs_2_region_1787807893727_171_tl_20" n="N020"/>folgende hübsche Bemerkung: „Wenn man in der ersten
-         <lb facs="#facs_2_region_1787807893727_171_tl_21" n="N021"/>Alt-Arie des <rs type="person">Bach</rs>’schen <rs type="bibl">Weihnachts-Oratorium</rs>s sich an den
+         <lb facs="#facs_2_region_1787807893727_171_tl_21" n="N021"/>Alt-Arie des <rs type="person" ref="#hsl_person_id_18">Bach</rs>’schen <rs type="bibl" ref="#hsl_work_id_483">Weihnachts-Oratorium</rs>s sich an den
          <lb facs="#facs_2_region_1787807893727_171_tl_22" n="N022"/>süßen Wendungen erfreut, welche dem Ausrufe „Den
          <lb facs="#facs_2_region_1787807893727_171_tl_23" n="N023"/>Schönsten!“ „Den Liebsten!“ gelten, und man erfährt
          <lb facs="#facs_2_region_1787807893727_171_tl_24" n="N024"/>nacher, daß sie ursprünglich auf die Worte „ich will nicht“,
@@ -1238,63 +1241,63 @@
          <lb facs="#facs_2_region_1787807893727_171_tl_32" n="N032"/>bei sich selbst, unbekümmert darum, welchem Zwecke das Ge
          <lb facs="#facs_2_region_1787807893727_171_tl_33" n="N033" break="no"/>raubte einst gedient, ist mit der Vorstellung einer höchsten
          <lb facs="#facs_2_region_1787807893727_171_tl_34" n="N034"/>Künstlerschaft schwer verträglich. Der höhere Begriff eines
-         <lb facs="#facs_2_region_1787807893727_171_tl_35" n="N035"/>Uebertragungsverbotes ist offenbar weder <rs type="person">Bach</rs> noch <rs type="person">Händel</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_2_region_1787807893727_171_tl_35" n="N035"/>Uebertragungsverbotes ist offenbar weder <rs type="person" ref="#hsl_person_id_18">Bach</rs> noch <rs type="person" ref="#hsl_person_id_108">Händel</rs><space quantity="1" unit="char"/>
          <lb facs="#facs_2_region_1787807893727_171_tl_36" n="N036"/>klar gewesen. Was der gemeine Verstand hiebei nicht ver
          <lb facs="#facs_2_region_1787807893727_171_tl_37" n="N037" break="no"/>steht, ist, wie man so reich sein kann und nicht noch einige
          <lb facs="#facs_2_region_1787807893727_171_tl_38" n="N038"/>Talente reicher!“
-         <lb facs="#facs_2_region_1787807893727_171_tl_39" n="N039"/>Der Styl von <rs type="person">Bach</rs>’s <rs type="bibl">H-moll-Messe</rs> ist vollkommen
-         <lb facs="#facs_2_region_1787807893727_171_tl_40" n="N040"/>der seiner protestantischen Kirchencantaten: er unterscheidet
-            </p>
+            </p><p>
+         <lb facs="#facs_2_region_1787807893727_171_tl_39" n="N039"/>Der Styl von <rs type="person" ref="#hsl_person_id_18">Bach</rs>’s <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs> ist vollkommen
+         <lb facs="#facs_2_region_1787807893727_171_tl_40" n="N040"/>der seiner protestantischen Kirchencantaten: er unterscheidet<space quantity="1" unit="char"/></p>
             <cb n="6"/>
-            <p>
+            <p prev="true">
          <lb facs="#facs_2_region_1787807899479_174_tl_1" n="N001"/>sich von diesen nur durch die Abwesenheit des in der Messe un
          <lb facs="#facs_2_region_1787807899479_174_tl_2" n="N002" break="no"/>zulässigen <hi rendition="#em">Recitativs</hi> und des <hi rendition="#em">Chorals</hi>, also durch
          <lb facs="#facs_2_region_1787807899479_174_tl_3" n="N003"/>negative Eigenschaften. Es fehlt nicht an Schwärmern, welche
-         <lb facs="#facs_2_region_1787807899479_174_tl_4" n="N004"/>den specifisch katholischen Weihrauchduft auch in dieser „<rs type="bibl">Hohen
-         <lb facs="#facs_2_region_1787807899479_174_tl_5" n="N005"/>Messe</rs>“ wittern; in Wahrheit ist sie recht eigentlich eine <rs type="place">deutsch</rs>-
+         <lb facs="#facs_2_region_1787807899479_174_tl_4" n="N004"/>den specifisch katholischen Weihrauchduft auch in dieser „<rs type="bibl" ref="#hsl_work_id_723">Hohen
+         <lb facs="#facs_2_region_1787807899479_174_tl_5" n="N005"/>Messe</rs>“ wittern; in Wahrheit ist sie recht eigentlich eine <rs type="place" ref="#hsl_place_id_14">deutsch</rs>-
          <lb facs="#facs_2_region_1787807899479_174_tl_6" n="N006"/>protestantische Musik zu einem lateinisch-katholischen Text.
          <lb facs="#facs_2_region_1787807899479_174_tl_7" n="N007"/>An ihrer musikalischen Größe und Schönheit ändert dies
          <lb facs="#facs_2_region_1787807899479_174_tl_8" n="N008"/>nichts. Ja, es würde uns sogar das Bild des ehrenfesten
          <lb facs="#facs_2_region_1787807899479_174_tl_9" n="N009"/>Thomas-Cantors trüben, sähen wir ihn mit chamäleongleicher
          <lb facs="#facs_2_region_1787807899479_174_tl_10" n="N010"/>Verwandlungskunst beliebig die Farbe einer andern Con
          <lb facs="#facs_2_region_1787807899479_174_tl_11" n="N011" break="no"/>fession annehmen, die der seinen polemisch gegenüberstand.
-         <lb facs="#facs_2_region_1787807899479_174_tl_12" n="N012"/><hi rendition="#em"><rs type="person">Spitta</rs></hi> selbst preist die <rs type="bibl">H-moll-Messe</rs> mit der Versiche
+         <lb facs="#facs_2_region_1787807899479_174_tl_12" n="N012"/><hi rendition="#em"><rs type="person" ref="#hsl_person_id_825">Spitta</rs></hi> selbst preist die <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs> mit der Versiche
          <lb facs="#facs_2_region_1787807899479_174_tl_13" n="N013" break="no"/>rung, es gebe „kein Werk, das dem echten <hi rendition="#em">protestanti
-         <lb facs="#facs_2_region_1787807899479_174_tl_14" n="N014" break="no"/>chen Geiste</hi> mehr Genüge thäte“. An der Richtigkeit
+         <lb facs="#facs_2_region_1787807899479_174_tl_14" n="N014" break="no"/>schen Geiste</hi> mehr Genüge thäte“. An der Richtigkeit
          <lb facs="#facs_2_region_1787807899479_174_tl_15" n="N015"/>dieses Ausspruchs haben wir nicht zu zweifeln; ob er jedoch
          <lb facs="#facs_2_region_1787807899479_174_tl_16" n="N016"/>ein entscheidendes Lob für eine katholische Messe bedeute,
          <lb facs="#facs_2_region_1787807899479_174_tl_17" n="N017"/>bleibe hier unerörtert. Desgleichen das Urtheil des be
-         <lb facs="#facs_2_region_1787807899479_174_tl_18" n="N018" break="no"/>rühmten <rs type="person">Bach</rs>-Biographen, es sei bei <hi rendition="#em"><rs type="person">Spohr</rs></hi> und
-         <lb facs="#facs_2_region_1787807899479_174_tl_19" n="N019"/><hi rendition="#em"><rs type="person">Schumann</rs></hi> „großentheils nur ein antiquarisch-
+         <lb facs="#facs_2_region_1787807899479_174_tl_18" n="N018" break="no"/>rühmten <rs type="person" ref="#hsl_person_id_18">Bach</rs>-Biographen, es sei bei <hi rendition="#em"><rs type="person" ref="#hsl_person_id_293">Spohr</rs></hi> und
+         <lb facs="#facs_2_region_1787807899479_174_tl_19" n="N019"/><hi rendition="#em"><rs type="person" ref="#hsl_person_id_282">Schumann</rs></hi> „großentheils nur ein antiquarisch-
          <lb facs="#facs_2_region_1787807899479_174_tl_20" n="N020"/>romantischer Reiz“ gewesen, was sie zur Composition
          <lb facs="#facs_2_region_1787807899479_174_tl_21" n="N021"/>einer Messe gelockt hat, während das gleiche Unternehmen
-         <lb facs="#facs_2_region_1787807899479_174_tl_22" n="N022"/><rs type="person">Bach</rs>’s „am überzeugendsten die Tiefe seines kirchlich-christ
+         <lb facs="#facs_2_region_1787807899479_174_tl_22" n="N022"/><rs type="person" ref="#hsl_person_id_18">Bach</rs>’s „am überzeugendsten die Tiefe seines kirchlich-christ
          <lb facs="#facs_2_region_1787807899479_174_tl_23" n="N023" break="no"/>lichen Empfindens erweist“, „ja das unzweifelhafte Wieder
          <lb facs="#facs_2_region_1787807899479_174_tl_24" n="N024" break="no"/>erscheinen von Anschauungen des Urchristenthums“. Diese
-         <lb facs="#facs_2_region_1787807899479_174_tl_25" n="N025"/>hochgegriffene Absicht, mit der <rs type="bibl">H-moll-Messe</rs> einen <hi rendition="#em">über</hi><space quantity="1" unit="char"/>
+         <lb facs="#facs_2_region_1787807899479_174_tl_25" n="N025"/>hochgegriffene Absicht, mit der <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs> einen <hi rendition="#em">über</hi><space quantity="1" unit="char"/>
          <lb facs="#facs_2_region_1787807899479_174_tl_26" n="N026"/>beiden Confessionen stehenden Glauben zu bekennen und zu
-         <lb facs="#facs_2_region_1787807899479_174_tl_27" n="N027"/>feiern, dürfte dem streng protestantischen <hi rendition="#em"><rs type="person">Bach</rs></hi> doch mehr
+         <lb facs="#facs_2_region_1787807899479_174_tl_27" n="N027"/>feiern, dürfte dem streng protestantischen <hi rendition="#em"><rs type="person" ref="#hsl_person_id_18">Bach</rs></hi> doch mehr
          <lb facs="#facs_2_region_1787807899479_174_tl_28" n="N028"/>angedichtet als nachgewiesen sein. Von innerem religiösen
          <lb facs="#facs_2_region_1787807899479_174_tl_29" n="N029"/>Bedürfnisse ist er zur <hi rendition="#em">katholischen</hi> Messe wol ebenso
-         <lb facs="#facs_2_region_1787807899479_174_tl_30" n="N030" break="no"/>wenig gedrängt worden, als die Protestanten <rs type="person">Spohr</rs> und
-         <lb facs="#facs_2_region_1787807899479_174_tl_31" n="N031"/><rs type="person">Schumann</rs>. In <hi rendition="#em">diesem</hi> Sinne standen alle Drei der katho
+         <lb facs="#facs_2_region_1787807899479_174_tl_30" n="N030" break="no"/>wenig gedrängt worden, als die Protestanten <rs type="person" ref="#hsl_person_id_293">Spohr</rs> und
+         <lb facs="#facs_2_region_1787807899479_174_tl_31" n="N031"/><rs type="person" ref="#hsl_person_id_282">Schumann</rs>. In <hi rendition="#em">diesem</hi> Sinne standen alle Drei der katho
          <lb facs="#facs_2_region_1787807899479_174_tl_32" n="N032" break="no"/>lischen Messe mehr oder minder fremd gegenüber. Von dem
          <lb facs="#facs_2_region_1787807899479_174_tl_33" n="N033"/><hi rendition="#em">musikalischen</hi> Reize des lateinischen Meßtextes mit
          <lb facs="#facs_2_region_1787807899479_174_tl_34" n="N034"/>seiner reichen Empfindungswelt waren sie als Künstler auf
-         <lb facs="#facs_2_region_1787807899479_174_tl_35" n="N035"/>das religiöse Nachbargebiet gezogen worden; <hi rendition="#em"><rs type="person">Bach</rs></hi> obendrein,
+         <lb facs="#facs_2_region_1787807899479_174_tl_35" n="N035"/>das religiöse Nachbargebiet gezogen worden; <hi rendition="#em"><rs type="person" ref="#hsl_person_id_18">Bach</rs></hi> obendrein,
          <lb facs="#facs_2_region_1787807899479_174_tl_36" n="N036"/>wie wir gesehen, durch wichtige persönliche Rücksichten. Der
-         <lb facs="#facs_2_region_1787807899479_174_tl_37" n="N037"/>Unterschied ist, mit schlichten Worten ausgedrückt: <rs type="person">Spohr</rs><space quantity="1" unit="char"/>
-         <lb facs="#facs_2_region_1787807899479_174_tl_38" n="N038"/>und <rs type="person">Schumann</rs> haben, ihrer Individualität und dem ver
+         <lb facs="#facs_2_region_1787807899479_174_tl_37" n="N037"/>Unterschied ist, mit schlichten Worten ausgedrückt: <rs type="person" ref="#hsl_person_id_293">Spohr</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_2_region_1787807899479_174_tl_38" n="N038"/>und <rs type="person" ref="#hsl_person_id_282">Schumann</rs> haben, ihrer Individualität und dem ver
          <lb facs="#facs_2_region_1787807899479_174_tl_39" n="N039" break="no"/>änderten Zeitgeiste entsprechend, dem Meßtexte eine romantisch
-         <lb facs="#facs_2_region_1787807899479_174_tl_40" n="N040"/>und sentimental angehauchte Musik unterlegt, <rs type="person">Bach</rs> hingegen
-            </p>
+         <lb facs="#facs_2_region_1787807899479_174_tl_40" n="N040"/>und sentimental angehauchte Musik unterlegt, <rs type="person" ref="#hsl_person_id_18">Bach</rs> hingegen<space quantity="1" unit="char"/></p>
             <pb facs="#facs_3" n="3" xml:id="img_0003"/>
             <cb n="7"/>
             <p>
          <lb facs="#facs_3_region_1787807913310_180_tl_1" n="N001"/>mit unendlich überlegener Kunst eine strenge, gewaltige —
-         <lb facs="#facs_3_region_1787807913310_180_tl_2" n="N002"/><hi rendition="#em"><rs type="person">Bach</rs></hi>’sche.
-         <lb facs="#facs_3_region_1787807913310_180_tl_3" n="N003"/>Was die Form der <rs type="bibl">H-moll-Messe</rs> betrifft, so zeigt sie
-         <lb facs="#facs_3_region_1787807913310_180_tl_4" n="N004"/>schon äußerlich die größten Dimensionen. <rs type="person">Bach</rs> zerlegt die
+         <lb facs="#facs_3_region_1787807913310_180_tl_2" n="N002"/><hi rendition="#em"><rs type="person" ref="#hsl_person_id_18">Bach</rs></hi>’sche.
+            </p><p>
+         <lb facs="#facs_3_region_1787807913310_180_tl_3" n="N003"/>Was die Form der <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs> betrifft, so zeigt sie
+         <lb facs="#facs_3_region_1787807913310_180_tl_4" n="N004"/>schon äußerlich die größten Dimensionen. <rs type="person" ref="#hsl_person_id_18">Bach</rs> zerlegt die
          <lb facs="#facs_3_region_1787807913310_180_tl_5" n="N005"/>bekannten Abschnitte der Messe in viele selbstständige Musik
          <lb facs="#facs_3_region_1787807913310_180_tl_6" n="N006" break="no"/>stücke; es sind deren nicht weniger als sechsundzwanzig,
          <lb facs="#facs_3_region_1787807913310_180_tl_7" n="N007"/>worunter sechs <hi rendition="#em">Arien</hi> und drei <hi rendition="#em">Duette</hi>. Die übrigen sieb
@@ -1304,33 +1307,33 @@
          <lb facs="#facs_3_region_1787807913310_180_tl_11" n="N011"/>wie gleich der erste fugirte im Kyrie, dessen Thema zu den
          <lb facs="#facs_3_region_1787807913310_180_tl_12" n="N012"/>merkwürdigsten Erfindungen und dessen Durchführung zu den
          <lb facs="#facs_3_region_1787807913310_180_tl_13" n="N013"/>Höhepunkten contrapunktischer Kunst gehört, stehen obenan
-         <lb facs="#facs_3_region_1787807913310_180_tl_14" n="N014"/>unter den Wunderwerken <rs type="person">Bach</rs>’s. Doch wir dürfen uns nicht
-         <lb facs="#facs_3_region_1787807913310_180_tl_15" n="N015"/>weiter hineinlocken lassen in die Einzelheiten der <rs type="bibl">H-moll-Messe</rs>.
+         <lb facs="#facs_3_region_1787807913310_180_tl_14" n="N014"/>unter den Wunderwerken <rs type="person" ref="#hsl_person_id_18">Bach</rs>’s. Doch wir dürfen uns nicht
+         <lb facs="#facs_3_region_1787807913310_180_tl_15" n="N015"/>weiter hineinlocken lassen in die Einzelheiten der <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs>.
          <lb facs="#facs_3_region_1787807913310_180_tl_16" n="N016"/>Die Analyse kann nicht Aufgabe eines einfachen Vor
          <lb facs="#facs_3_region_1787807913310_180_tl_17" n="N017" break="no"/>berichtes sein.
+            </p><p>
          <lb facs="#facs_3_region_1787807913310_180_tl_18" n="N018"/>Nur ein für uns Oesterreicher interessantes biographisches
-         <lb facs="#facs_3_region_1787807913310_180_tl_19" n="N019"/>Moment sei hier schließlich noch berührt, durch welches <rs type="person">Bach</rs><space quantity="1" unit="char"/>
-         <lb facs="#facs_3_region_1787807913310_180_tl_20" n="N020"/>und speciell seine <rs type="bibl">H-moll-Messe</rs> mit den musikalischen Be
-         <lb facs="#facs_3_region_1787807913310_180_tl_21" n="N021" break="no"/>strebungen in <rs type="place">Oesterreich</rs> zusammenhängt. <hi rendition="#em"><rs type="person">Bach</rs></hi>, der erst
-         <lb facs="#facs_3_region_1787807913310_180_tl_22" n="N022"/>hundert Jahre nach seinem Tode in <rs type="place">Oesterreich</rs> bekannt zu
-         <lb facs="#facs_3_region_1787807913310_180_tl_23" n="N023"/>werden begann, hatte doch schon bei Lebzeiten musikalisch
-         <lb facs="#facs_3_region_1787807913310_180_tl_24" n="N024"/>Beziehungen zu einem <rs type="place">österreichisch</rs>en Cavalier: dem Grafen
-         <lb facs="#facs_3_region_1787807913310_180_tl_25" n="N025"/>Franz Anton <hi rendition="#em"><rs type="person">v. Sporck</rs></hi>, geboren 1662, gestorben 1738
-         <lb facs="#facs_3_region_1787807913310_180_tl_26" n="N026"/>auf seiner Herrschaft zu <rs type="place">Lissa</rs> in <rs type="place">Böhmen</rs>. Ihm hatte <rs type="person">Bach</rs><space quantity="1" unit="char"/>
-         <lb facs="#facs_3_region_1787807913310_180_tl_27" n="N027"/>das Sanctus der <rs type="bibl">H-moll-Messe</rs> zugeschickt. Es ist derselbe
-         <lb facs="#facs_3_region_1787807913310_180_tl_28" n="N028"/>Graf <hi rendition="#em"><rs type="person">Sporck</rs></hi>, den die Geschichtsschreiber seiner Heimat als
+         <lb facs="#facs_3_region_1787807913310_180_tl_19" n="N019"/>Moment sei hier schließlich noch berührt, durch welches <rs type="person" ref="#hsl_person_id_18">Bach</rs><space quantity="1" unit="char"/>
+         <lb facs="#facs_3_region_1787807913310_180_tl_20" n="N020"/>und speciell seine <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs> mit den musikalischen Be
+         <lb facs="#facs_3_region_1787807913310_180_tl_21" n="N021" break="no"/>strebungen in <rs type="place" ref="#hsl_place_id_43">Oesterreich</rs> zusammenhängt. <hi rendition="#em"><rs type="person" ref="#hsl_person_id_18">Bach</rs></hi>, der erst
+         <lb facs="#facs_3_region_1787807913310_180_tl_22" n="N022"/>hundert Jahre nach seinem Tode in <rs type="place" ref="#hsl_place_id_43">Oesterreich</rs> bekannt zu
+         <lb facs="#facs_3_region_1787807913310_180_tl_23" n="N023"/>werden begann, hatte doch schon bei Lebzeiten musikalische
+         <lb facs="#facs_3_region_1787807913310_180_tl_24" n="N024"/>Beziehungen zu einem <rs type="place" ref="#hsl_place_id_43">österreichisch</rs>en Cavalier: dem Grafen
+         <lb facs="#facs_3_region_1787807913310_180_tl_25" n="N025"/>Franz Anton v. <hi rendition="#em"><rs type="person" ref="#hsl_person_id_944">Sporck</rs></hi>, geboren <date>1662</date>, gestorben <date>1738</date><space quantity="1" unit="char"/>
+         <lb facs="#facs_3_region_1787807913310_180_tl_27" n="N027"/>das Sanctus der <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs> zugeschickt. Es ist derselbe
+         <lb facs="#facs_3_region_1787807913310_180_tl_28" n="N028"/>Graf <hi rendition="#em"><rs type="person" ref="#hsl_person_id_944">Sporck</rs></hi>, den die Geschichtsschreiber seiner Heimat als
          <lb facs="#facs_3_region_1787807913310_180_tl_29" n="N029"/>einen der gebildetsten, freisinnigsten Männer, insbesondere als
          <lb facs="#facs_3_region_1787807913310_180_tl_30" n="N030"/>einen großmüthigen Förderer der Musik preisen. Er ließ
-         <lb facs="#facs_3_region_1787807913310_180_tl_31" n="N031"/><rs type="place">böhmisch</rs>e Musiker von Talent in <rs type="place">Italien</rs> ausbilden und war
-         <lb facs="#facs_3_region_1787807913310_180_tl_32" n="N032"/>der Erste, welcher die <rs type="place">italienisch</rs>e Oper nach <rs type="place">Böhmen</rs> zog.
-         <lb facs="#facs_3_region_1787807913310_180_tl_33" n="N033"/>Als in <rs type="place">Frankreich</rs> das Waldhorn erfunden war, ließ er zwei
+         <lb facs="#facs_3_region_1787807913310_180_tl_31" n="N031"/><rs type="place" ref="#hsl_place_id_1">böhmisch</rs>e Musiker von Talent in <rs type="place" ref="#hsl_place_id_28">Italien</rs> ausbilden und war
+         <lb facs="#facs_3_region_1787807913310_180_tl_32" n="N032"/>der Erste, welcher die <rs type="place" ref="#hsl_place_id_28">italienisch</rs>e Oper nach <rs type="place" ref="#hsl_place_id_1">Böhmen</rs> zog.
+         <lb facs="#facs_3_region_1787807913310_180_tl_33" n="N033"/>Als in <rs type="place" ref="#hsl_place_id_21">Frankreich</rs> das Waldhorn erfunden war, ließ er zwei
          <lb facs="#facs_3_region_1787807913310_180_tl_34" n="N034"/>seiner Diener die neue Kunst erlernen und verpflanzte die
-         <lb facs="#facs_3_region_1787807913310_180_tl_35" n="N035" break="no"/>selbe so nach <rs type="place">Deutschland</rs>. Graf <rs type="person">Sporck</rs>, der Beziehungen zu
-         <lb facs="#facs_3_region_1787807913310_180_tl_36" n="N036"/>den Künstlern und Gelehrten <rs type="place">Leipzig</rs>s unterhielt, ist ohne
-         <lb facs="#facs_3_region_1787807913310_180_tl_37" n="N037"/>Zweifel in <rs type="place">Oesterreich</rs> der erste Mensch gewesen, der von
-         <lb facs="#facs_3_region_1787807913310_180_tl_38" n="N038"/><rs type="person">Bach</rs>’s <rs type="bibl">H-moll-Messe</rs> theilweise Kenntniß hatte. Anderthalb
+         <lb facs="#facs_3_region_1787807913310_180_tl_35" n="N035" break="no"/>selbe so nach <rs type="place" ref="#hsl_place_id_14">Deutschland</rs>. Graf <rs type="person" ref="#hsl_person_id_944">Sporck</rs>, der Beziehungen zu
+         <lb facs="#facs_3_region_1787807913310_180_tl_36" n="N036"/>den Künstlern und Gelehrten <rs type="place" ref="#hsl_place_id_32">Leipzig</rs>s unterhielt, ist ohne
+         <lb facs="#facs_3_region_1787807913310_180_tl_37" n="N037"/>Zweifel in <rs type="place" ref="#hsl_place_id_43">Oesterreich</rs> der erste Mensch gewesen, der von
+         <lb facs="#facs_3_region_1787807913310_180_tl_38" n="N038"/><rs type="person" ref="#hsl_person_id_18">Bach</rs>’s <rs type="bibl" ref="#hsl_work_id_723">H-moll-Messe</rs> theilweise Kenntniß hatte. Anderthalb
          <lb facs="#facs_3_line_1790682214505_677" n="N039"/>Jahrhunderte mußten verfließen, bevor uns <hi rendition="#em">Anderen</hi> — in
-         <lb facs="#facs_3_line_1790682218339_680" n="N040"/>der bevorstehenden Wiener Aufführung — der Genuß des
+         <lb facs="#facs_3_line_1790682218339_680" n="N040"/>der bevorstehenden <rs type="place" ref="#hsl_place_id_55">Wien</rs>er Aufführung — der Genuß des
          <lb facs="#facs_3_line_1790682220620_683" n="N041"/>ganzen Werkes zu Theil werden sollte.
             </p>
          </div>
